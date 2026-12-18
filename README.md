@@ -4,6 +4,12 @@
 
 **归档版本为 1.0 RC1。** 原工程包已通过个人验收，保留候选稿原值和显示效果。日常样式演进放在 [Report Design System](https://github.com/Hudson7777/report-design-system)，无需反向改动本仓库。
 
+## 后续配色实验
+
+[查看实验路线图、当前进度与下一步](ROADMAP.md)
+
+研究计划和阶段结论在路线图持续更新。已验收的 1.0 RC1 保持原样，场景调整由下游设计仓库验证。
+
 ## 开始
 
 下载仓库后打开 [色彩手册](docs/handbook.html)，或直接打开 [单文件日报](baseline/standalone.html)。也可下载 [完整 1.0 RC1 工程包](releases/report-colors-1.0-rc.1.zip)。无需外部脚本、字体或登录。
