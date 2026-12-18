@@ -1,0 +1,666 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>个人配色规范 · 5.5</title><style>*{box-sizing:border-box}html{color-scheme:light;--text:#1c2d43;--quiet:#4e6074;--edge:#d5dfe6;--wash:#f0f4f7;--link:#174e7c;--mono:ui-monospace,Menlo,Consolas,monospace}
+body{margin:0;background:#fff;color:var(--text);font:16px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+[hidden]{display:none!important}h1,h2,h3,p{margin:0}button,a,summary,select{cursor:pointer}button,select,textarea{font:inherit;color:inherit}
+button:not(.cc *),select:not(.cc *){font-size:14px;line-height:1.5;min-height:34px;border-radius:5px;background:white;border:1px solid #a9b7c5;padding:5px 12px}
+button:enabled:not(.cc *):hover{border-color:#1d4469;background:#edf3f8}
+button:not(.cc *)[aria-pressed=true],button:not(.cc *).mainbtn,button:not(.cc *):enabled:is(.mainbtn,[aria-pressed=true]):hover{background:#203b56;color:white;border-color:#203b56}
+button:not(.cc *):disabled{cursor:default;opacity:.57}
+a:not(.cc *),button:not(.cc *).flat{color:var(--link);text-decoration:underline;text-underline-offset:4px}
+button:not(.cc *).flat{min-height:25px;border:0;background:none;padding:0}
+:focus-visible{outline:3px solid #155782;outline-offset:3px}small,.subtle,.small{color:var(--quiet);font-size:14px}
+.outer{width:min(94%,1320px);margin:auto}
+.banner{position:sticky;top:0;z-index:6;background:#fff;border-bottom:1px solid var(--edge)}
+.banner>.line{min-height:61px;justify-content:space-between;gap:18px}
+.line,.titleline,.identity,.group,.themeTools,.controls,.tail{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.identity{gap:11px}.identity span{font:600 16px var(--mono);padding-right:11px;color:var(--link);border-right:1px solid #aebdca}.identity strong{font-size:18px}.identity small{font:12px var(--mono);color:var(--quiet)}
+#sections{display:flex;align-self:stretch;gap:20px;align-items:stretch}
+#sections button,#sections button:enabled:hover{background:white;color:#475a6f;border:0;border-bottom:2px solid transparent;border-radius:0;padding:3px 2px 0;font-weight:540;font-size:15px}
+#sections button[aria-pressed=true],#sections button:enabled:hover{color:#164c79;border-color:#164c79}
+#alerts:not(:empty){font-size:14px;color:var(--quiet);padding-top:12px}
+#manual{padding:25px 0 30px}.chapter>h1,.headcopy h1,.titleline h1{font-size:clamp(27px,2.3vw,36px);font-weight:660;line-height:1.43;letter-spacing:.02em}
+.headcopy p{color:#43566d;margin-top:7px;font-size:16px;line-height:1.74}.headcopy{margin-bottom:21px}
+#covers{display:grid;grid-template-columns:repeat(3,1fr);gap:19px;margin-bottom:25px}
+#covers button.cover{padding:0;display:block;text-align:left;border:1px solid #d4dbe0;background:white;box-shadow:0 1px 3px #1a31450b;border-radius:5px;overflow:hidden}
+#covers button.cover[aria-pressed=true]{outline:2px solid #284a68;outline-offset:3px}#covers button:hover{outline:1px solid #45627d;outline-offset:3px}
+.cover .specimen{background:var(--cc-mast);color:var(--cc-headline);padding:16px 20px;display:block}
+.cover .kic{font:600 14px var(--mono);display:flex;align-items:center;gap:10px;color:var(--cc-deck);margin-bottom:5px}.kic:before{content:"";width:30px;height:4px;background:var(--cc-key)}
+.cover strong{display:block;font-size:22px;font-weight:620}
+.cover .foot{display:flex;align-items:center;justify-content:space-between;color:var(--cc-ink);background:var(--cc-page);padding:12px 20px;gap:6px}
+.cover .foot em{font-style:normal;font-weight:560}
+.cover .tint{display:flex;flex-direction:column;width:20%;gap:4px}.tint i{height:5px;background:var(--cc-series)}.tint i+i{width:65%;background:var(--cc-barStrong)}
+.homegrid,.demo-layout{display:grid;grid-template-columns:minmax(0,1fr) 324px;gap:27px;align-items:start}
+.side{display:grid;gap:15px}.sidebox,[data-q]{border:1px solid var(--edge);padding:16px 18px;border-radius:4px}
+.sidebox{background:#f5f7f9}.sidebox p{font-size:15px;margin:9px 0 12px;line-height:1.73}.sidebox h2,.sidebox h3{font-size:18px}.sidebox .small{font-size:14px}
+.fixedside{position:sticky;top:75px;max-height:calc(100vh - 90px);overflow:auto}.titleline{justify-content:space-between;margin:28px 0 13px}.titleline h2{font-size:21px;letter-spacing:.015em}.homegrid>div>.titleline:first-child{margin-top:0}
+.titleline.compact{margin:0 0 18px}.group,.themeTools{gap:6px}.themeTools i{display:inline-block;width:17px;height:13px;border:1px solid #aab5c0;vertical-align:-1px;margin-right:6px}
+.framed{border:1px solid #233d5529;border-radius:4px;overflow:hidden}
+.tableout{overflow:auto}.striped{width:100%;text-align:left;font-size:15px;border-collapse:collapse;line-height:1.65}
+.striped th,.striped td{padding:10px 13px;border-bottom:1px solid var(--edge);vertical-align:top}
+.striped th{font-weight:540;color:var(--quiet);background:var(--wash);white-space:nowrap;font-size:14px}
+.striped td:first-child{font-weight:570}#decisions td:first-child{width:16%}#decisions td:nth-child(2){width:31%}#decisions td:nth-child(3){width:29%}
+.striped td small{display:block;font-weight:400;color:#555f6d}
+.striped tr:hover td{background:#f9fbfc}.labitem{border-top:1px solid var(--edge);padding-top:11px}.labitem b{font-size:15px}.labitem .group{margin-top:7px}.labitem button{padding-inline:8px}
+#example .cc-grid,#example .cc-table{scroll-margin-top:105px}
+#example .cc-grid td{position:relative}
+#example .cc-grid td:focus-visible{outline-offset:0}
+#example[data-legacy=true] .cc[data-color="C12"] [data-level="4"]{--cell:#8C93A2}
+#example[data-legacy=true] .cc[data-color="C12"] [data-level="5"]{--cell:#697185}
+#example .cc-table.dense.far tr :is(th,td):nth-child(4),#example .cc-table.dense.far tr :is(th,td):nth-child(8){text-align:left}
+#example .cc-table.dense.far tr :is(th,td):nth-child(7){text-align:right}
+#example .cc-table.dense.far tr td:nth-child(4),#example .cc-table.dense.far tr td:nth-child(7){font-family:var(--cc-mono)}
+#example .cc-table.dense.far tr td:nth-child(4){text-align:right}
+#reader{border-block:1px solid var(--edge);padding:13px 0 15px;margin-bottom:20px}#reader .line{gap:17px}#codevalue,code,pre{font:14px/1.6 var(--mono);overflow-wrap:anywhere}#copy{margin-left:auto}#chips{display:grid;grid-template-columns:repeat(6,1fr);gap:14px;margin:18px 0}
+#chips button{border-radius:3px;text-align:left;background:white;color:var(--text);padding:9px;border-color:var(--edge);min-width:0}
+#chips button[aria-pressed=true]{outline:2px solid #254a70;outline-offset:1px}
+#chips i{display:block;box-shadow:inset 0 0 0 1px #24394a30;height:34px;margin-bottom:7px}#chips small{font:13px var(--mono);display:block;margin-top:4px}
+#parts .cc-body{padding-block:11px 18px}#parts .cc-sec{margin-top:12px}.cc-bands{display:grid;gap:5px;grid-auto-flow:column;grid-auto-columns:1fr;font-size:14px;margin:7px 0 13px}
+.cc-bands span{text-align:center;line-height:37px}.cc-keys{display:flex;gap:20px;flex-wrap:wrap;margin:7px 0 14px;font-size:14px}
+.cc-keys i{display:inline-block;width:14px;height:12px;margin-right:6px}
+.trail{display:grid;grid-template-columns:175px minmax(0,1fr);gap:35px}
+#trailnav{position:sticky;top:83px;align-self:start;display:grid;gap:4px;border-left:1px solid var(--edge);padding-left:15px;max-height:calc(100vh - 100px);overflow:auto}
+#trailnav a{font-size:14px;text-decoration:none;padding:3px 0}#trailnav a:hover{text-decoration:underline}
+#historyBody{max-width:1000px;min-width:0}
+#historyBody article{scroll-margin-top:80px;border-top:1px solid #657789;margin-bottom:25px;padding-top:13px}
+#historyBody article h2,.prose h2{font-weight:630;font-size:21px;color:#1c334d;line-height:1.46}
+#historyBody h2 i{font:600 16px var(--mono);margin-right:13px;color:#22577b}
+#historyBody p,.prose p{margin:10px 0 12px;line-height:1.8}
+#historyBody .fact{border-left:3px solid #476682;padding-left:13px;color:#374c60;font-size:15px}
+#historyBody .striped{font-size:14px}#historyBody .striped td{padding:8px 10px}
+#historyBody ol{padding-left:24px;font-size:15px}#historyBody li{margin:8px 0}#historyBody li span{font-size:14px;color:var(--quiet);margin-left:9px}
+.inset-demo{display:flex;max-width:530px}.inset-demo span{width:50%;height:95px;display:grid;place-items:center}.inset-demo i{background:#939393;width:40px;height:40px}
+.fold{margin-top:13px;border-top:1px solid var(--edge)}.fold>summary{font-size:15px;font-weight:560;color:var(--link);padding:10px 0}
+.prose{min-width:0}.prose h2:not(:first-child){margin-top:26px}.prose pre{padding:15px 18px;overflow:auto;line-height:1.8;background:var(--wash);border-left:3px solid #58738f}
+.tail{margin-top:35px;padding-top:13px;border-top:1px solid var(--edge);color:var(--quiet);font-size:13px;justify-content:space-between}
+@media(max-width:1310px){.outer{width:95.5%}.homegrid,.demo-layout{grid-template-columns:minmax(0,1fr) 303px;gap:18px}.sidebox,[data-q]{padding:14px}#sections{gap:14px}.identity small{display:none}}
+@media(max-width:1130px){.identity{gap:6px}.identity span{padding-right:6px}#sections{gap:9px}#sections button{font-size:14px}.banner>.line{gap:8px}#chips{grid-template-columns:repeat(5,1fr)}#covers{gap:13px}.cover .specimen{padding:12px 16px}.cover .foot{padding:10px 15px}.homegrid,.demo-layout{grid-template-columns:minmax(0,1fr) 282px;gap:14px}.trail{grid-template-columns:140px minmax(0,1fr);gap:15px}}
+@media(max-width:1000px){.banner{position:static}.banner>.line{padding:10px 0}.homegrid,.demo-layout,.trail{display:block}.fixedside{position:static;max-height:none;overflow:visible}.side{margin-top:14px}#trailnav{position:static;display:flex;gap:12px;flex-wrap:wrap;margin-bottom:10px}#covers{grid-template-columns:1fr}.cover .specimen{display:flex;gap:12px;align-items:center}.cover .kic{margin:0}.cover .foot{padding:6px 14px}#chips{grid-template-columns:repeat(3,1fr)}.striped{min-width:650px}}
+@media print{.chapter[hidden]{display:block!important}.banner,.tail,[data-q],#trailnav,.themeTools,.labitem,button.flat{display:none!important}.outer{width:100%}.chapter{break-before:page}.homegrid,.demo-layout,.trail{display:block}.fixedside{position:static;max-height:none}.sidebox,tr{break-inside:avoid}.tableout{overflow:visible}.striped{font-size:12px}*{print-color-adjust:exact}}
+
+/* 1.0-rc.1 · generated from palette.json */
+[data-color="C07"] {
+  --cc-accent1: #FBF3EB;
+  --cc-accent10: #4A190C;
+  --cc-accent2: #EED5C9;
+  --cc-accent3: #E0B6A7;
+  --cc-accent4: #D19986;
+  --cc-accent5: #C17B66;
+  --cc-accent6: #B15E46;
+  --cc-accent7: #9F3F25;
+  --cc-accent8: #81321C;
+  --cc-accent9: #652514;
+  --cc-action: #00539A;
+  --cc-barStrong: #46647D;
+  --cc-cat1: #46647D;
+  --cc-cat2: #206866;
+  --cc-cat3: #685497;
+  --cc-cat4: #855D1C;
+  --cc-control: #697785;
+  --cc-deck: #2D3F52;
+  --cc-denseInk: #000000;
+  --cc-disabled: #E9E8E5;
+  --cc-div1: #206866;
+  --cc-div2: #A7CFC7;
+  --cc-div3: #FFFCF5;
+  --cc-div4: #BCB0D9;
+  --cc-div5: #554082;
+  --cc-extra: #4C5C6C;
+  --cc-fail: #A2191F;
+  --cc-failBg: transparent;
+  --cc-focus: #00539A;
+  --cc-guide: #4D5358;
+  --cc-headline: #172C43;
+  --cc-hover: #003A6D;
+  --cc-hoverRow: #F5F4EF;
+  --cc-info: #4D5358;
+  --cc-infoBg: transparent;
+  --cc-ink: #172C43;
+  --cc-key: #963D1F;
+  --cc-line: #CED0D0;
+  --cc-link: #00539A;
+  --cc-mark: #00539A;
+  --cc-mast: #F6ECDB;
+  --cc-mastAction: #172C43;
+  --cc-neutral1: #FFFCF5;
+  --cc-neutral10: #172C43;
+  --cc-neutral2: #F3F2EC;
+  --cc-neutral3: #E5E5E2;
+  --cc-neutral4: #CDD0D0;
+  --cc-neutral5: #AEB4B9;
+  --cc-neutral6: #8E98A1;
+  --cc-neutral7: #75818E;
+  --cc-neutral8: #4C5C6C;
+  --cc-neutral9: #2F4256;
+  --cc-onAction: #FFFFFF;
+  --cc-onDisabled: #4C5C6C;
+  --cc-onDiv1: #FFFFFF;
+  --cc-onDiv2: #172C43;
+  --cc-onDiv3: #172C43;
+  --cc-onDiv4: #172C43;
+  --cc-onDiv5: #FFFFFF;
+  --cc-onMastAction: #F6ECDB;
+  --cc-onSeq1: #172C43;
+  --cc-onSeq2: #172C43;
+  --cc-onSeq3: #172C43;
+  --cc-onSeq4: #172C43;
+  --cc-onSeq5: #FFFFFF;
+  --cc-originalSeries: #275477;
+  --cc-page: #FFFCF5;
+  --cc-pass: #0E6027;
+  --cc-passBg: transparent;
+  --cc-pressed: #062F54;
+  --cc-primary1: #F3F2EC;
+  --cc-primary10: #060F1B;
+  --cc-primary2: #CACECE;
+  --cc-primary3: #A3ABB1;
+  --cc-primary4: #7D8994;
+  --cc-primary5: #596878;
+  --cc-primary6: #37495D;
+  --cc-primary7: #172C43;
+  --cc-primary8: #112235;
+  --cc-primary9: #0B1828;
+  --cc-recommend: #003A6D;
+  --cc-recommendBg: #E5F6FF;
+  --cc-ribbon1: #172C43;
+  --cc-ribbon2: #386678;
+  --cc-ribbon3: #DCBF90;
+  --cc-ribbon4: #A34528;
+  --cc-selected: #E9EBE9;
+  --cc-selection: #00539A;
+  --cc-seq1: #FFFCF5;
+  --cc-seq2: #D8DAD9;
+  --cc-seq3: #B0B8BC;
+  --cc-seq4: #8996A0;
+  --cc-seq5: #627484;
+  --cc-series: #627484;
+  --cc-sub: #4C5C6C;
+  --cc-surface: #FFFFFF;
+  --cc-track: #EAE9E5;
+  --cc-trend: #627484;
+  --cc-trendStrong: #46647D;
+  --cc-visited: #354965;
+  --cc-wait: #453400;
+  --cc-waitBg: #FFEBB3;
+  --cc-waitText: #684E00;
+  --cc-wash: #E5F6FF;
+}
+[data-color="C12"] {
+  --cc-accent1: #F4EFF0;
+  --cc-accent10: #5A0B12;
+  --cc-accent2: #F0D0CF;
+  --cc-accent3: #EAB1AE;
+  --cc-accent4: #E2928F;
+  --cc-accent5: #D8726F;
+  --cc-accent6: #CC5051;
+  --cc-accent7: #BF2431;
+  --cc-accent8: #9C1B26;
+  --cc-accent9: #7A131C;
+  --cc-action: #00539A;
+  --cc-barStrong: #53607F;
+  --cc-cat1: #53607F;
+  --cc-cat2: #206866;
+  --cc-cat3: #685497;
+  --cc-cat4: #855D1C;
+  --cc-control: #687485;
+  --cc-deck: #EAEAED;
+  --cc-denseInk: #000000;
+  --cc-disabled: #E0E5E8;
+  --cc-div1: #206866;
+  --cc-div2: #A7CFC7;
+  --cc-div3: #F5F8F9;
+  --cc-div4: #BCB0D9;
+  --cc-div5: #554082;
+  --cc-extra: #4E596C;
+  --cc-fail: #A2191F;
+  --cc-failBg: transparent;
+  --cc-focus: #00539A;
+  --cc-guide: #4D5358;
+  --cc-headline: #FFFFFF;
+  --cc-hover: #003A6D;
+  --cc-hoverRow: #EAEEF1;
+  --cc-info: #4D5358;
+  --cc-infoBg: transparent;
+  --cc-ink: #1C2A42;
+  --cc-key: #FF796C;
+  --cc-line: #C7CDD3;
+  --cc-link: #00539A;
+  --cc-mark: #00539A;
+  --cc-mast: #29314F;
+  --cc-mastAction: #FFFFFF;
+  --cc-neutral1: #F5F8F9;
+  --cc-neutral10: #1C2A42;
+  --cc-neutral2: #EAEEF0;
+  --cc-neutral3: #DDE1E5;
+  --cc-neutral4: #C6CCD3;
+  --cc-neutral5: #A9B0BB;
+  --cc-neutral6: #8B95A2;
+  --cc-neutral7: #737E8E;
+  --cc-neutral8: #4E596C;
+  --cc-neutral9: #323F55;
+  --cc-onAction: #FFFFFF;
+  --cc-onDisabled: #4E596C;
+  --cc-onDiv1: #FFFFFF;
+  --cc-onDiv2: #1C2A42;
+  --cc-onDiv3: #1C2A42;
+  --cc-onDiv4: #1C2A42;
+  --cc-onDiv5: #FFFFFF;
+  --cc-onMastAction: #29314F;
+  --cc-onSeq1: #1C2A42;
+  --cc-onSeq2: #1C2A42;
+  --cc-onSeq3: #1C2A42;
+  --cc-onSeq4: #1C2A42;
+  --cc-onSeq5: #FFFFFF;
+  --cc-originalSeries: #253254;
+  --cc-page: #F5F8F9;
+  --cc-pass: #0E6027;
+  --cc-passBg: transparent;
+  --cc-pressed: #062F54;
+  --cc-primary1: #EBEEF1;
+  --cc-primary10: #0E1221;
+  --cc-primary2: #C7CCD4;
+  --cc-primary3: #A4AAB8;
+  --cc-primary4: #838A9D;
+  --cc-primary5: #636B82;
+  --cc-primary6: #454D68;
+  --cc-primary7: #29314F;
+  --cc-primary8: #20263F;
+  --cc-primary9: #161C30;
+  --cc-recommend: #003A6D;
+  --cc-recommendBg: #E5F6FF;
+  --cc-ribbon1: #263456;
+  --cc-ribbon2: #C12130;
+  --cc-ribbon3: #EF3737;
+  --cc-ribbon4: #FF6C5A;
+  --cc-selected: #DFE3E8;
+  --cc-selection: #00539A;
+  --cc-seq1: #F5F8F9;
+  --cc-seq2: #D2D6DC;
+  --cc-seq3: #AFB4BF;
+  --cc-seq4: #96A5BB;
+  --cc-seq5: #455470;
+  --cc-series: #697185;
+  --cc-sub: #4E596C;
+  --cc-surface: #FFFFFF;
+  --cc-track: #E1E5E9;
+  --cc-trend: #697185;
+  --cc-trendStrong: #53607F;
+  --cc-visited: #354965;
+  --cc-wait: #453400;
+  --cc-waitBg: #FFEBB3;
+  --cc-waitText: #684E00;
+  --cc-wash: #E5F6FF;
+}
+[data-color="C15"] {
+  --cc-accent1: #FBF1EA;
+  --cc-accent10: #440D1E;
+  --cc-accent2: #ECCFCD;
+  --cc-accent3: #DDAEB1;
+  --cc-accent4: #CC8E95;
+  --cc-accent5: #BB6D7B;
+  --cc-accent6: #A84C61;
+  --cc-accent7: #942849;
+  --cc-accent8: #781F3A;
+  --cc-accent9: #5D162C;
+  --cc-action: #00539A;
+  --cc-barStrong: #74556C;
+  --cc-cat1: #74556C;
+  --cc-cat2: #206866;
+  --cc-cat3: #685497;
+  --cc-cat4: #855D1C;
+  --cc-control: #816D6D;
+  --cc-deck: #F1E0D4;
+  --cc-denseInk: #000000;
+  --cc-disabled: #EDE6DE;
+  --cc-div1: #206866;
+  --cc-div2: #A7CFC7;
+  --cc-div3: #FFFBF2;
+  --cc-div4: #BCB0D9;
+  --cc-div5: #554082;
+  --cc-extra: #665254;
+  --cc-fail: #A2191F;
+  --cc-failBg: transparent;
+  --cc-focus: #00539A;
+  --cc-guide: #4D5358;
+  --cc-headline: #FFF6E6;
+  --cc-hover: #003A6D;
+  --cc-hoverRow: #F6F1EA;
+  --cc-info: #4D5358;
+  --cc-infoBg: transparent;
+  --cc-ink: #382025;
+  --cc-key: #F4D2A3;
+  --cc-line: #D5CDC7;
+  --cc-link: #00539A;
+  --cc-mark: #00539A;
+  --cc-mast: #711D32;
+  --cc-mastAction: #FFF6E6;
+  --cc-neutral1: #FFFBF2;
+  --cc-neutral10: #382025;
+  --cc-neutral2: #F5F0E8;
+  --cc-neutral3: #E9E2DB;
+  --cc-neutral4: #D5CCC6;
+  --cc-neutral5: #BBAEAA;
+  --cc-neutral6: #A0908E;
+  --cc-neutral7: #8A7878;
+  --cc-neutral8: #665254;
+  --cc-neutral9: #4D363A;
+  --cc-onAction: #FFFFFF;
+  --cc-onDisabled: #665254;
+  --cc-onDiv1: #FFFFFF;
+  --cc-onDiv2: #382025;
+  --cc-onDiv3: #382025;
+  --cc-onDiv4: #382025;
+  --cc-onDiv5: #FFFFFF;
+  --cc-onMastAction: #711D32;
+  --cc-onSeq1: #382025;
+  --cc-onSeq2: #382025;
+  --cc-onSeq3: #382025;
+  --cc-onSeq4: #382025;
+  --cc-onSeq5: #FFFFFF;
+  --cc-originalSeries: #4B3545;
+  --cc-page: #FFFBF2;
+  --cc-pass: #0E6027;
+  --cc-passBg: transparent;
+  --cc-pressed: #062F54;
+  --cc-primary1: #F9F0E8;
+  --cc-primary10: #320812;
+  --cc-primary2: #E4CBC7;
+  --cc-primary3: #CEA8A7;
+  --cc-primary4: #B88587;
+  --cc-primary5: #A16369;
+  --cc-primary6: #89414D;
+  --cc-primary7: #711D32;
+  --cc-primary8: #5B1627;
+  --cc-primary9: #460F1C;
+  --cc-recommend: #003A6D;
+  --cc-recommendBg: #E5F6FF;
+  --cc-ribbon1: #4D1831;
+  --cc-ribbon2: #922947;
+  --cc-ribbon3: #D49173;
+  --cc-ribbon4: #EFD3A8;
+  --cc-selected: #EDE6E0;
+  --cc-selection: #00539A;
+  --cc-seq1: #FFFBF2;
+  --cc-seq2: #DFD7D4;
+  --cc-seq3: #BFB2B6;
+  --cc-seq4: #9F8E97;
+  --cc-seq5: #7F6A79;
+  --cc-series: #7F6A79;
+  --cc-sub: #665254;
+  --cc-surface: #FFFFFF;
+  --cc-track: #EDE7E0;
+  --cc-trend: #7F6A79;
+  --cc-trendStrong: #74556C;
+  --cc-visited: #354965;
+  --cc-wait: #453400;
+  --cc-waitBg: #FFEBB3;
+  --cc-waitText: #684E00;
+  --cc-wash: #E5F6FF;
+}
+.cc{--cc-mono:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;color-scheme:light;background:var(--cc-page);color:var(--cc-ink);font:16px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums;container-type:inline-size}
+.cc,.cc *{box-sizing:border-box}
+.cc :where(h1,h2,h3,p,figure,blockquote){margin:0}
+.cc :where(button,select){font:inherit;color:inherit}
+.cc :where(button,summary,a){cursor:pointer}
+.cc :where(a,summary,.cc-link){color:var(--cc-link);text-underline-offset:4px;text-decoration:underline}
+.cc a:visited{color:var(--cc-visited)}
+.cc :where(a,summary,.cc-link):hover{color:var(--cc-hover)}
+.cc :focus-visible{outline:3px solid var(--cc-focus);outline-offset:3px}
+.cc .cc-head{background:var(--cc-mast);color:var(--cc-headline);display:flex;align-items:center;justify-content:space-between;gap:19px;padding:21px 3.7% 22px}
+.cc .cc-head :is(h1,h2){font-size:29px;line-height:1.35;letter-spacing:.02em;font-weight:660}
+.cc .cc-byline,.cc .cc-meta{font-size:14px;line-height:1.55;color:var(--cc-deck)}
+.cc .cc-byline{display:flex;align-items:center;gap:12px;margin-bottom:6px;letter-spacing:.04em}
+.cc .cc-byline::before{content:"";background:var(--cc-key);width:32px;height:4px}
+.cc .cc-meta{text-align:right}
+.cc .cc-meta strong{display:block;color:var(--cc-headline);font:600 22px/1.6 var(--cc-mono)}
+.cc .cc-body{padding:19px 3.7% 24px}
+.cc .cc-decision{padding-left:14px;border-left:3px solid var(--cc-ink);line-height:1.75}
+.cc .cc-sec{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:7px;margin:20px 0 9px}
+.cc .cc-sec :is(h2,h3){display:flex;align-items:baseline;gap:11px;font-size:19px;line-height:1.45;font-weight:620}
+.cc .cc-sec i{font:600 15px var(--cc-mono);color:var(--cc-sub)}
+.cc .cc-caption,.cc small{font-size:14px;color:var(--cc-sub)}
+.cc .cc-link{font-size:15px;font-weight:570;padding:2px 4px;border:none;background:transparent}
+.cc .cc-btn{border:1px solid var(--cc-control);border-radius:5px;font-size:14px;font-weight:560;line-height:1.45;padding:7px 14px;color:var(--cc-ink);background:var(--cc-page)}
+.cc .cc-btn:hover{background:var(--cc-hoverRow)}.cc .cc-btn:active{background:var(--cc-selected)}
+.cc .cc-btn.primary{color:var(--cc-onAction);background:var(--cc-action);border-color:transparent;box-shadow:inset 0 1px 0 #ffffff2b,inset 0 -1px 0 #091b3126}
+.cc .cc-btn.primary:enabled:hover{background:var(--cc-hover)}.cc .cc-btn.primary:enabled:active{background:var(--cc-pressed);transform:translateY(1px)}
+.cc .cc-btn:disabled{color:var(--cc-onDisabled);background:var(--cc-disabled);cursor:default;border:1px solid transparent;box-shadow:none;opacity:1}
+.cc .cc-tag{display:inline-flex;gap:5px;align-items:center;justify-content:center;min-width:70px;min-height:26px;padding:2px 7px;line-height:1.45;vertical-align:middle;font-size:14px;font-weight:600;border-radius:4px;white-space:nowrap;color:var(--cc-info);background:var(--cc-infoBg)}
+.cc .cc-tag svg{width:14px;height:14px;color:inherit;flex:none}
+.cc .cc-tag.pass{color:var(--cc-pass);background:var(--cc-passBg);border:0;box-shadow:none}
+.cc .cc-tag.fail{color:var(--cc-fail);background:var(--cc-failBg);box-shadow:inset 0 0 0 2px currentColor}
+.cc .cc-tag.wait{color:var(--cc-wait);background:var(--cc-waitBg)}
+.cc .cc-tag.recommend{color:var(--cc-recommend);background:var(--cc-recommendBg)}
+.cc .cc-inline .cc-tag.wait{color:var(--cc-waitText);background:none}
+.cc .cc-inline .cc-tag.recommend{background:none}
+.cc .cc-scroll{overflow-x:auto}
+.cc .cc-table{border-collapse:collapse;table-layout:fixed;width:100%;text-align:left;font-size:14px;line-height:1.55;border-spacing:0;font-variant-numeric:tabular-nums}
+.cc .cc-table :is(th,td){border:0;border-bottom:1px solid var(--cc-line);padding:5px 7px;vertical-align:middle;background:transparent;white-space:nowrap}
+.cc .cc-table th{font-weight:520;color:var(--cc-sub)}
+.cc .cc-table tbody tr:hover{background:var(--cc-hoverRow)}
+.cc .cc-table tbody tr[aria-selected=true],.cc .cc-table tbody tr.is-selected{background:var(--cc-selected)}
+.cc .cc-table tr:is(.is-selected,[aria-selected=true]) td:first-child{box-shadow:inset 3px 0 var(--cc-selection)}
+.cc .cc-table .num{text-align:right;font-family:var(--cc-mono)}
+.cc .cc-table .cc-link{font:560 14px/1.45 var(--cc-mono);border-radius:3px;padding:4px 7px}
+.cc .cc-table .cc-link[aria-pressed=true]{background:var(--cc-selection);color:var(--cc-onAction);text-decoration:none}
+.cc .cc-table :focus-visible{outline-offset:1px}
+.cc .cc-bars{display:flex;align-items:center;gap:9px}
+.cc .cc-rail{display:block;flex:1;height:8px;background:var(--cc-track)}
+.cc .cc-rail i{display:block;height:100%;background:var(--cc-series)}
+.cc .cc-bars span{font:14px var(--cc-mono);min-width:2ch;text-align:right}
+.cc .cc-bars.is-key .cc-rail i{background:var(--cc-barStrong)}
+.cc .cc-bars.is-key span{font-weight:650}
+.cc .cc-table.dense :is(td,th){padding-block:3px}
+.cc .cc-read{max-width:38em;line-height:1.65;font-size:17px;margin:0 auto}
+.cc .cc-read p+p{margin-top:13px}
+.cc .cc-read .cc-sec{margin-top:24px}
+.cc .cc-read mark{color:var(--cc-mark);background:var(--cc-wash);font-weight:600;padding:0 4px}
+.cc details{border-top:1px solid var(--cc-line);margin-top:17px;padding-top:9px;font-size:14px}
+.cc summary{margin-bottom:8px}
+.cc .cc-grid{width:100%;table-layout:fixed;border-spacing:4px;border-collapse:separate;font-size:14px}
+.cc .cc-grid :is(td,th){padding:9px 3px;text-align:center;border:0;background:none}
+.cc .cc-grid th{color:var(--cc-sub);font-weight:540}
+.cc .cc-grid th:first-child{width:9%;text-align:left}
+.cc .cc-grid td{font:560 15px/1.6 var(--cc-mono);border-radius:2px}
+.cc [data-level="1"]{--cell:var(--cc-seq1);--cell-ink:var(--cc-onSeq1)}
+.cc [data-level="2"]{--cell:var(--cc-seq2);--cell-ink:var(--cc-onSeq2)}
+.cc [data-level="3"]{--cell:var(--cc-seq3);--cell-ink:var(--cc-onSeq3)}
+.cc [data-level="4"]{--cell:var(--cc-seq4);--cell-ink:var(--cc-onSeq4)}
+.cc [data-level="5"]{--cell:var(--cc-seq5);--cell-ink:var(--cc-onSeq5)}
+.cc .cc-grid td[data-level],.cc .cc-key [data-level]{color:var(--cell-ink);background:var(--cell)}
+.cc .cc-key{display:flex;gap:16px;justify-content:flex-end;font-size:13px;margin:9px 0;flex-wrap:wrap;color:var(--cc-sub)}
+.cc .cc-key i{display:inline-block;width:18px;height:11px;margin-right:6px;box-shadow:inset 0 0 0 1px #15212c23}
+.cc .cc-run{margin-top:13px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.cc .cc-focus{padding:12px 15px;background:var(--cc-wash);border-left:3px solid var(--cc-mark);font-size:15px}
+.cc .cc-plot{display:block;width:100%;min-width:630px;color:var(--cc-sub)}
+@container(max-width:860px){.cc .cc-body,.cc .cc-head{padding-inline:20px}.cc .cc-table :is(th,td){padding-inline:4px}.cc .cc-head :is(h1,h2){font-size:25px}.cc .cc-grid th{font-size:13px}.cc .cc-tag{min-width:65px;padding-inline:5px}}
+@container(max-width:710px){.cc .cc-meta{display:none}.cc .cc-grid{min-width:630px}.cc .cc-table.dense{min-width:680px}.cc .cc-body,.cc .cc-head{padding-inline:15px}}
+@media print{.cc *{print-color-adjust:exact}.cc tr{break-inside:avoid}.cc .cc-scroll{overflow:visible}}
+.cc .cc-table.dense thead th:nth-child(5),.cc .cc-table.dense thead th:nth-child(6),.cc .cc-table.dense thead th:nth-child(8),.cc .cc-table.compare th:nth-child(3){text-align:right}
+.cc .cc-table.dense tbody td:nth-child(5){text-align:right;font-family:var(--cc-mono)}
+.cc .cc-table.compare :is(th,td){padding-block:12px}
+.cc .cc-table.compare .cc-bars span{min-width:5ch}
+
+#mini table{min-width:600px}#example .cc tbody tr{scroll-margin-top:100px}.cc .cc-table .cc-link{scroll-margin-top:100px}#historyBody .striped{min-width:580px}[data-q]{display:none}</style></head>
+<body><header class="banner"><div class="outer line"><div class="identity"><span>5.5</span><strong id="title">个人配色规范</strong><small>1.0 RC1</small></div><nav id="sections"></nav></div></header>
+<div class="outer" id="alerts" aria-live="polite"></div>
+<main class="outer" id="manual">
+<section class="chapter" id="home" data-label="规范总览">
+<div class="headcopy"><h1>三套主题，共用一套阅读规则</h1><p>翻开页首，认出不同的风格。读到表格，红色始终标错误，绿色始终表示通过。点任一主题，看同一份报告如何变化。</p></div>
+<div id="covers"></div>
+<div class="homegrid">
+<div>
+<div class="titleline"><h2>一张表看清状态与主次</h2><button class="flat" data-open="demo">看完整日报 →</button></div>
+<div id="mini" class="framed"><article class="cc" data-color="C15"><div class="cc-head"><div><div class="cc-byline">交付手记　 /　示例节选</div><h2>归档验收日报</h2></div><div class="cc-meta">模拟数据<strong>6 批 · 2 项错误</strong></div></div><div class="cc-body"><p class="cc-decision">先重传 <b>T92</b> 的文档索引，再补齐 <b>T69</b> 的归档材料。T37 是推荐对照。</p><div class="cc-sec"><h3><i>01</i>批次明细</h3><small>用时上限 30 分钟</small></div><div class="cc-scroll"><table class="cc-table"><colgroup><col style="width:13%"><col style="width:17%"><col style="width:18%"><col style="width:14%"><col style="width:38%"></colgroup><thead><tr><th>批号</th><th>处理标记</th><th>任务</th><th>分区</th><th>用时 / 分</th></tr></thead><tbody><tr><td><button class="cc-link" type="button" data-batch="T47" aria-pressed="false">T47</button></td><td><span class="cc-tag pass"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 8 3 3 7-7"/></svg>通过</span></td><td>图像归档</td><td>华东</td><td><div class="cc-bars"><div aria-hidden="true" class="cc-rail"><i style="width:56.667%"></i></div><span>17</span></div></td></tr><tr><td><button class="cc-link" type="button" data-batch="T37" aria-pressed="false">T37</button></td><td><span class="cc-tag recommend"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M8 .75 15.25 8 8 15.25.75 8Z"/></svg>推荐</span></td><td>导出清单</td><td>华南</td><td><div class="cc-bars is-key"><div aria-hidden="true" class="cc-rail"><i style="width:63.333%"></i></div><span>19</span></div></td></tr><tr><td><button class="cc-link" type="button" data-batch="T92" aria-pressed="false">T92</button></td><td><span class="cc-tag fail"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l8 8M12 4l-8 8"/></svg>重传</span></td><td>文档索引</td><td>华北</td><td><div class="cc-bars"><div aria-hidden="true" class="cc-rail"><i style="width:86.667%"></i></div><span>26</span></div></td></tr><tr><td><button class="cc-link" type="button" data-batch="T41" aria-pressed="false">T41</button></td><td><span class="cc-tag wait"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 1.6 15 14H1Z"/><path d="M8 6v3M8 11.4v.15"/></svg>待核</span></td><td>附件校验</td><td>华东</td><td><div class="cc-bars"><div aria-hidden="true" class="cc-rail"><i style="width:53.333%"></i></div><span>16</span></div></td></tr><tr><td><button class="cc-link" type="button" data-batch="T54" aria-pressed="false">T54</button></td><td><span class="cc-tag pass"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 8 3 3 7-7"/></svg>通过</span></td><td>副本同步</td><td>华东</td><td><div class="cc-bars"><div aria-hidden="true" class="cc-rail"><i style="width:63.333%"></i></div><span>19</span></div></td></tr><tr><td><button class="cc-link" type="button" data-batch="T69" aria-pressed="false">T69</button></td><td><span class="cc-tag fail"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l8 8M12 4l-8 8"/></svg>补件</span></td><td>图像归档</td><td>华北</td><td><div class="cc-bars"><div aria-hidden="true" class="cc-rail"><i style="width:60.000%"></i></div><span>18</span></div></td></tr></tbody></table></div><p class="cc-caption" style="margin-top:9px">来自 5.4 的 C1 稿。保留原批号与用时。点击批号只改变选中状态。</p></div></article></div>
+</div>
+<aside class="side"><div class="sidebox"><h2>默认从自读出发</h2><p>桌面自读优先。优先看能否找到重点、读懂数据和连续阅读。欣赏、日用和署名分开判断。</p><p><b>为什么先展示 C15？</b> 它是日常预览的起始主题，其他两套可随时切换。</p><button class="flat" data-open="story">回查完整依据 →</button></div><div data-q="family"></div></aside></div>
+<div class="titleline"><h2>哪些规则已经确认，哪些还在验证</h2><span class="subtle">跨轮取舍　 /　12 项</span></div><div id="decisions"></div></section>
+<section class="chapter" id="demo" data-label="整稿检验" hidden>
+<div class="titleline compact"><div class="group" id="samples"><button data-doc="daily">验收日报</button><button data-doc="choice">方案选型</button><button data-doc="essay">中文长读</button></div><div class="themeTools"></div></div>
+<div class="demo-layout">
+<div id="example" class="framed"></div>
+<aside class="side fixedside" id="lab">
+<div id="dailytools" class="sidebox"><h3>核对两个改动</h3><p class="small">沿用 5.4 C1 的 18 行模拟记录。切换时只变下方指定项目，保留新通过色。</p>
+<div class="labitem"><b>01　核对批号与动作</b><div class="group"><button data-layout="old">分列两端</button><button data-layout="new">相邻＋摘要</button></div><p class="small">试试从页首定位 T92 重传与 T69 补件。只改变本地选中状态。</p></div>
+<div class="labitem"><b>02　C12 热力表</b><div class="group"><button data-map="old">看 5.4 两档</button><button data-map="new">看候选两档</button></div><p class="small">自动切到 C12 并定位同一张表。18–21 分与 22 分以上的底色对比由 1.58∶1 变为 3.05∶1。它只描述色块间的明暗差异。</p></div>
+<button class="flat" id="topReport">返回日报开头 ↑</button></div>
+<div id="sampleInfo" hidden class="sidebox"></div>
+<div data-q="locate"></div><div data-q="heat"></div>
+</aside></div></section>
+<section class="chapter" id="roles" data-label="组件与色值" hidden>
+<div class="titleline compact"><h1>先确定用途，再取色</h1><div class="themeTools"></div></div>
+<div class="homegrid"><div><div class="framed" id="parts"><article class="cc" data-color="C15"><div class="cc-body"><div class="cc-sec"><h3><i>01</i>同一条建议，两种密度</h3><small></small></div><div class="cc-run"><span class="cc-tag pass"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 8 3 3 7-7"/></svg>通过</span><span class="cc-tag recommend"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M8 .75 15.25 8 8 15.25.75 8Z"/></svg>推荐</span><span class="cc-tag wait"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 1.6 15 14H1Z"/><path d="M8 6v3M8 11.4v.15"/></svg>待核</span><span class="cc-tag info"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="6.5"/><path d="M8 7.3v4M8 4.6v.25"/></svg>说明</span><span class="cc-tag fail"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l8 8M12 4l-8 8"/></svg>重传</span><span class="cc-tag fail"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l8 8M12 4l-8 8"/></svg>补件</span></div><p class="cc-inline" style="margin-top:12px"><span class="cc-tag recommend"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M8 .75 15.25 8 8 15.25.75 8Z"/></svg>推荐</span> 用于解释性段落。　<span class="cc-tag wait"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 1.6 15 14H1Z"/><path d="M8 6v3M8 11.4v.15"/></svg>待核</span> 不确定时先核对来源。</p><div class="cc-sec"><h3><i>02</i>操作反馈</h3><small>悬停、按下或用 Tab 键聚焦</small></div><div class="cc-run"><button type="button" data-more aria-expanded="false" class="cc-btn primary">看计算过程</button><button type="button" id="sampleReset" class="cc-btn">收起示例</button><button class="cc-btn" disabled>示例不提交</button></div><div class="cc-focus" data-explain hidden>18 MiB 等于 18,874,368 字节。比较时先统一计量单位，再看差额。</div><div class="cc-sec"><h3><i>03</i>图表编码</h3><small>图例仅供查阅，实际使用按任务挑一组</small></div><p class="cc-caption">类别无顺序，文字跟随颜色</p><div class="cc-keys"><span><i style="background:var(--cc-cat1)"></i>归档</span><span><i style="background:var(--cc-cat2)"></i>索引</span><span><i style="background:var(--cc-cat3)"></i>预览</span><span><i style="background:var(--cc-cat4)"></i>同步</span></div><p class="cc-caption">次数从少到多</p><div class="cc-bands"><span style="color:var(--cc-onSeq1);background:var(--cc-seq1)">1 次</span><span style="color:var(--cc-onSeq2);background:var(--cc-seq2)">3 次</span><span style="color:var(--cc-onSeq3);background:var(--cc-seq3)">5 次</span><span style="color:var(--cc-onSeq4);background:var(--cc-seq4)">7 次</span><span style="color:var(--cc-onSeq5);background:var(--cc-seq5)">9 次</span></div><p class="cc-caption">相对基准的变化，负值不标错误红</p><div class="cc-bands"><span style="color:var(--cc-onDiv1);background:var(--cc-div1)">−20%</span><span style="color:var(--cc-onDiv2);background:var(--cc-div2)">−10%</span><span style="color:var(--cc-onDiv3);background:var(--cc-div3)">0</span><span style="color:var(--cc-onDiv4);background:var(--cc-div4)">+10%</span><span style="color:var(--cc-onDiv5);background:var(--cc-div5)">+20%</span></div></div></article></div></div>
+<aside class="side"><div class="sidebox"><h3>提醒与推荐，按场合区分</h3><p>扫表时用带底色的标记。进入长文，浅底退掉，保留文字和图形。普通说明保持灰色。</p><p>同一指标优先单色。低彩度的主题灰用于常规条，推荐条加深。分类图、顺序图和有正负基准的图各选所需的一组。</p></div><div data-q="mark"></div></aside></div>
+<div class="titleline"><h2>色值查询</h2><span class="subtle">74 个角色　 /　30 个基础色阶　 /　点选查看变量</span></div>
+<div id="reader"><div class="line"><select id="category" aria-label="用途分组"></select><div id="codevalue"></div><button id="copy">复制变量</button></div><div id="chips"></div><p class="small" id="readerNote"></p></div>
+<div class="titleline"><h2>对比检查</h2><button data-open="implement" class="flat">查看检查方法 →</button></div><div id="verification"></div>
+<details class="fold"><summary>逐组核对当前主题的文字和图形</summary><div id="ratios"></div></details></section>
+<section class="chapter" id="story" data-label="研究复盘" hidden>
+<div class="headcopy"><h1>从 120 件作品到三套报告主题</h1><p>公开版研究方法与主要结论。保留配色与示例，省略原始记录。</p></div>
+<div class="trail"><aside id="trailnav"></aside><div id="historyBody"></div></div>
+</section>
+<section class="chapter" id="implement" data-label="工程接入" hidden>
+<div class="headcopy"><h1>把配色用到下一份报告</h1><p>工程资源可以离线使用。所有颜色在报告容器内生效。示例仅模拟查读和选中，不会访问业务系统。</p></div>
+<div class="homegrid"><div>
+<article class="prose"><h2>01　从可运行的样稿开始</h2><p>解压工程包，打开 <code>examples/index.html</code>。可分别查看验收日报、方案选型与中文长读，每份都能切换三套主题。接入时先复制两份样式文件，再给报告容器加上 <code>cc</code> 类和 <code>data-color</code> 属性。</p>
+<pre>&lt;link rel="stylesheet" href="styles/colors.css"&gt;
+&lt;link rel="stylesheet" href="styles/components.css"&gt;
+&lt;article class="cc" data-color="C07"&gt;
+  &lt;div class="cc-body"&gt;
+    &lt;p class="cc-decision"&gt;归档校验完成。&lt;/p&gt;
+    &lt;span class="cc-tag pass"&gt;✓ 通过&lt;/span&gt;
+  &lt;/div&gt;
+&lt;/article&gt;</pre>
+<p>表格定位和选中交互可复用 <code>examples/interactions.js</code>。只需要静态报告时，状态和文字仍可单独使用。生成单文件 HTML，可把样式和脚本内联，示例见工程包里的 <code>standalone.html</code>。</p>
+<h2>02　从 5.2 迁移</h2><p>旧版 58 个角色名全部保留，新增 16 个角色。使用 <code>--cc-series</code> 绘普通条，<code>--cc-barStrong</code> 绘重点条，<code>--cc-originalSeries</code> 供原数据色对照。通过和错误的底色改为透明，旧模板若手写了边框或红色链接，要按迁移表替换。</p>
+<details class="fold"><summary>按主题查 5.2 与 5.5 色值差异</summary><div class="themeTools"></div><div id="migration"></div></details>
+<h2>03　更改与复核</h2><p>只在解压副本中编辑 <code>palette.json</code>。共享功能色和主题私有色分开维护。运行下面的命令生成三个主题的变量文件、JSON 和检查记录。JSON 使用具名颜色与引用，三份文件按主题单独载入。</p>
+<pre>python3 tools/build.py
+python3 tools/build.py --check
+python3 tools/test.py</pre>
+<p>每套主题检查 107 个指定配对。普通文字以 4.5∶1 为目标，必要图形和边界以 3∶1 为目标。先按未舍入值判断，再显示小数。通过检查不等同于用户认可，也不覆盖所有叠色、色觉差异和第三方工具导入。</p>
+<p>将变更放回三个示例，核对中文换行、异常定位和热力表。若要回退，恢复整个旧版副本。正式测试报告里的视频、XMind、后端数据与子问题结构原样保留。</p></article>
+</div><aside class="side fixedside"><div class="sidebox"><h2>范围与版本</h2><p>此桌面浅色报告候选版已通过个人验收。手机、深色模式和新的内容模板都没有在这次验收中定稿。</p><p>工程包只含颜色、示例和工具。</p></div><div data-q="overall"></div></aside></div>
+</section>
+<footer class="tail"><span>个人配色研究　 /　5.5　 /　2026.12.18</span><span id="tailNote">候选版 · 已完成个人验收</span></footer>
+</main>
+<template id="tpl-daily"><article class="cc" data-color="C15"><div class="cc-head"><div><div class="cc-byline">交付手记　 /　发布复核　 /　模拟数据</div><h2>归档验收日报</h2></div><div class="cc-meta">12 月 13 日<strong>18 批 · 2 项错误</strong></div></div><div class="cc-body"><p class="cc-decision"><b>先处理两项错误</b>　<button type="button" class="cc-link" data-jump="T92">T92 重传文档索引</button>　<button type="button" class="cc-link" data-jump="T69">T69 补齐归档材料</button></p><div class="cc-sec"><h3><i>01</i>批次明细</h3><small>点击批号选中一行。数据条上限 30 分钟。</small></div><div class="cc-scroll"><table class="cc-table dense" aria-label="今日 18 个批次"><colgroup><col style="width:10%"><col style="width:13%"><col style="width:14%"><col style="width:9%"><col style="width:10%"><col style="width:11%"><col style="width:22%"><col style="width:11%"></colgroup><thead><tr><th scope="col">批号</th><th scope="col">处理标记</th><th scope="col">任务</th><th scope="col">分区</th><th scope="col">开始</th><th scope="col">文件数</th><th scope="col">用时 / 分</th><th scope="col">较昨日</th></tr></thead><tbody><tr><td><button class="cc-link" data-batch="T47" type="button" aria-pressed="false">T47</button></td><td><span class="cc-tag pass"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 8 3 3 7-7"/></svg>通过</span></td><td>图像归档</td><td>华东</td><td>08:00</td><td class="num">921</td><td><div class="cc-bars"><div aria-hidden="true" class="cc-rail"><i style="width:56.667%"></i></div><span>17</span></div></td><td class="num">-4%</td></tr><tr><td><button class="cc-link" data-batch="T16" type="button" aria-pressed="false">T16</button></td><td><span class="cc-tag info"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="6.5"/><path d="M8 7.3v4M8 4.6v.25"/></svg>说明</span></td><td>文档索引</td><td>华南</td><td>08:10</td><td class="num">518</td><td><div class="cc-bars"><div aria-hidden="true" class="cc-rail"><i style="width:26.667%"></i></div><span>8</span></div></td><td class="num">+11%</td></tr><tr><td><button class="cc-link" data-batch="T23" type="button" aria-pressed="false">T23</button></td><td><span class="cc-tag wait"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 1.6 15 14H1Z"/><path d="M8 6v3M8 11.4v.15"/></svg>待核</span></td><td>附件校验</td><td>华北</td><td>08:20</td><td class="num">609</td><td><div class="cc-bars"><div aria-hidden="true" class="cc-rail"><i style="width:60.000%"></i></div><span>18</span></div></td><td class="num">-7%</td></tr><tr><td><button class="cc-link" data-batch="T82" type="button" aria-pressed="false">T82</button></td><td><span class="cc-tag pass"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 8 3 3 7-7"/></svg>通过</span></td><td>样张预览</td><td>华东</td><td>08:30</td><td class="num">1,376</td><td><div class="cc-bars"><div aria-hidden="true" class="cc-rail"><i style="width:76.667%"></i></div><span>23</span></div></td><td class="num">-6%</td></tr><tr><td><button class="cc-link" data-batch="T37" type="button" aria-pressed="false">T37</button></td><td><span class="cc-tag recommend"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M8 .75 15.25 8 8 15.25.75 8Z"/></svg>推荐</span></td><td>导出清单</td><td>华南</td><td>08:40</td><td class="num">791</td><td><div class="cc-bars is-key"><div aria-hidden="true" class="cc-rail"><i style="width:63.333%"></i></div><span>19</span></div></td><td class="num">+3%</td></tr><tr><td><button class="cc-link" data-batch="T65" type="button" aria-pressed="false">T65</button></td><td><span class="cc-tag pass"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 8 3 3 7-7"/></svg>通过</span></td><td>副本同步</td><td>华北</td><td>08:50</td><td class="num">1,155</td><td><div class="cc-bars"><div aria-hidden="true" class="cc-rail"><i style="width:40.000%"></i></div><span>12</span></div></td><td class="num">-6%</td></tr><tr><td><button class="cc-link" data-batch="T14" type="button" aria-pressed="false">T14</button></td><td><span class="cc-tag pass"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 8 3 3 7-7"/></svg>通过</span></td><td>图像归档</td><td>华南</td><td>09:00</td><td class="num">492</td><td><div class="cc-bars"><div aria-hidden="true" class="cc-rail"><i style="width:70.000%"></i></div><span>21</span></div></td><td class="num">+7%</td></tr><tr><td><button class="cc-link" data-batch="T92" type="button" aria-pressed="false">T92</button></td><td><span class="cc-tag fail"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l8 8M12 4l-8 8"/></svg>重传</span></td><td>文档索引</td><td>华北</td><td>09:10</td><td class="num">1,506</td><td><div class="cc-bars"><div aria-hidden="true" class="cc-rail"><i style="width:86.667%"></i></div><span>26</span></div></td><td class="num">+3%</td></tr><tr><td><button class="cc-link" data-batch="T41" type="button" aria-pressed="false">T41</button></td><td><span class="cc-tag wait"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 1.6 15 14H1Z"/><path d="M8 6v3M8 11.4v.15"/></svg>待核</span></td><td>附件校验</td><td>华东</td><td>09:20</td><td class="num">843</td><td><div class="cc-bars"><div aria-hidden="true" class="cc-rail"><i style="width:53.333%"></i></div><span>16</span></div></td><td class="num">-7%</td></tr><tr><td><button class="cc-link" data-batch="T73" type="button" aria-pressed="false">T73</button></td><td><span class="cc-tag pass"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 8 3 3 7-7"/></svg>通过</span></td><td>样张预览</td><td>华南</td><td>09:30</td><td class="num">1,259</td><td><div class="cc-bars"><div aria-hidden="true" class="cc-rail"><i style="width:43.333%"></i></div><span>13</span></div></td><td class="num">-11%</td></tr><tr><td><button class="cc-link" data-batch="T38" type="button" aria-pressed="false">T38</button></td><td><span class="cc-tag pass"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 8 3 3 7-7"/></svg>通过</span></td><td>导出清单</td><td>华北</td><td>09:40</td><td class="num">804</td><td><div class="cc-bars"><div aria-hidden="true" class="cc-rail"><i style="width:63.333%"></i></div><span>19</span></div></td><td class="num">-1%</td></tr><tr><td><button class="cc-link" data-batch="T54" type="button" aria-pressed="false">T54</button></td><td><span class="cc-tag pass"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 8 3 3 7-7"/></svg>通过</span></td><td>副本同步</td><td>华东</td><td>09:50</td><td class="num">1,012</td><td><div class="cc-bars"><div aria-hidden="true" class="cc-rail"><i style="width:63.333%"></i></div><span>19</span></div></td><td class="num">-2%</td></tr><tr><td><button class="cc-link" data-batch="T69" type="button" aria-pressed="false">T69</button></td><td><span class="cc-tag fail"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l8 8M12 4l-8 8"/></svg>补件</span></td><td>图像归档</td><td>华北</td><td>10:00</td><td class="num">1,207</td><td><div class="cc-bars"><div aria-hidden="true" class="cc-rail"><i style="width:60.000%"></i></div><span>18</span></div></td><td class="num">-10%</td></tr><tr><td><button class="cc-link" data-batch="T18" type="button" aria-pressed="false">T18</button></td><td><span class="cc-tag pass"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 8 3 3 7-7"/></svg>通过</span></td><td>文档索引</td><td>华东</td><td>10:10</td><td class="num">544</td><td><div class="cc-bars"><div aria-hidden="true" class="cc-rail"><i style="width:26.667%"></i></div><span>8</span></div></td><td class="num">+3%</td></tr><tr><td><button class="cc-link" data-batch="T51" type="button" aria-pressed="false">T51</button></td><td><span class="cc-tag wait"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 1.6 15 14H1Z"/><path d="M8 6v3M8 11.4v.15"/></svg>待核</span></td><td>附件校验</td><td>华南</td><td>10:20</td><td class="num">973</td><td><div class="cc-bars"><div aria-hidden="true" class="cc-rail"><i style="width:83.333%"></i></div><span>25</span></div></td><td class="num">+6%</td></tr><tr><td><button class="cc-link" data-batch="T26" type="button" aria-pressed="false">T26</button></td><td><span class="cc-tag pass"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 8 3 3 7-7"/></svg>通过</span></td><td>样张预览</td><td>华北</td><td>10:30</td><td class="num">648</td><td><div class="cc-bars"><div aria-hidden="true" class="cc-rail"><i style="width:73.333%"></i></div><span>22</span></div></td><td class="num">-6%</td></tr><tr><td><button class="cc-link" data-batch="T35" type="button" aria-pressed="false">T35</button></td><td><span class="cc-tag pass"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 8 3 3 7-7"/></svg>通过</span></td><td>导出清单</td><td>华东</td><td>10:40</td><td class="num">765</td><td><div class="cc-bars"><div aria-hidden="true" class="cc-rail"><i style="width:50.000%"></i></div><span>15</span></div></td><td class="num">-10%</td></tr><tr><td><button class="cc-link" data-batch="T86" type="button" aria-pressed="false">T86</button></td><td><span class="cc-tag pass"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 8 3 3 7-7"/></svg>通过</span></td><td>副本同步</td><td>华南</td><td>10:50</td><td class="num">1,428</td><td><div class="cc-bars"><div aria-hidden="true" class="cc-rail"><i style="width:40.000%"></i></div><span>12</span></div></td><td class="num">+4%</td></tr></tbody></table></div><p class="cc-caption" style="margin-top:9px">正负号表示用时变化。推荐项仅作对照，待核项需人工确认。点击批号不会执行重传或修改记录。</p><div class="cc-sec"><h3><i>02</i>同一任务，三个分区</h3><small>用时 / 分钟</small></div><div class="cc-scroll"><table class="cc-grid" aria-label="各分区每项用时，单位为分钟"><thead><tr><th>分区</th><th>图像归档</th><th>文档索引</th><th>附件校验</th><th>样张预览</th><th>导出清单</th><th>副本同步</th></tr></thead><tbody><tr><th scope="row">华东</th><td data-level="3" data-ref="T47">17</td><td data-level="1" data-ref="T18">8</td><td data-level="3" data-ref="T41">16</td><td data-level="5" data-ref="T82">23</td><td data-level="3" data-ref="T35">15</td><td data-level="4" data-ref="T54">19</td></tr><tr><th scope="row">华南</th><td data-level="4" data-ref="T14">21</td><td data-level="1" data-ref="T16">8</td><td data-level="5" data-ref="T51">25</td><td data-level="2" data-ref="T73">13</td><td data-level="4" data-ref="T37">19</td><td data-level="2" data-ref="T86">12</td></tr><tr><th scope="row">华北</th><td data-level="4" data-ref="T69">18</td><td data-level="5" data-ref="T92">26</td><td data-level="4" data-ref="T23">18</td><td data-level="5" data-ref="T26">22</td><td data-level="4" data-ref="T38">19</td><td data-level="2" data-ref="T65">12</td></tr></tbody></table></div><div class="cc-key"><span><i data-level="1"></i>0–9</span><span><i data-level="2"></i>10–13</span><span><i data-level="3"></i>14–17</span><span><i data-level="4"></i>18–21</span><span><i data-level="5"></i>22 及以上</span></div><p>华北的文档索引用时最长，共 26 分钟。颜色表示用时，处理动作请看上表。</p><div class="cc-sec"><h3><i>03</i>十二天的处理时长</h3><small>12 月 1 日至 12 日</small></div><p class="cc-caption">实线圆点为 P90，虚线方点为中位数。图中单位为分钟。</p><div class="cc-scroll"><svg class="cc-plot" viewBox="0 0 820 208" role="img" aria-label="十二天用时分布，第七天 P90 最高，为 24 分钟。下方有逐日数据。"><path d="M48 169.0H774" stroke="var(--cc-line)"/><text x="33" y="174.0" text-anchor="end" font-size="15" fill="currentColor">0</text><path d="M48 117.0H774" stroke="var(--cc-line)"/><text x="33" y="122.0" text-anchor="end" font-size="15" fill="currentColor">10</text><path d="M48 65.0H774" stroke="var(--cc-line)"/><text x="33" y="70.0" text-anchor="end" font-size="15" fill="currentColor">20</text><path d="M48 13.0H774" stroke="var(--cc-line)"/><text x="33" y="18.0" text-anchor="end" font-size="15" fill="currentColor">30</text><text x="48" y="194" fill="currentColor" text-anchor="middle" font-size="15">1日</text><text x="114" y="194" fill="currentColor" text-anchor="middle" font-size="15">2日</text><text x="180" y="194" fill="currentColor" text-anchor="middle" font-size="15">3日</text><text x="246" y="194" fill="currentColor" text-anchor="middle" font-size="15">4日</text><text x="312" y="194" fill="currentColor" text-anchor="middle" font-size="15">5日</text><text x="378" y="194" fill="currentColor" text-anchor="middle" font-size="15">6日</text><text x="444" y="194" fill="currentColor" text-anchor="middle" font-size="15">7日</text><text x="510" y="194" fill="currentColor" text-anchor="middle" font-size="15">8日</text><text x="576" y="194" fill="currentColor" text-anchor="middle" font-size="15">9日</text><text x="642" y="194" fill="currentColor" text-anchor="middle" font-size="15">10日</text><text x="708" y="194" fill="currentColor" text-anchor="middle" font-size="15">11日</text><text x="774" y="194" fill="currentColor" text-anchor="middle" font-size="15">12日</text><polyline fill="none" stroke="var(--cc-trend)" stroke-width="3" stroke-dasharray="7 5" points="48,122.19999999999999 114,106.6 180,111.8 246,117.0 312,96.2 378,106.6 444,101.39999999999999 510,111.8 576,127.4 642,117.0 708,106.6 774,111.8"/><rect x="45" y="119.19999999999999" width="6" height="6" fill="var(--cc-page)" stroke="var(--cc-trend)" stroke-width="2"/><rect x="111" y="103.6" width="6" height="6" fill="var(--cc-page)" stroke="var(--cc-trend)" stroke-width="2"/><rect x="177" y="108.8" width="6" height="6" fill="var(--cc-page)" stroke="var(--cc-trend)" stroke-width="2"/><rect x="243" y="114.0" width="6" height="6" fill="var(--cc-page)" stroke="var(--cc-trend)" stroke-width="2"/><rect x="309" y="93.2" width="6" height="6" fill="var(--cc-page)" stroke="var(--cc-trend)" stroke-width="2"/><rect x="375" y="103.6" width="6" height="6" fill="var(--cc-page)" stroke="var(--cc-trend)" stroke-width="2"/><rect x="441" y="98.39999999999999" width="6" height="6" fill="var(--cc-page)" stroke="var(--cc-trend)" stroke-width="2"/><rect x="507" y="108.8" width="6" height="6" fill="var(--cc-page)" stroke="var(--cc-trend)" stroke-width="2"/><rect x="573" y="124.4" width="6" height="6" fill="var(--cc-page)" stroke="var(--cc-trend)" stroke-width="2"/><rect x="639" y="114.0" width="6" height="6" fill="var(--cc-page)" stroke="var(--cc-trend)" stroke-width="2"/><rect x="705" y="103.6" width="6" height="6" fill="var(--cc-page)" stroke="var(--cc-trend)" stroke-width="2"/><rect x="771" y="108.8" width="6" height="6" fill="var(--cc-page)" stroke="var(--cc-trend)" stroke-width="2"/><polyline fill="none" stroke="var(--cc-trendStrong)" stroke-width="3" stroke-dasharray="none" points="48,91.0 114,65.0 180,75.39999999999999 246,80.6 312,54.599999999999994 378,70.2 444,44.19999999999999 510,75.39999999999999 576,96.2 642,80.6 708,70.2 774,75.39999999999999"/><circle cx="48" cy="91.0" r="4" fill="var(--cc-trendStrong)"/><circle cx="114" cy="65.0" r="4" fill="var(--cc-trendStrong)"/><circle cx="180" cy="75.39999999999999" r="4" fill="var(--cc-trendStrong)"/><circle cx="246" cy="80.6" r="4" fill="var(--cc-trendStrong)"/><circle cx="312" cy="54.599999999999994" r="4" fill="var(--cc-trendStrong)"/><circle cx="378" cy="70.2" r="4" fill="var(--cc-trendStrong)"/><circle cx="444" cy="44.19999999999999" r="4" fill="var(--cc-trendStrong)"/><circle cx="510" cy="75.39999999999999" r="4" fill="var(--cc-trendStrong)"/><circle cx="576" cy="96.2" r="4" fill="var(--cc-trendStrong)"/><circle cx="642" cy="80.6" r="4" fill="var(--cc-trendStrong)"/><circle cx="708" cy="70.2" r="4" fill="var(--cc-trendStrong)"/><circle cx="774" cy="75.39999999999999" r="4" fill="var(--cc-trendStrong)"/><text x="444" y="33.19999999999999" text-anchor="middle" font-weight="600" fill="var(--cc-ink)">24 分</text></svg></div><details><summary>查看逐日数值</summary><div class="cc-scroll"><table class="cc-table" style="min-width:650px"><thead><tr><th>12 月</th><th>1日</th><th>2日</th><th>3日</th><th>4日</th><th>5日</th><th>6日</th><th>7日</th><th>8日</th><th>9日</th><th>10日</th><th>11日</th><th>12日</th></tr></thead><tbody><tr><th scope="row">中位数</th><td>9</td><td>12</td><td>11</td><td>10</td><td>14</td><td>12</td><td>13</td><td>11</td><td>8</td><td>10</td><td>12</td><td>11</td></tr><tr><th scope="row">P90</th><td>15</td><td>20</td><td>18</td><td>17</td><td>22</td><td>19</td><td>24</td><td>18</td><td>14</td><td>17</td><td>19</td><td>18</td></tr></tbody></table></div><p>P90 表示第 90 百分位。本图是前十二天的模拟汇总，不含今日批次。</p></details></div></article></template><template id="tpl-choice"><article class="cc" data-color="C15"><div class="cc-head"><div><div class="cc-byline">工具笔记　 /　方案选型</div><h2>五份试读稿能一次发完吗？</h2></div><div class="cc-meta">假设的上限<strong>18 MiB</strong></div></div><div class="cc-body"><p class="cc-decision"><b>选择 ZIP 级别 6。</b> 五份原稿压缩后是 17.69 MiB，可以一次发送。级别 9 只再减少 5,741 字节。</p><div class="cc-sec"><h3><i>01</i>体积对照</h3><small>色条以原稿合计为上限</small></div><div class="cc-scroll"><table class="cc-table compare" style="min-width:585px"><colgroup><col style="width:22%"><col style="width:34%"><col style="width:25%"><col style="width:19%"></colgroup><thead><tr><th>方案</th><th>体积 / MiB</th><th>精确字节</th><th>判断</th></tr></thead><tbody><tr><td>原稿合计</td><td><div class="cc-bars"><div aria-hidden="true" class="cc-rail"><i style="width:100.000%"></i></div><span>25.78</span></div></td><td>27,035,964</td><td>超限</td></tr><tr><td>ZIP · 1</td><td><div class="cc-bars"><div aria-hidden="true" class="cc-rail"><i style="width:70.146%"></i></div><span>18.09</span></div></td><td>18,964,777</td><td>超限</td></tr><tr><td>ZIP · 6</td><td><div class="cc-bars is-key"><div aria-hidden="true" class="cc-rail"><i style="width:68.596%"></i></div><span>17.69</span></div></td><td>18,545,652</td><td><span class="cc-tag recommend"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M8 .75 15.25 8 8 15.25.75 8Z"/></svg>推荐</span></td></tr><tr><td>ZIP · 9</td><td><div class="cc-bars"><div aria-hidden="true" class="cc-rail"><i style="width:68.575%"></i></div><span>17.68</span></div></td><td>18,539,911</td><td>可选</td></tr></tbody></table></div><div class="cc-sec"><h3><i>02</i>改变结论的条件</h3><small></small></div><p class="cc-inline"><span class="cc-tag wait"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 1.6 15 14H1Z"/><path d="M8 6v3M8 11.4v.15"/></svg>待核</span> 如果对方写的是 18 MB，上限只有 18,000,000 字节。这三个压缩包都要拆分。</p><div class="cc-run"><button type="button" class="cc-btn primary" data-more aria-expanded="false">看计算过程</button><button class="cc-btn" type="button" disabled>示例不发送</button></div><div class="cc-focus" hidden data-explain>18 × 1,048,576 = 18,874,368 字节。级别 6 还剩 328,716 字节。五份文件沿用第一阶段的离线审阅稿，三档按相同文件顺序与时间戳压缩，解压后逐字节一致。未测处理速度。</div></div></article></template><template id="tpl-essay"><article class="cc" data-color="C15"><div class="cc-head"><div><div class="cc-byline">研究札记　 /　中文长读</div><h2>为什么会选中三种不同的颜色？</h2></div><div class="cc-meta">阅读笔记<strong>03</strong></div></div><div class="cc-body"><div class="cc-read">
+<p class="cc-decision">同一个人看同一份报告，愿意留着每天读的版本，和准备署名发给同事的版本，可能用着完全不同的颜色。</p><div class="cc-sec"><h3><i>01</i>先说清楚要做什么</h3><small></small></div><p>早上打开周报，你想尽快找到本周最值得试的项目。晚一点，轮到你向同事说明取舍，你可能先看标题是否得体、结论是否清楚。两个时刻都需要好设计，衡量它们的方式却不同。</p>
+<p>这也是为什么一次「三份都好」值得原样保留。它表达了接受范围。等到要从中挑一份常读时，<mark>首选才回答了具体用途</mark>。</p><div class="cc-sec"><h3><i>02</i>让颜色承担清楚的含义</h3><small></small></div><p class="cc-inline"><span class="cc-tag recommend"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M8 .75 15.25 8 8 15.25.75 8Z"/></svg>推荐</span> 在一段说明里，深蓝色的推荐文字已经能和灰色注释分开。放进一张十八行的批次表，如果人要从中找出那一项，浅蓝底就有了用处。</p>
+<p>同样，一条浅金色提醒可以帮助眼睛定位。若每一段都铺上色块，真正需要读者停下来的地方反倒很难辨认。</p><div class="cc-sec"><h3><i>03</i>保留能跨越配色的线索</h3><small></small></div><p>章节编号总在相同的位置，结论前有短线，批号和动作靠在一起。换了纸面冷暖，读者仍然知道应当从哪里开始。这些习惯可以跟随不同的报告一起出现。</p>
+<details><summary>这段文字的依据</summary>配色专项第三至第五阶段的个人选择与模拟示例。开头是说明场景，未记录实际阅读轨迹，也未测过同事能否辨认作者。</details></div></div></article></template><script id="contents" type="application/json">{"story":{"sections":[["三套身份色","更换页首、纸面和数据条时，保持编号、单位、字段起点与错误语义一致。适合自己阅读、值得欣赏、愿意署名分别判断。"],["广泛采样与复看","观察 120 件样本。以 19 组同文配色复看，补测色相、彩度、底面、冷暖、搭配、面积、中性灰和状态。保留浅色阅读面，强调色用于有明确用途的区域。"],["跨场景验证","四种场景、两套版式、三套配色形成 24 份报告。数据密集时先看字段定位和横向对齐，长文更关注连续阅读。保留编辑排版的表达空间。"],["组件回到页面","单独检测可读的色块，放到一张表里仍可能抢占同一个视觉层级。推荐和提醒在表内铺浅底，在段落中去底。背景、面积和上下文一起决定辨识效果。"],["验收与边界","普通条降低彩度后与页首保持亲缘关系，状态色从主题抽离。动作靠近批号，使用文字、轮廓和符号。候选版已获单人验收，不外推至所有用户。强制颜色与灰度等限制见配套审查报告。"]],"rules":[["确认","个人阅读优先","先找结论、核对数值、连续阅读，再看装饰。主场景是电脑端。","这些是设计侧重，量表和计时不同，不能相加造出综合分。"],["保留","一个家族，三种底色","C15 酒红象牙白、C07 暖白墨蓝、C12 深蓝朱红共享编号、结论线、单位与字段起点。","没有同事参与作者辨识测试。F01 依据没填，不代猜。"],["候选","首屏先展示 C15","个人预览从 C15 开始。选型可先比 C07 与 C12，长读可试 C07 或 C15，密集数据保留 C12。","预览起点不代表所有报告都必须使用此主题。"],["保留","精密数据与编辑排版","表格对齐数字，结论前置。长读示例用 17px 字、约 38em 版心、1.65 行高。","主题编辑版在欣赏上有 4 次单选，更有表现力的标题与主题插画仍可用。"],["保留","小面积强调","页首保留固定识别色。先靠字重和位置突出结论，避免图标、色带、按钮同时争夺注意。","不按固定面积比例排版。与主题一致的插画可以保留。视觉重心应仍指向内容。"],["确认","红色只标表内错误","红框、叉号和明确动作词一起出现。三套保留原刊头色和品牌色阶。链接与操作改为共用蓝。","负数、跌幅、普通提醒不默认标红。原色板中的红色仍可用于固定品牌装饰。"],["确认","通过与选中分开","勾和通过文字一律 #0E6027，无底无框。选中用浅色行底、左蓝线与批号反白。","使用动作词和独立标记。不要把选中表示成通过。"],["保留","识别与协调各有版本","扫表用浅蓝底深蓝推荐、浅金底深棕待核。说明段落用深蓝或深琥珀文字加符号。","两题分别只在 C07、C15 比过。密集报告整页感受另记。"],["保留","按主题调和数据色","普通条低彩度，重点条同色加深并附文字。C07、C12 保留原色可选。","高彩度不一概取消。A1、A2 协调更偏原色，A3 两项均选调和。"],["保留","图表只用必要的颜色","相同指标用一组色。无序类别、深浅顺序、有正负中心各选相应编码。图表保留单位、数值、形状和图例。","四个分类色只在需要时用，数量多时优先直接标注、拆图。章内主题色不能覆盖错误语义。"],["已验收","缩短核对路径","增加两条可定位的错误摘要，批号与动作相邻。点击后滚动并标出对应行。","未记录视线或速度，不能断言列距是原因。保留 5.4 分列位置供比较。"],["已验收","拉开 C12 热力表深浅","只在 C12 调整最深两档。用 5.4 C1 同一批数据对照，数字和五档阈值不变。","其他两套保留原阶。色块差异扩大不等于阅读问题已解决。"]]},"palette":{"version":"1.0-rc.1","default":"C15","description":"浅色桌面报告。先选主题，组件只取角色。亮底下使用；不同背景需重验。","groups":[["阅读与结构",{"page":"阅读纸面","surface":"白色浮层","ink":"正文","sub":"辅文","line":"分隔","track":"图轨","control":"控件边界","link":"链接","focus":"焦点","denseInk":"图内深字"}],["页首与强调",{"mast":"页首","headline":"标题","deck":"副题","key":"页首识别色","mastAction":"页首按钮","onMastAction":"按钮字","mark":"交互强调","wash":"说明底","series":"常规条","extra":"次要数据"}],["可操作状态",{"action":"主按钮","onAction":"按钮字","hover":"悬停","pressed":"按下","selected":"选中底","selection":"选中标记","hoverRow":"经过行","disabled":"禁用底","onDisabled":"禁用字","visited":"已读链接"}],["信息状态",{"pass":"通过","passBg":"通过背景","wait":"待核文字","waitBg":"待核底","fail":"异常","failBg":"错误背景","recommend":"推荐","recommendBg":"推荐底","info":"说明","infoBg":"说明底"}],["状态补充",{"waitText":"段落提醒","guide":"普通图注"}],["数据补充",{"originalSeries":"原数据色","barStrong":"重点条","trend":"中位数","trendStrong":"P90"}],["分类",{"cat1":"类别 1","cat2":"类别 2","cat3":"类别 3","cat4":"类别 4"}],["顺序与格内文字",{"seq1":"第 1 档","onSeq1":"档内字 1","seq2":"第 2 档","onSeq2":"档内字 2","seq3":"第 3 档","onSeq3":"档内字 3","seq4":"第 4 档","onSeq4":"档内字 4","seq5":"第 5 档","onSeq5":"档内字 5"}],["围绕中点的变化",{"div1":"偏差 −2","onDiv1":"格内字 1","div2":"偏差 −1","onDiv2":"格内字 2","div3":"偏差 0","onDiv3":"格内字 3","div4":"偏差 +1","onDiv4":"格内字 4","div5":"偏差 +2","onDiv5":"格内字 5"}],["页首装饰",{"ribbon1":"色带 1","ribbon2":"色带 2","ribbon3":"色带 3","ribbon4":"色带 4"}]],"shared":{"surface":"#FFFFFF","denseInk":"#000000","action":"#00539A","onAction":"#FFFFFF","hover":"#003A6D","pressed":"#062F54","link":"#00539A","visited":"#354965","focus":"#00539A","selection":"#00539A","mark":"#00539A","wash":"#E5F6FF","recommend":"#003A6D","recommendBg":"#E5F6FF","passBg":"transparent","fail":"#A2191F","failBg":"transparent","info":"#4D5358","infoBg":"transparent","wait":"#453400","waitBg":"#FFEBB3","waitText":"#684E00","guide":"#4D5358","pass":"#0E6027"},"themes":{"C07":{"name":"暖白 × 墨蓝 × 赭红","values":{"page":"#FFFCF5","ink":"#172C43","sub":"#4C5C6C","line":"#CED0D0","track":"#EAE9E5","mast":"#F6ECDB","headline":"#172C43","deck":"#2D3F52","key":"#963D1F","mastAction":"#172C43","onMastAction":"#F6ECDB","series":"#627484","extra":"#4C5C6C","control":"#697785","selected":"#E9EBE9","hoverRow":"#F5F4EF","disabled":"#E9E8E5","onDisabled":"#4C5C6C","cat1":"#46647D","cat2":"#206866","cat3":"#685497","cat4":"#855D1C","seq1":"#FFFCF5","seq2":"#D8DAD9","seq3":"#B0B8BC","seq4":"#8996A0","seq5":"#627484","div1":"#206866","div2":"#A7CFC7","div3":"#FFFCF5","div4":"#BCB0D9","div5":"#554082","ribbon1":"#172C43","ribbon2":"#386678","ribbon3":"#DCBF90","ribbon4":"#A34528","originalSeries":"#275477","barStrong":"#46647D","trend":"#627484","trendStrong":"#46647D","onSeq1":"#172C43","onSeq2":"#172C43","onSeq3":"#172C43","onSeq4":"#172C43","onSeq5":"#FFFFFF","onDiv1":"#FFFFFF","onDiv2":"#172C43","onDiv3":"#172C43","onDiv4":"#172C43","onDiv5":"#FFFFFF"},"ramps":{"neutral":["#FFFCF5","#F3F2EC","#E5E5E2","#CDD0D0","#AEB4B9","#8E98A1","#75818E","#4C5C6C","#2F4256","#172C43"],"primary":["#F3F2EC","#CACECE","#A3ABB1","#7D8994","#596878","#37495D","#172C43","#112235","#0B1828","#060F1B"],"accent":["#FBF3EB","#EED5C9","#E0B6A7","#D19986","#C17B66","#B15E46","#9F3F25","#81321C","#652514","#4A190C"]}},"C12":{"name":"深蓝 × 朱红","values":{"page":"#F5F8F9","ink":"#1C2A42","sub":"#4E596C","line":"#C7CDD3","track":"#E1E5E9","mast":"#29314F","headline":"#FFFFFF","deck":"#EAEAED","key":"#FF796C","mastAction":"#FFFFFF","onMastAction":"#29314F","series":"#697185","extra":"#4E596C","control":"#687485","selected":"#DFE3E8","hoverRow":"#EAEEF1","disabled":"#E0E5E8","onDisabled":"#4E596C","cat1":"#53607F","cat2":"#206866","cat3":"#685497","cat4":"#855D1C","seq1":"#F5F8F9","seq2":"#D2D6DC","seq3":"#AFB4BF","seq4":"#96A5BB","seq5":"#455470","div1":"#206866","div2":"#A7CFC7","div3":"#F5F8F9","div4":"#BCB0D9","div5":"#554082","ribbon1":"#263456","ribbon2":"#C12130","ribbon3":"#EF3737","ribbon4":"#FF6C5A","originalSeries":"#253254","barStrong":"#53607F","trend":"#697185","trendStrong":"#53607F","onSeq1":"#1C2A42","onSeq2":"#1C2A42","onSeq3":"#1C2A42","onSeq4":"#1C2A42","onSeq5":"#FFFFFF","onDiv1":"#FFFFFF","onDiv2":"#1C2A42","onDiv3":"#1C2A42","onDiv4":"#1C2A42","onDiv5":"#FFFFFF"},"ramps":{"neutral":["#F5F8F9","#EAEEF0","#DDE1E5","#C6CCD3","#A9B0BB","#8B95A2","#737E8E","#4E596C","#323F55","#1C2A42"],"primary":["#EBEEF1","#C7CCD4","#A4AAB8","#838A9D","#636B82","#454D68","#29314F","#20263F","#161C30","#0E1221"],"accent":["#F4EFF0","#F0D0CF","#EAB1AE","#E2928F","#D8726F","#CC5051","#BF2431","#9C1B26","#7A131C","#5A0B12"]}},"C15":{"name":"酒红 × 象牙白","values":{"page":"#FFFBF2","ink":"#382025","sub":"#665254","line":"#D5CDC7","track":"#EDE7E0","mast":"#711D32","headline":"#FFF6E6","deck":"#F1E0D4","key":"#F4D2A3","mastAction":"#FFF6E6","onMastAction":"#711D32","series":"#7F6A79","extra":"#665254","control":"#816D6D","selected":"#EDE6E0","hoverRow":"#F6F1EA","disabled":"#EDE6DE","onDisabled":"#665254","cat1":"#74556C","cat2":"#206866","cat3":"#685497","cat4":"#855D1C","seq1":"#FFFBF2","seq2":"#DFD7D4","seq3":"#BFB2B6","seq4":"#9F8E97","seq5":"#7F6A79","div1":"#206866","div2":"#A7CFC7","div3":"#FFFBF2","div4":"#BCB0D9","div5":"#554082","ribbon1":"#4D1831","ribbon2":"#922947","ribbon3":"#D49173","ribbon4":"#EFD3A8","originalSeries":"#4B3545","barStrong":"#74556C","trend":"#7F6A79","trendStrong":"#74556C","onSeq1":"#382025","onSeq2":"#382025","onSeq3":"#382025","onSeq4":"#382025","onSeq5":"#FFFFFF","onDiv1":"#FFFFFF","onDiv2":"#382025","onDiv3":"#382025","onDiv4":"#382025","onDiv5":"#FFFFFF"},"ramps":{"neutral":["#FFFBF2","#F5F0E8","#E9E2DB","#D5CCC6","#BBAEAA","#A0908E","#8A7878","#665254","#4D363A","#382025"],"primary":["#F9F0E8","#E4CBC7","#CEA8A7","#B88587","#A16369","#89414D","#711D32","#5B1627","#460F1C","#320812"],"accent":["#FBF1EA","#ECCFCD","#DDAEB1","#CC8E95","#BB6D7B","#A84C61","#942849","#781F3A","#5D162C","#440D1E"]}}}},"tests":{"C07":[{"fg":"ink","bg":"page","ratio":13.8688,"target":4.5},{"fg":"sub","bg":"page","ratio":6.709226,"target":4.5},{"fg":"link","bg":"page","ratio":7.579612,"target":4.5},{"fg":"visited","bg":"page","ratio":8.940616,"target":4.5},{"fg":"pass","bg":"page","ratio":7.531713,"target":4.5},{"fg":"fail","bg":"page","ratio":7.60438,"target":4.5},{"fg":"info","bg":"page","ratio":7.608162,"target":4.5},{"fg":"waitText","bg":"page","ratio":7.65193,"target":4.5},{"fg":"recommend","bg":"page","ratio":11.223516,"target":4.5},{"fg":"mark","bg":"page","ratio":7.579612,"target":4.5},{"fg":"guide","bg":"page","ratio":7.608162,"target":4.5},{"fg":"selection","bg":"page","ratio":7.579612,"target":4.5},{"fg":"control","bg":"page","ratio":4.476704,"target":3},{"fg":"action","bg":"page","ratio":7.579612,"target":3},{"fg":"focus","bg":"page","ratio":7.579612,"target":3},{"fg":"ink","bg":"surface","ratio":14.210754,"target":4.5},{"fg":"sub","bg":"surface","ratio":6.874651,"target":4.5},{"fg":"link","bg":"surface","ratio":7.766498,"target":4.5},{"fg":"visited","bg":"surface","ratio":9.161059,"target":4.5},{"fg":"pass","bg":"surface","ratio":7.717417,"target":4.5},{"fg":"fail","bg":"surface","ratio":7.791877,"target":4.5},{"fg":"info","bg":"surface","ratio":7.795752,"target":4.5},{"fg":"waitText","bg":"surface","ratio":7.840599,"target":4.5},{"fg":"recommend","bg":"surface","ratio":11.500247,"target":4.5},{"fg":"mark","bg":"surface","ratio":7.766498,"target":4.5},{"fg":"guide","bg":"surface","ratio":7.795752,"target":4.5},{"fg":"selection","bg":"surface","ratio":7.766498,"target":4.5},{"fg":"control","bg":"surface","ratio":4.587083,"target":3},{"fg":"action","bg":"surface","ratio":7.766498,"target":3},{"fg":"focus","bg":"surface","ratio":7.766498,"target":3},{"fg":"ink","bg":"selected","ratio":11.859009,"target":4.5},{"fg":"sub","bg":"selected","ratio":5.736962,"target":4.5},{"fg":"link","bg":"selected","ratio":6.481216,"target":4.5},{"fg":"visited","bg":"selected","ratio":7.644991,"target":4.5},{"fg":"pass","bg":"selected","ratio":6.440258,"target":4.5},{"fg":"fail","bg":"selected","ratio":6.502395,"target":4.5},{"fg":"info","bg":"selected","ratio":6.505629,"target":4.5},{"fg":"waitText","bg":"selected","ratio":6.543054,"target":4.5},{"fg":"recommend","bg":"selected","ratio":9.597065,"target":4.5},{"fg":"mark","bg":"selected","ratio":6.481216,"target":4.5},{"fg":"guide","bg":"selected","ratio":6.505629,"target":4.5},{"fg":"selection","bg":"selected","ratio":6.481216,"target":4.5},{"fg":"control","bg":"selected","ratio":3.827964,"target":3},{"fg":"action","bg":"selected","ratio":6.481216,"target":3},{"fg":"focus","bg":"selected","ratio":6.481216,"target":3},{"fg":"ink","bg":"hoverRow","ratio":12.904155,"target":4.5},{"fg":"sub","bg":"hoverRow","ratio":6.242566,"target":4.5},{"fg":"link","bg":"hoverRow","ratio":7.052412,"target":4.5},{"fg":"visited","bg":"hoverRow","ratio":8.318751,"target":4.5},{"fg":"pass","bg":"hoverRow","ratio":7.007844,"target":4.5},{"fg":"fail","bg":"hoverRow","ratio":7.075457,"target":4.5},{"fg":"info","bg":"hoverRow","ratio":7.078976,"target":4.5},{"fg":"waitText","bg":"hoverRow","ratio":7.1197,"target":4.5},{"fg":"recommend","bg":"hoverRow","ratio":10.442864,"target":4.5},{"fg":"mark","bg":"hoverRow","ratio":7.052412,"target":4.5},{"fg":"guide","bg":"hoverRow","ratio":7.078976,"target":4.5},{"fg":"selection","bg":"hoverRow","ratio":7.052412,"target":4.5},{"fg":"control","bg":"hoverRow","ratio":4.165326,"target":3},{"fg":"action","bg":"hoverRow","ratio":7.052412,"target":3},{"fg":"focus","bg":"hoverRow","ratio":7.052412,"target":3},{"fg":"ink","bg":"wash","ratio":12.828867,"target":4.5},{"fg":"sub","bg":"wash","ratio":6.206144,"target":4.5},{"fg":"ink","bg":"recommendBg","ratio":12.828867,"target":4.5},{"fg":"sub","bg":"recommendBg","ratio":6.206144,"target":4.5},{"fg":"ink","bg":"waitBg","ratio":12.036013,"target":4.5},{"fg":"sub","bg":"waitBg","ratio":5.82259,"target":4.5},{"fg":"headline","bg":"mast","ratio":12.139802,"target":4.5},{"fg":"deck","bg":"mast","ratio":9.226219,"target":4.5},{"fg":"key","bg":"mast","ratio":6.011764,"target":4.5},{"fg":"recommend","bg":"recommendBg","ratio":10.381935,"target":4.5},{"fg":"wait","bg":"waitBg","ratio":10.197154,"target":4.5},{"fg":"onDisabled","bg":"disabled","ratio":5.610633,"target":4.5},{"fg":"onMastAction","bg":"mastAction","ratio":12.139802,"target":4.5},{"fg":"onAction","bg":"action","ratio":7.766498,"target":4.5},{"fg":"onAction","bg":"hover","ratio":11.500247,"target":4.5},{"fg":"onAction","bg":"pressed","ratio":13.615425,"target":4.5},{"fg":"mastAction","bg":"mast","ratio":12.139802,"target":3},{"fg":"series","bg":"page","ratio":4.710684,"target":3},{"fg":"series","bg":"track","ratio":3.973053,"target":3},{"fg":"barStrong","bg":"page","ratio":6.064553,"target":3},{"fg":"barStrong","bg":"track","ratio":5.114924,"target":3},{"fg":"trend","bg":"page","ratio":4.710684,"target":3},{"fg":"trend","bg":"track","ratio":3.973053,"target":3},{"fg":"trendStrong","bg":"page","ratio":6.064553,"target":3},{"fg":"trendStrong","bg":"track","ratio":5.114924,"target":3},{"fg":"originalSeries","bg":"page","ratio":7.820072,"target":3},{"fg":"originalSeries","bg":"track","ratio":6.595552,"target":3},{"fg":"extra","bg":"page","ratio":6.709226,"target":3},{"fg":"extra","bg":"track","ratio":5.65865,"target":3},{"fg":"cat1","bg":"page","ratio":6.064553,"target":3},{"fg":"cat1","bg":"track","ratio":5.114924,"target":3},{"fg":"cat2","bg":"page","ratio":6.338423,"target":3},{"fg":"cat2","bg":"track","ratio":5.345909,"target":3},{"fg":"cat3","bg":"page","ratio":6.203714,"target":3},{"fg":"cat3","bg":"track","ratio":5.232294,"target":3},{"fg":"cat4","bg":"page","ratio":5.725062,"target":3},{"fg":"cat4","bg":"track","ratio":4.828592,"target":3},{"fg":"onSeq1","bg":"seq1","ratio":13.8688,"target":4.5},{"fg":"onDiv1","bg":"div1","ratio":6.494706,"target":4.5},{"fg":"onSeq2","bg":"seq2","ratio":10.116906,"target":4.5},{"fg":"onDiv2","bg":"div2","ratio":8.386329,"target":4.5},{"fg":"onSeq3","bg":"seq3","ratio":7.056915,"target":4.5},{"fg":"onDiv3","bg":"div3","ratio":13.8688,"target":4.5},{"fg":"onSeq4","bg":"seq4","ratio":4.692137,"target":4.5},{"fg":"onDiv4","bg":"div4","ratio":7.004114,"target":4.5},{"fg":"onSeq5","bg":"seq5","ratio":4.826833,"target":4.5},{"fg":"onDiv5","bg":"div5","ratio":8.599655,"target":4.5}],"C12":[{"fg":"ink","bg":"page","ratio":13.484755,"target":4.5},{"fg":"sub","bg":"page","ratio":6.62664,"target":4.5},{"fg":"link","bg":"page","ratio":7.277344,"target":4.5},{"fg":"visited","bg":"page","ratio":8.584073,"target":4.5},{"fg":"pass","bg":"page","ratio":7.231355,"target":4.5},{"fg":"fail","bg":"page","ratio":7.301125,"target":4.5},{"fg":"info","bg":"page","ratio":7.304756,"target":4.5},{"fg":"waitText","bg":"page","ratio":7.346778,"target":4.5},{"fg":"recommend","bg":"page","ratio":10.775932,"target":4.5},{"fg":"mark","bg":"page","ratio":7.277344,"target":4.5},{"fg":"guide","bg":"page","ratio":7.304756,"target":4.5},{"fg":"selection","bg":"page","ratio":7.277344,"target":4.5},{"fg":"control","bg":"page","ratio":4.446402,"target":3},{"fg":"action","bg":"page","ratio":7.277344,"target":3},{"fg":"focus","bg":"page","ratio":7.277344,"target":3},{"fg":"ink","bg":"surface","ratio":14.391146,"target":4.5},{"fg":"sub","bg":"surface","ratio":7.072056,"target":4.5},{"fg":"link","bg":"surface","ratio":7.766498,"target":4.5},{"fg":"visited","bg":"surface","ratio":9.161059,"target":4.5},{"fg":"pass","bg":"surface","ratio":7.717417,"target":4.5},{"fg":"fail","bg":"surface","ratio":7.791877,"target":4.5},{"fg":"info","bg":"surface","ratio":7.795752,"target":4.5},{"fg":"waitText","bg":"surface","ratio":7.840599,"target":4.5},{"fg":"recommend","bg":"surface","ratio":11.500247,"target":4.5},{"fg":"mark","bg":"surface","ratio":7.766498,"target":4.5},{"fg":"guide","bg":"surface","ratio":7.795752,"target":4.5},{"fg":"selection","bg":"surface","ratio":7.766498,"target":4.5},{"fg":"control","bg":"surface","ratio":4.745271,"target":3},{"fg":"action","bg":"surface","ratio":7.766498,"target":3},{"fg":"focus","bg":"surface","ratio":7.766498,"target":3},{"fg":"ink","bg":"selected","ratio":11.163739,"target":4.5},{"fg":"sub","bg":"selected","ratio":5.486052,"target":4.5},{"fg":"link","bg":"selected","ratio":6.024757,"target":4.5},{"fg":"visited","bg":"selected","ratio":7.106569,"target":4.5},{"fg":"pass","bg":"selected","ratio":5.986683,"target":4.5},{"fg":"fail","bg":"selected","ratio":6.044444,"target":4.5},{"fg":"info","bg":"selected","ratio":6.04745,"target":4.5},{"fg":"waitText","bg":"selected","ratio":6.082239,"target":4.5},{"fg":"recommend","bg":"selected","ratio":8.921162,"target":4.5},{"fg":"mark","bg":"selected","ratio":6.024757,"target":4.5},{"fg":"guide","bg":"selected","ratio":6.04745,"target":4.5},{"fg":"selection","bg":"selected","ratio":6.024757,"target":4.5},{"fg":"control","bg":"selected","ratio":3.68108,"target":3},{"fg":"action","bg":"selected","ratio":6.024757,"target":3},{"fg":"focus","bg":"selected","ratio":6.024757,"target":3},{"fg":"ink","bg":"hoverRow","ratio":12.334222,"target":4.5},{"fg":"sub","bg":"hoverRow","ratio":6.061248,"target":4.5},{"fg":"link","bg":"hoverRow","ratio":6.656434,"target":4.5},{"fg":"visited","bg":"hoverRow","ratio":7.851671,"target":4.5},{"fg":"pass","bg":"hoverRow","ratio":6.614368,"target":4.5},{"fg":"fail","bg":"hoverRow","ratio":6.678185,"target":4.5},{"fg":"info","bg":"hoverRow","ratio":6.681506,"target":4.5},{"fg":"waitText","bg":"hoverRow","ratio":6.719943,"target":4.5},{"fg":"recommend","bg":"hoverRow","ratio":9.856519,"target":4.5},{"fg":"mark","bg":"hoverRow","ratio":6.656434,"target":4.5},{"fg":"guide","bg":"hoverRow","ratio":6.681506,"target":4.5},{"fg":"selection","bg":"hoverRow","ratio":6.656434,"target":4.5},{"fg":"control","bg":"hoverRow","ratio":4.06703,"target":3},{"fg":"action","bg":"hoverRow","ratio":6.656434,"target":3},{"fg":"focus","bg":"hoverRow","ratio":6.656434,"target":3},{"fg":"ink","bg":"wash","ratio":12.991717,"target":4.5},{"fg":"sub","bg":"wash","ratio":6.384352,"target":4.5},{"fg":"ink","bg":"recommendBg","ratio":12.991717,"target":4.5},{"fg":"sub","bg":"recommendBg","ratio":6.384352,"target":4.5},{"fg":"ink","bg":"waitBg","ratio":12.188799,"target":4.5},{"fg":"sub","bg":"waitBg","ratio":5.989784,"target":4.5},{"fg":"headline","bg":"mast","ratio":12.754241,"target":4.5},{"fg":"deck","bg":"mast","ratio":10.622763,"target":4.5},{"fg":"key","bg":"mast","ratio":4.982348,"target":4.5},{"fg":"recommend","bg":"recommendBg","ratio":10.381935,"target":4.5},{"fg":"wait","bg":"waitBg","ratio":10.197154,"target":4.5},{"fg":"onDisabled","bg":"disabled","ratio":5.570902,"target":4.5},{"fg":"onMastAction","bg":"mastAction","ratio":12.754241,"target":4.5},{"fg":"onAction","bg":"action","ratio":7.766498,"target":4.5},{"fg":"onAction","bg":"hover","ratio":11.500247,"target":4.5},{"fg":"onAction","bg":"pressed","ratio":13.615425,"target":4.5},{"fg":"mastAction","bg":"mast","ratio":12.754241,"target":3},{"fg":"series","bg":"page","ratio":4.574649,"target":3},{"fg":"series","bg":"track","ratio":3.85593,"target":3},{"fg":"barStrong","bg":"page","ratio":5.878386,"target":3},{"fg":"barStrong","bg":"track","ratio":4.954838,"target":3},{"fg":"trend","bg":"page","ratio":4.574649,"target":3},{"fg":"trend","bg":"track","ratio":3.85593,"target":3},{"fg":"trendStrong","bg":"page","ratio":5.878386,"target":3},{"fg":"trendStrong","bg":"track","ratio":4.954838,"target":3},{"fg":"originalSeries","bg":"page","ratio":11.833003,"target":3},{"fg":"originalSeries","bg":"track","ratio":9.973931,"target":3},{"fg":"extra","bg":"page","ratio":6.62664,"target":3},{"fg":"extra","bg":"track","ratio":5.585534,"target":3},{"fg":"cat1","bg":"page","ratio":5.878386,"target":3},{"fg":"cat1","bg":"track","ratio":4.954838,"target":3},{"fg":"cat2","bg":"page","ratio":6.085653,"target":3},{"fg":"cat2","bg":"track","ratio":5.129541,"target":3},{"fg":"cat3","bg":"page","ratio":5.956316,"target":3},{"fg":"cat3","bg":"track","ratio":5.020524,"target":3},{"fg":"cat4","bg":"page","ratio":5.496751,"target":3},{"fg":"cat4","bg":"track","ratio":4.633162,"target":3},{"fg":"onSeq1","bg":"seq1","ratio":13.484755,"target":4.5},{"fg":"onDiv1","bg":"div1","ratio":6.494706,"target":4.5},{"fg":"onSeq2","bg":"seq2","ratio":9.863017,"target":4.5},{"fg":"onDiv2","bg":"div2","ratio":8.492785,"target":4.5},{"fg":"onSeq3","bg":"seq3","ratio":6.923932,"target":4.5},{"fg":"onDiv3","bg":"div3","ratio":13.484755,"target":4.5},{"fg":"onSeq4","bg":"seq4","ratio":5.754012,"target":4.5},{"fg":"onDiv4","bg":"div4","ratio":7.093024,"target":4.5},{"fg":"onSeq5","bg":"seq5","ratio":7.622112,"target":4.5},{"fg":"onDiv5","bg":"div5","ratio":8.599655,"target":4.5}],"C15":[{"fg":"ink","bg":"page","ratio":14.508365,"target":4.5},{"fg":"sub","bg":"page","ratio":7.011652,"target":4.5},{"fg":"link","bg":"page","ratio":7.519831,"target":4.5},{"fg":"visited","bg":"page","ratio":8.870101,"target":4.5},{"fg":"pass","bg":"page","ratio":7.47231,"target":4.5},{"fg":"fail","bg":"page","ratio":7.544404,"target":4.5},{"fg":"info","bg":"page","ratio":7.548156,"target":4.5},{"fg":"waitText","bg":"page","ratio":7.591579,"target":4.5},{"fg":"recommend","bg":"page","ratio":11.134995,"target":4.5},{"fg":"mark","bg":"page","ratio":7.519831,"target":4.5},{"fg":"guide","bg":"page","ratio":7.548156,"target":4.5},{"fg":"selection","bg":"page","ratio":7.519831,"target":4.5},{"fg":"control","bg":"page","ratio":4.683189,"target":3},{"fg":"action","bg":"page","ratio":7.519831,"target":3},{"fg":"focus","bg":"page","ratio":7.519831,"target":3},{"fg":"ink","bg":"surface","ratio":14.98427,"target":4.5},{"fg":"sub","bg":"surface","ratio":7.241649,"target":4.5},{"fg":"link","bg":"surface","ratio":7.766498,"target":4.5},{"fg":"visited","bg":"surface","ratio":9.161059,"target":4.5},{"fg":"pass","bg":"surface","ratio":7.717417,"target":4.5},{"fg":"fail","bg":"surface","ratio":7.791877,"target":4.5},{"fg":"info","bg":"surface","ratio":7.795752,"target":4.5},{"fg":"waitText","bg":"surface","ratio":7.840599,"target":4.5},{"fg":"recommend","bg":"surface","ratio":11.500247,"target":4.5},{"fg":"mark","bg":"surface","ratio":7.766498,"target":4.5},{"fg":"guide","bg":"surface","ratio":7.795752,"target":4.5},{"fg":"selection","bg":"surface","ratio":7.766498,"target":4.5},{"fg":"control","bg":"surface","ratio":4.836808,"target":3},{"fg":"action","bg":"surface","ratio":7.766498,"target":3},{"fg":"focus","bg":"surface","ratio":7.766498,"target":3},{"fg":"ink","bg":"selected","ratio":12.127265,"target":4.5},{"fg":"sub","bg":"selected","ratio":5.860906,"target":4.5},{"fg":"link","bg":"selected","ratio":6.285684,"target":4.5},{"fg":"visited","bg":"selected","ratio":7.414348,"target":4.5},{"fg":"pass","bg":"selected","ratio":6.245961,"target":4.5},{"fg":"fail","bg":"selected","ratio":6.306223,"target":4.5},{"fg":"info","bg":"selected","ratio":6.30936,"target":4.5},{"fg":"waitText","bg":"selected","ratio":6.345656,"target":4.5},{"fg":"recommend","bg":"selected","ratio":9.30753,"target":4.5},{"fg":"mark","bg":"selected","ratio":6.285684,"target":4.5},{"fg":"guide","bg":"selected","ratio":6.30936,"target":4.5},{"fg":"selection","bg":"selected","ratio":6.285684,"target":4.5},{"fg":"control","bg":"selected","ratio":3.914589,"target":3},{"fg":"action","bg":"selected","ratio":6.285684,"target":3},{"fg":"focus","bg":"selected","ratio":6.285684,"target":3},{"fg":"ink","bg":"hoverRow","ratio":13.335135,"target":4.5},{"fg":"sub","bg":"hoverRow","ratio":6.444649,"target":4.5},{"fg":"link","bg":"hoverRow","ratio":6.911735,"target":4.5},{"fg":"visited","bg":"hoverRow","ratio":8.152814,"target":4.5},{"fg":"pass","bg":"hoverRow","ratio":6.868056,"target":4.5},{"fg":"fail","bg":"hoverRow","ratio":6.93432,"target":4.5},{"fg":"info","bg":"hoverRow","ratio":6.937769,"target":4.5},{"fg":"waitText","bg":"hoverRow","ratio":6.97768,"target":4.5},{"fg":"recommend","bg":"hoverRow","ratio":10.234556,"target":4.5},{"fg":"mark","bg":"hoverRow","ratio":6.911735,"target":4.5},{"fg":"guide","bg":"hoverRow","ratio":6.937769,"target":4.5},{"fg":"selection","bg":"hoverRow","ratio":6.911735,"target":4.5},{"fg":"control","bg":"hoverRow","ratio":4.30448,"target":3},{"fg":"action","bg":"hoverRow","ratio":6.911735,"target":3},{"fg":"focus","bg":"hoverRow","ratio":6.911735,"target":3},{"fg":"ink","bg":"wash","ratio":13.527164,"target":4.5},{"fg":"sub","bg":"wash","ratio":6.537453,"target":4.5},{"fg":"ink","bg":"recommendBg","ratio":13.527164,"target":4.5},{"fg":"sub","bg":"recommendBg","ratio":6.537453,"target":4.5},{"fg":"ink","bg":"waitBg","ratio":12.691154,"target":4.5},{"fg":"sub","bg":"waitBg","ratio":6.133424,"target":4.5},{"fg":"headline","bg":"mast","ratio":10.175411,"target":4.5},{"fg":"deck","bg":"mast","ratio":8.499776,"target":4.5},{"fg":"key","bg":"mast","ratio":7.585518,"target":4.5},{"fg":"recommend","bg":"recommendBg","ratio":10.381935,"target":4.5},{"fg":"wait","bg":"waitBg","ratio":10.197154,"target":4.5},{"fg":"onDisabled","bg":"disabled","ratio":5.853465,"target":4.5},{"fg":"onMastAction","bg":"mastAction","ratio":10.175411,"target":4.5},{"fg":"onAction","bg":"action","ratio":7.766498,"target":4.5},{"fg":"onAction","bg":"hover","ratio":11.500247,"target":4.5},{"fg":"onAction","bg":"pressed","ratio":13.615425,"target":4.5},{"fg":"mastAction","bg":"mast","ratio":10.175411,"target":3},{"fg":"series","bg":"page","ratio":4.795398,"target":3},{"fg":"series","bg":"track","ratio":4.034711,"target":3},{"fg":"barStrong","bg":"page","ratio":6.239916,"target":3},{"fg":"barStrong","bg":"track","ratio":5.250088,"target":3},{"fg":"trend","bg":"page","ratio":4.795398,"target":3},{"fg":"trend","bg":"track","ratio":4.034711,"target":3},{"fg":"trendStrong","bg":"page","ratio":6.239916,"target":3},{"fg":"trendStrong","bg":"track","ratio":5.250088,"target":3},{"fg":"originalSeries","bg":"page","ratio":10.733534,"target":3},{"fg":"originalSeries","bg":"track","ratio":9.030889,"target":3},{"fg":"extra","bg":"page","ratio":7.011652,"target":3},{"fg":"extra","bg":"track","ratio":5.899404,"target":3},{"fg":"cat1","bg":"page","ratio":6.239916,"target":3},{"fg":"cat1","bg":"track","ratio":5.250088,"target":3},{"fg":"cat2","bg":"page","ratio":6.288432,"target":3},{"fg":"cat2","bg":"track","ratio":5.290907,"target":3},{"fg":"cat3","bg":"page","ratio":6.154785,"target":3},{"fg":"cat3","bg":"track","ratio":5.178461,"target":3},{"fg":"cat4","bg":"page","ratio":5.679908,"target":3},{"fg":"cat4","bg":"track","ratio":4.778912,"target":3},{"fg":"onSeq1","bg":"seq1","ratio":14.508365,"target":4.5},{"fg":"onDiv1","bg":"div1","ratio":6.494706,"target":4.5},{"fg":"onSeq2","bg":"seq2","ratio":10.566382,"target":4.5},{"fg":"onDiv2","bg":"div2","ratio":8.842811,"target":4.5},{"fg":"onSeq3","bg":"seq3","ratio":7.320109,"target":4.5},{"fg":"onDiv3","bg":"div3","ratio":14.508365,"target":4.5},{"fg":"onSeq4","bg":"seq4","ratio":4.845099,"target":4.5},{"fg":"onDiv4","bg":"div4","ratio":7.38536,"target":4.5},{"fg":"onSeq5","bg":"seq5","ratio":4.952697,"target":4.5},{"fg":"onDiv5","bg":"div5","ratio":8.599655,"target":4.5}]},"delta":{"C07":[{"role":"action","before":"#9F3F25","after":"#00539A"},{"role":"hover","before":"#85341D","after":"#003A6D"},{"role":"pressed","before":"#6F2A17","after":"#062F54"},{"role":"link","before":"#9F3F25","after":"#00539A"},{"role":"visited","before":"#624473","after":"#354965"},{"role":"focus","before":"#172C43","after":"#00539A"},{"role":"selection","before":"#275477","after":"#00539A"},{"role":"mark","before":"#9F3F25","after":"#00539A"},{"role":"wash","before":"#F4E7DE","after":"#E5F6FF"},{"role":"recommend","before":"#9F3F25","after":"#003A6D"},{"role":"recommendBg","before":"#FAEFE7","after":"#E5F6FF"},{"role":"passBg","before":"#F0F1E9","after":"transparent"},{"role":"fail","before":"#185179","after":"#A2191F"},{"role":"failBg","before":"#EFF0ED","after":"transparent"},{"role":"info","before":"#52467D","after":"#4D5358"},{"role":"infoBg","before":"#F3EFED","after":"transparent"},{"role":"wait","before":"#72510C","after":"#453400"},{"role":"waitBg","before":"#F5F0E6","after":"#FFEBB3"},{"role":"waitText","before":null,"after":"#684E00"},{"role":"guide","before":null,"after":"#4D5358"},{"role":"pass","before":"#23604D","after":"#0E6027"},{"role":"mastAction","before":"#963D1F","after":"#172C43"},{"role":"onMastAction","before":"#FFFFFF","after":"#F6ECDB"},{"role":"series","before":"#275477","after":"#627484"},{"role":"extra","before":"#855E42","after":"#4C5C6C"},{"role":"cat1","before":"#275477","after":"#46647D"},{"role":"cat2","before":"#9F3F25","after":"#206866"},{"role":"cat3","before":"#117D6A","after":"#685497"},{"role":"cat4","before":"#986600","after":"#855D1C"},{"role":"seq1","before":"#E1E5E4","after":"#FFFCF5"},{"role":"seq2","before":"#B1BFC8","after":"#D8DAD9"},{"role":"seq3","before":"#829AAD","after":"#B0B8BC"},{"role":"seq4","before":"#557792","after":"#8996A0"},{"role":"seq5","before":"#275477","after":"#627484"},{"role":"div1","before":"#117D6A","after":"#206866"},{"role":"div2","before":"#94BBAD","after":"#A7CFC7"},{"role":"div4","before":"#D39D8B","after":"#BCB0D9"},{"role":"div5","before":"#9F3F25","after":"#554082"},{"role":"originalSeries","before":null,"after":"#275477"},{"role":"barStrong","before":null,"after":"#46647D"},{"role":"trend","before":null,"after":"#627484"},{"role":"trendStrong","before":null,"after":"#46647D"},{"role":"onSeq1","before":null,"after":"#172C43"},{"role":"onSeq2","before":null,"after":"#172C43"},{"role":"onSeq3","before":null,"after":"#172C43"},{"role":"onSeq4","before":null,"after":"#172C43"},{"role":"onSeq5","before":null,"after":"#FFFFFF"},{"role":"onDiv1","before":null,"after":"#FFFFFF"},{"role":"onDiv2","before":null,"after":"#172C43"},{"role":"onDiv3","before":null,"after":"#172C43"},{"role":"onDiv4","before":null,"after":"#172C43"},{"role":"onDiv5","before":null,"after":"#FFFFFF"}],"C12":[{"role":"action","before":"#BF2431","after":"#00539A"},{"role":"hover","before":"#A11D28","after":"#003A6D"},{"role":"pressed","before":"#86161F","after":"#062F54"},{"role":"link","before":"#BF2431","after":"#00539A"},{"role":"visited","before":"#604985","after":"#354965"},{"role":"focus","before":"#1C2A42","after":"#00539A"},{"role":"selection","before":"#253254","after":"#00539A"},{"role":"mark","before":"#BF2431","after":"#00539A"},{"role":"wash","before":"#EFE1E3","after":"#E5F6FF"},{"role":"recommend","before":"#BF2431","after":"#003A6D"},{"role":"recommendBg","before":"#F4EBEB","after":"#E5F6FF"},{"role":"passBg","before":"#E7EEED","after":"transparent"},{"role":"fail","before":"#704012","after":"#A2191F"},{"role":"failBg","before":"#ECEBE9","after":"transparent"},{"role":"info","before":"#244E79","after":"#4D5358"},{"role":"infoBg","before":"#E6ECF1","after":"transparent"},{"role":"wait","before":"#5D477D","after":"#453400"},{"role":"waitBg","before":"#EAECF1","after":"#FFEBB3"},{"role":"waitText","before":null,"after":"#684E00"},{"role":"guide","before":null,"after":"#4D5358"},{"role":"pass","before":"#18634F","after":"#0E6027"},{"role":"mastAction","before":"#FF796C","after":"#FFFFFF"},{"role":"onMastAction","before":"#000000","after":"#29314F"},{"role":"series","before":"#253254","after":"#697185"},{"role":"extra","before":"#405E75","after":"#4E596C"},{"role":"cat1","before":"#253254","after":"#53607F"},{"role":"cat2","before":"#BF2431","after":"#206866"},{"role":"cat3","before":"#007B6A","after":"#685497"},{"role":"cat4","before":"#9B6000","after":"#855D1C"},{"role":"seq1","before":"#D7DCE2","after":"#F5F8F9"},{"role":"seq2","before":"#A6AEBD","after":"#D2D6DC"},{"role":"seq3","before":"#788399","after":"#AFB4BF"},{"role":"seq4","before":"#4D5976","after":"#96A5BB"},{"role":"seq5","before":"#253254","after":"#455470"},{"role":"div1","before":"#007B6A","after":"#206866"},{"role":"div2","before":"#8CB8AF","after":"#A7CFC7"},{"role":"div4","before":"#E39793","after":"#BCB0D9"},{"role":"div5","before":"#BF2431","after":"#554082"},{"role":"originalSeries","before":null,"after":"#253254"},{"role":"barStrong","before":null,"after":"#53607F"},{"role":"trend","before":null,"after":"#697185"},{"role":"trendStrong","before":null,"after":"#53607F"},{"role":"onSeq1","before":null,"after":"#1C2A42"},{"role":"onSeq2","before":null,"after":"#1C2A42"},{"role":"onSeq3","before":null,"after":"#1C2A42"},{"role":"onSeq4","before":null,"after":"#1C2A42"},{"role":"onSeq5","before":null,"after":"#FFFFFF"},{"role":"onDiv1","before":null,"after":"#FFFFFF"},{"role":"onDiv2","before":null,"after":"#1C2A42"},{"role":"onDiv3","before":null,"after":"#1C2A42"},{"role":"onDiv4","before":null,"after":"#1C2A42"},{"role":"onDiv5","before":null,"after":"#FFFFFF"}],"C15":[{"role":"action","before":"#942849","after":"#00539A"},{"role":"hover","before":"#7C203C","after":"#003A6D"},{"role":"pressed","before":"#671931","after":"#062F54"},{"role":"link","before":"#942849","after":"#00539A"},{"role":"visited","before":"#614284","after":"#354965"},{"role":"focus","before":"#382025","after":"#00539A"},{"role":"selection","before":"#4B3545","after":"#00539A"},{"role":"mark","before":"#942849","after":"#00539A"},{"role":"wash","before":"#F3E4DF","after":"#E5F6FF"},{"role":"recommend","before":"#942849","after":"#003A6D"},{"role":"recommendBg","before":"#F9EDE6","after":"#E5F6FF"},{"role":"passBg","before":"#F1F0E6","after":"transparent"},{"role":"fail","before":"#185179","after":"#A2191F"},{"role":"failBg","before":"#EFEFEA","after":"transparent"},{"role":"info","before":"#60457B","after":"#4D5358"},{"role":"infoBg","before":"#F4EEEA","after":"transparent"},{"role":"wait","before":"#734F0C","after":"#453400"},{"role":"waitBg","before":"#F6EFE3","after":"#FFEBB3"},{"role":"waitText","before":null,"after":"#684E00"},{"role":"guide","before":null,"after":"#4D5358"},{"role":"pass","before":"#315E43","after":"#0E6027"},{"role":"mastAction","before":"#F4D2A3","after":"#FFF6E6"},{"role":"onMastAction","before":"#000000","after":"#711D32"},{"role":"series","before":"#4B3545","after":"#7F6A79"},{"role":"extra","before":"#885D40","after":"#665254"},{"role":"cat1","before":"#4B3545","after":"#74556C"},{"role":"cat2","before":"#942849","after":"#206866"},{"role":"cat3","before":"#147B63","after":"#685497"},{"role":"cat4","before":"#936408","after":"#855D1C"},{"role":"seq1","before":"#E6DFDA","after":"#FFFBF2"},{"role":"seq2","before":"#BDB1B2","after":"#DFD7D4"},{"role":"seq3","before":"#95858C","after":"#BFB2B6"},{"role":"seq4","before":"#6F5C67","after":"#9F8E97"},{"role":"seq5","before":"#4B3545","after":"#7F6A79"},{"role":"div1","before":"#147B63","after":"#206866"},{"role":"div2","before":"#93BAA8","after":"#A7CFC7"},{"role":"div4","before":"#CF9299","after":"#BCB0D9"},{"role":"div5","before":"#942849","after":"#554082"},{"role":"originalSeries","before":null,"after":"#4B3545"},{"role":"barStrong","before":null,"after":"#74556C"},{"role":"trend","before":null,"after":"#7F6A79"},{"role":"trendStrong","before":null,"after":"#74556C"},{"role":"onSeq1","before":null,"after":"#382025"},{"role":"onSeq2","before":null,"after":"#382025"},{"role":"onSeq3","before":null,"after":"#382025"},{"role":"onSeq4","before":null,"after":"#382025"},{"role":"onSeq5","before":null,"after":"#FFFFFF"},{"role":"onDiv1","before":null,"after":"#FFFFFF"},{"role":"onDiv2","before":null,"after":"#382025"},{"role":"onDiv3","before":null,"after":"#382025"},{"role":"onDiv4","before":null,"after":"#382025"},{"role":"onDiv5","before":null,"after":"#FFFFFF"}]}}</script><script>document.addEventListener('click',function(event){
+ const source=event.target.closest('button')
+ if(!source)return
+ const box=source.closest('.cc')
+ if(!box)return
+ if(source.hasAttribute('data-more')){
+  const note=box.querySelector('[data-explain]')
+  note.hidden=!note.hidden
+  source.textContent=note.hidden?'看计算过程':'收起计算'
+  source.setAttribute('aria-expanded',String(!note.hidden))
+ }
+ const jump=source.dataset.jump
+ if(!jump&&!source.dataset.batch)return
+ const list=Array.from(box.querySelectorAll('[data-batch]'))
+ const item=jump?list.find(b=>b.dataset.batch===jump):source
+ if(!item)return
+ const selected=jump||item.getAttribute('aria-pressed')!=='true'
+ list.forEach(b=>{
+  const hit=b===item&&!!selected
+  b.closest('tr').classList.toggle('is-selected',hit)
+  b.setAttribute('aria-pressed',String(hit))
+ })
+ if(jump){item.focus({preventScroll:true});item.scrollIntoView({block:'center'})}
+})
+
+const by=x=>document.getElementById(x),write=(k,s)=>by(k).innerHTML=s
+const D=JSON.parse(by('contents').textContent),pack=D.palette,bind=D.story,ev=Object.entries,vals=Object.values
+const pages=[...document.querySelectorAll('#manual>.chapter')],keyset=Object.keys(pack.themes)
+const grid=(head,rows)=>'<div class="tableout"><table class="striped"><thead><tr>'+head.map(t=>'<th scope="col">'+t+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(v=>'<td>'+v+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>'
+const pressed=(selector,attr,v)=>document.querySelectorAll(selector).forEach(n=>n.setAttribute('aria-pressed',n.dataset[attr]===v))
+let theme='C15',docName='daily',layout='new',mapMode='new',cat=0,chosen='page'
+const explanation={C07:'暖纸长读 · 方案比较',C12:'数据密集 · 技术选型',C15:'日常自读 · 研究手记'}
+write('sections',pages.map(p=>'<button data-open="'+p.id+'">'+p.dataset.label+'</button>').join(''))
+write('covers',ev(pack.themes).map(([p,t])=>'<button class="cover" data-color="'+p+'" data-cover="'+p+'"><span class="specimen"><span class="kic">'+p+'</span><strong>'+t.name+'</strong></span><span class="foot"><em>'+explanation[p]+'</em><span class="tint"><i></i><i></i></span></span></button>').join(''))
+for(const box of document.querySelectorAll('.themeTools'))box.innerHTML=ev(pack.themes).map(([p,t])=>'<button data-theme="'+p+'"><i style="background:'+t.values.mast+';border-right:5px solid '+t.values.key+'"></i>'+p+'</button>').join('')
+write('decisions',grid(['追踪项','这次怎么用','适用范围与反例'],bind.rules.map(([s,t,a,b])=>[t+'<small>'+s+'</small>',a,b])))
+const groups=pack.groups.concat([['中性色阶',{}],['主题色阶',{}],['强调色阶',{}]])
+;['neutral','primary','accent'].forEach((n,j)=>{for(let i=1;i<=10;i++)groups[10+j][1][n+i]=['中性','主色','强调'][j]+i})
+const roleNames=Object.assign({},...groups.map(([k,v])=>v))
+write('category',groups.map(([g],i)=>'<option value="'+i+'">'+g+'</option>').join(''))
+const current=()=>{let t=pack.themes[theme],v={...t.values,...pack.shared};for(const [k,a]of ev(t.ramps))a.forEach((s,j)=>v[k+(j+1)]=s);return v}
+function paletteView(){
+ const c=current(),fields=ev(groups[cat][1])
+ if(!fields.some(([name])=>name===chosen))chosen=fields[0][0]
+ write('chips',fields.map(([n,t])=>'<button data-swatch="'+n+'" aria-pressed="'+(n===chosen)+'"><i style="background:'+c[n]+'"></i>'+t+'<small>'+c[n]+'</small></button>').join(''))
+ by('codevalue').textContent='var(--cc-'+chosen+')　'+c[chosen]+'　'+(chosen in pack.shared?'跨主题共用':theme+' 专用')
+ by('readerNote').textContent=cat>=9?'色带与色阶用作素材和试配。正式组件按用途取色，表格中仅允许错误使用红色。':cat===3?'通过和错误背景透明。请结合实际纸面核对文字对比。':cat===7?'五个深浅档表达顺序，标签配套采用 onSeq1 至 onSeq5。':'以角色名引用。即使两项当前同色，也应按用途分开。'
+ const checks=D.tests[theme].slice().sort((a,b)=>a.ratio-b.ratio)
+ write('ratios',grid(['前景','背景','实测','目标'],checks.map(r=>[roleNames[r.fg]+' '+c[r.fg],roleNames[r.bg]+' '+c[r.bg],r.ratio.toFixed(3)+'∶1',r.target+'∶1'])))
+ write('migration',grid(['变量','5.2','5.5'],D.delta[theme].map(x=>['<code>--cc-'+x.role+'</code>',x.before||'新增',x.after])))
+}
+write('verification',grid(['主题','文字组合','最低文字对比','图形与边界','最低非文字对比'],ev(D.tests).map(([p,t])=>[p,...[4.5,3].flatMap(a=>{const z=t.filter(x=>x.target===a);return [z.length+' 组',Math.min(...z.map(x=>x.ratio)).toFixed(2)+'∶1']})])))
+by('category').onchange=()=>{cat=+by('category').value;paletteView()}
+by('copy').onclick=async()=>{const s='var(--cc-'+chosen+')';try{await navigator.clipboard.writeText(s);by('copy').textContent='已复制';setTimeout(()=>by('copy').textContent='复制变量',1100)}catch{const range=document.createRange();range.selectNodeContents(by('codevalue'));window.getSelection().removeAllRanges();window.getSelection().addRange(range);by('readerNote').textContent='可直接复制 '+s}}
+function paintTheme(t){
+ theme=t
+ document.querySelectorAll('#manual .cc').forEach(n=>n.dataset.color=t)
+ pressed('[data-theme]','theme',t);pressed('[data-cover]','cover',t)
+ if(t!=='C12')mapMode='new'
+ by('example').dataset.legacy=mapMode==='old'
+ pressed('[data-map]','map',mapMode)
+ paletteView()
+}
+function example(which){
+ docName=which;write('example',by('tpl-'+which).innerHTML)
+ const isDaily=which==='daily'
+ by('example').querySelector('.cc').dataset.color=theme
+ by('dailytools').hidden=!isDaily;by('sampleInfo').hidden=isDaily
+ pressed('[data-doc]','doc',which)
+ if(!isDaily){
+ write('sampleInfo',which==='choice'?'<h3>选型报告</h3><p>来自 5.3 复测的五份原稿压缩数据。重点条比常规条深。推荐用浅蓝底，解释段落里的提醒退回纯文字。</p>':'<h3>中文长读</h3><p>以 17px、约 38em 版心和 1.65 行高试读。主题色集中在页首，编号、结论短线和正文层级保持一致。</p>')
+ }else{applyLayout()}
+}
+function applyLayout(){
+ const legacy=layout==='old',box=by('example'),tab=box.querySelector('.dense')
+ if(!tab)return
+ const was=tab.classList.contains('far')
+ if(was!==legacy){
+  for(const group of [tab.querySelector('colgroup'),...tab.rows]){
+   if(legacy)group.append(group.children[1]);else group.insertBefore(group.lastElementChild,group.children[1])
+  }
+ }
+ tab.classList.toggle('far',legacy);box.querySelector('.cc-decision').hidden=legacy
+ pressed('[data-layout]','layout',layout)
+}
+const jumpTo=k=>{by(k).scrollIntoView({block:'start'})}
+function route(k,scroll=true){
+ const id=pages.some(p=>p.id===k)?k:'home'
+ for(const p of pages)p.hidden=p.id!==id
+ pressed('#sections button','open',id)
+ if(scroll)window.scrollTo(0,0)
+ document.querySelectorAll('.fixedside').forEach(a=>a.scrollTop=0)
+}
+write('trailnav',bind.sections.map(([t],i)=>'<a href="#stage'+i+'">'+t+'</a>').join(''))
+write('historyBody',bind.sections.map(([t,x],i)=>'<article id="stage'+i+'"><h2>'+t+'</h2><p>'+x+'</p></article>').join('')+'<p>资料入口见同目录 references.md。原值与检查范围见 audit.html。</p>')
+function navigateMan(id){route(id);if(location.hash!=='#'+id)location.hash=id}
+function hashMan(){
+ const id=location.hash.slice(1)
+ if(/^stage\d+$/.test(id)&&by(id)){route('story',false);jumpTo(id)}else route(id)
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button')
+ if(!b)return
+ const a=b.dataset
+ if(a.open)navigateMan(a.open)
+ if(a.theme)paintTheme(a.theme)
+ if(a.cover)paintTheme(a.cover)
+ if(a.doc){example(a.doc);window.scrollTo(0,0)}
+ if(a.layout){layout=a.layout;applyLayout();window.scrollTo(0,0)}
+ if(a.map){paintTheme('C12');mapMode=a.map;by('example').dataset.legacy=mapMode==='old';pressed('[data-map]','map',mapMode);by('example').querySelector('.cc-grid').scrollIntoView({block:'center'})}
+ if(a.swatch){chosen=a.swatch;paletteView();by('chips').querySelector('[aria-pressed=true]').focus({preventScroll:true})}
+ if(b.id==='topReport')window.scrollTo(0,0)
+})
+window.addEventListener('hashchange',hashMan)
+example('daily');paintTheme('C15');hashMan()
+
+by('sampleReset').onclick=()=>{let b=by('parts').querySelector('[data-more]');if(b.getAttribute('aria-expanded')==='true')b.click()}
+</script></body></html>

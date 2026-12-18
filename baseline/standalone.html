@@ -1,0 +1,427 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>归档验收日报</title><style>/* 1.0-rc.1 · generated from palette.json */
+[data-color="C07"] {
+  --cc-accent1: #FBF3EB;
+  --cc-accent10: #4A190C;
+  --cc-accent2: #EED5C9;
+  --cc-accent3: #E0B6A7;
+  --cc-accent4: #D19986;
+  --cc-accent5: #C17B66;
+  --cc-accent6: #B15E46;
+  --cc-accent7: #9F3F25;
+  --cc-accent8: #81321C;
+  --cc-accent9: #652514;
+  --cc-action: #00539A;
+  --cc-barStrong: #46647D;
+  --cc-cat1: #46647D;
+  --cc-cat2: #206866;
+  --cc-cat3: #685497;
+  --cc-cat4: #855D1C;
+  --cc-control: #697785;
+  --cc-deck: #2D3F52;
+  --cc-denseInk: #000000;
+  --cc-disabled: #E9E8E5;
+  --cc-div1: #206866;
+  --cc-div2: #A7CFC7;
+  --cc-div3: #FFFCF5;
+  --cc-div4: #BCB0D9;
+  --cc-div5: #554082;
+  --cc-extra: #4C5C6C;
+  --cc-fail: #A2191F;
+  --cc-failBg: transparent;
+  --cc-focus: #00539A;
+  --cc-guide: #4D5358;
+  --cc-headline: #172C43;
+  --cc-hover: #003A6D;
+  --cc-hoverRow: #F5F4EF;
+  --cc-info: #4D5358;
+  --cc-infoBg: transparent;
+  --cc-ink: #172C43;
+  --cc-key: #963D1F;
+  --cc-line: #CED0D0;
+  --cc-link: #00539A;
+  --cc-mark: #00539A;
+  --cc-mast: #F6ECDB;
+  --cc-mastAction: #172C43;
+  --cc-neutral1: #FFFCF5;
+  --cc-neutral10: #172C43;
+  --cc-neutral2: #F3F2EC;
+  --cc-neutral3: #E5E5E2;
+  --cc-neutral4: #CDD0D0;
+  --cc-neutral5: #AEB4B9;
+  --cc-neutral6: #8E98A1;
+  --cc-neutral7: #75818E;
+  --cc-neutral8: #4C5C6C;
+  --cc-neutral9: #2F4256;
+  --cc-onAction: #FFFFFF;
+  --cc-onDisabled: #4C5C6C;
+  --cc-onDiv1: #FFFFFF;
+  --cc-onDiv2: #172C43;
+  --cc-onDiv3: #172C43;
+  --cc-onDiv4: #172C43;
+  --cc-onDiv5: #FFFFFF;
+  --cc-onMastAction: #F6ECDB;
+  --cc-onSeq1: #172C43;
+  --cc-onSeq2: #172C43;
+  --cc-onSeq3: #172C43;
+  --cc-onSeq4: #172C43;
+  --cc-onSeq5: #FFFFFF;
+  --cc-originalSeries: #275477;
+  --cc-page: #FFFCF5;
+  --cc-pass: #0E6027;
+  --cc-passBg: transparent;
+  --cc-pressed: #062F54;
+  --cc-primary1: #F3F2EC;
+  --cc-primary10: #060F1B;
+  --cc-primary2: #CACECE;
+  --cc-primary3: #A3ABB1;
+  --cc-primary4: #7D8994;
+  --cc-primary5: #596878;
+  --cc-primary6: #37495D;
+  --cc-primary7: #172C43;
+  --cc-primary8: #112235;
+  --cc-primary9: #0B1828;
+  --cc-recommend: #003A6D;
+  --cc-recommendBg: #E5F6FF;
+  --cc-ribbon1: #172C43;
+  --cc-ribbon2: #386678;
+  --cc-ribbon3: #DCBF90;
+  --cc-ribbon4: #A34528;
+  --cc-selected: #E9EBE9;
+  --cc-selection: #00539A;
+  --cc-seq1: #FFFCF5;
+  --cc-seq2: #D8DAD9;
+  --cc-seq3: #B0B8BC;
+  --cc-seq4: #8996A0;
+  --cc-seq5: #627484;
+  --cc-series: #627484;
+  --cc-sub: #4C5C6C;
+  --cc-surface: #FFFFFF;
+  --cc-track: #EAE9E5;
+  --cc-trend: #627484;
+  --cc-trendStrong: #46647D;
+  --cc-visited: #354965;
+  --cc-wait: #453400;
+  --cc-waitBg: #FFEBB3;
+  --cc-waitText: #684E00;
+  --cc-wash: #E5F6FF;
+}
+[data-color="C12"] {
+  --cc-accent1: #F4EFF0;
+  --cc-accent10: #5A0B12;
+  --cc-accent2: #F0D0CF;
+  --cc-accent3: #EAB1AE;
+  --cc-accent4: #E2928F;
+  --cc-accent5: #D8726F;
+  --cc-accent6: #CC5051;
+  --cc-accent7: #BF2431;
+  --cc-accent8: #9C1B26;
+  --cc-accent9: #7A131C;
+  --cc-action: #00539A;
+  --cc-barStrong: #53607F;
+  --cc-cat1: #53607F;
+  --cc-cat2: #206866;
+  --cc-cat3: #685497;
+  --cc-cat4: #855D1C;
+  --cc-control: #687485;
+  --cc-deck: #EAEAED;
+  --cc-denseInk: #000000;
+  --cc-disabled: #E0E5E8;
+  --cc-div1: #206866;
+  --cc-div2: #A7CFC7;
+  --cc-div3: #F5F8F9;
+  --cc-div4: #BCB0D9;
+  --cc-div5: #554082;
+  --cc-extra: #4E596C;
+  --cc-fail: #A2191F;
+  --cc-failBg: transparent;
+  --cc-focus: #00539A;
+  --cc-guide: #4D5358;
+  --cc-headline: #FFFFFF;
+  --cc-hover: #003A6D;
+  --cc-hoverRow: #EAEEF1;
+  --cc-info: #4D5358;
+  --cc-infoBg: transparent;
+  --cc-ink: #1C2A42;
+  --cc-key: #FF796C;
+  --cc-line: #C7CDD3;
+  --cc-link: #00539A;
+  --cc-mark: #00539A;
+  --cc-mast: #29314F;
+  --cc-mastAction: #FFFFFF;
+  --cc-neutral1: #F5F8F9;
+  --cc-neutral10: #1C2A42;
+  --cc-neutral2: #EAEEF0;
+  --cc-neutral3: #DDE1E5;
+  --cc-neutral4: #C6CCD3;
+  --cc-neutral5: #A9B0BB;
+  --cc-neutral6: #8B95A2;
+  --cc-neutral7: #737E8E;
+  --cc-neutral8: #4E596C;
+  --cc-neutral9: #323F55;
+  --cc-onAction: #FFFFFF;
+  --cc-onDisabled: #4E596C;
+  --cc-onDiv1: #FFFFFF;
+  --cc-onDiv2: #1C2A42;
+  --cc-onDiv3: #1C2A42;
+  --cc-onDiv4: #1C2A42;
+  --cc-onDiv5: #FFFFFF;
+  --cc-onMastAction: #29314F;
+  --cc-onSeq1: #1C2A42;
+  --cc-onSeq2: #1C2A42;
+  --cc-onSeq3: #1C2A42;
+  --cc-onSeq4: #1C2A42;
+  --cc-onSeq5: #FFFFFF;
+  --cc-originalSeries: #253254;
+  --cc-page: #F5F8F9;
+  --cc-pass: #0E6027;
+  --cc-passBg: transparent;
+  --cc-pressed: #062F54;
+  --cc-primary1: #EBEEF1;
+  --cc-primary10: #0E1221;
+  --cc-primary2: #C7CCD4;
+  --cc-primary3: #A4AAB8;
+  --cc-primary4: #838A9D;
+  --cc-primary5: #636B82;
+  --cc-primary6: #454D68;
+  --cc-primary7: #29314F;
+  --cc-primary8: #20263F;
+  --cc-primary9: #161C30;
+  --cc-recommend: #003A6D;
+  --cc-recommendBg: #E5F6FF;
+  --cc-ribbon1: #263456;
+  --cc-ribbon2: #C12130;
+  --cc-ribbon3: #EF3737;
+  --cc-ribbon4: #FF6C5A;
+  --cc-selected: #DFE3E8;
+  --cc-selection: #00539A;
+  --cc-seq1: #F5F8F9;
+  --cc-seq2: #D2D6DC;
+  --cc-seq3: #AFB4BF;
+  --cc-seq4: #96A5BB;
+  --cc-seq5: #455470;
+  --cc-series: #697185;
+  --cc-sub: #4E596C;
+  --cc-surface: #FFFFFF;
+  --cc-track: #E1E5E9;
+  --cc-trend: #697185;
+  --cc-trendStrong: #53607F;
+  --cc-visited: #354965;
+  --cc-wait: #453400;
+  --cc-waitBg: #FFEBB3;
+  --cc-waitText: #684E00;
+  --cc-wash: #E5F6FF;
+}
+[data-color="C15"] {
+  --cc-accent1: #FBF1EA;
+  --cc-accent10: #440D1E;
+  --cc-accent2: #ECCFCD;
+  --cc-accent3: #DDAEB1;
+  --cc-accent4: #CC8E95;
+  --cc-accent5: #BB6D7B;
+  --cc-accent6: #A84C61;
+  --cc-accent7: #942849;
+  --cc-accent8: #781F3A;
+  --cc-accent9: #5D162C;
+  --cc-action: #00539A;
+  --cc-barStrong: #74556C;
+  --cc-cat1: #74556C;
+  --cc-cat2: #206866;
+  --cc-cat3: #685497;
+  --cc-cat4: #855D1C;
+  --cc-control: #816D6D;
+  --cc-deck: #F1E0D4;
+  --cc-denseInk: #000000;
+  --cc-disabled: #EDE6DE;
+  --cc-div1: #206866;
+  --cc-div2: #A7CFC7;
+  --cc-div3: #FFFBF2;
+  --cc-div4: #BCB0D9;
+  --cc-div5: #554082;
+  --cc-extra: #665254;
+  --cc-fail: #A2191F;
+  --cc-failBg: transparent;
+  --cc-focus: #00539A;
+  --cc-guide: #4D5358;
+  --cc-headline: #FFF6E6;
+  --cc-hover: #003A6D;
+  --cc-hoverRow: #F6F1EA;
+  --cc-info: #4D5358;
+  --cc-infoBg: transparent;
+  --cc-ink: #382025;
+  --cc-key: #F4D2A3;
+  --cc-line: #D5CDC7;
+  --cc-link: #00539A;
+  --cc-mark: #00539A;
+  --cc-mast: #711D32;
+  --cc-mastAction: #FFF6E6;
+  --cc-neutral1: #FFFBF2;
+  --cc-neutral10: #382025;
+  --cc-neutral2: #F5F0E8;
+  --cc-neutral3: #E9E2DB;
+  --cc-neutral4: #D5CCC6;
+  --cc-neutral5: #BBAEAA;
+  --cc-neutral6: #A0908E;
+  --cc-neutral7: #8A7878;
+  --cc-neutral8: #665254;
+  --cc-neutral9: #4D363A;
+  --cc-onAction: #FFFFFF;
+  --cc-onDisabled: #665254;
+  --cc-onDiv1: #FFFFFF;
+  --cc-onDiv2: #382025;
+  --cc-onDiv3: #382025;
+  --cc-onDiv4: #382025;
+  --cc-onDiv5: #FFFFFF;
+  --cc-onMastAction: #711D32;
+  --cc-onSeq1: #382025;
+  --cc-onSeq2: #382025;
+  --cc-onSeq3: #382025;
+  --cc-onSeq4: #382025;
+  --cc-onSeq5: #FFFFFF;
+  --cc-originalSeries: #4B3545;
+  --cc-page: #FFFBF2;
+  --cc-pass: #0E6027;
+  --cc-passBg: transparent;
+  --cc-pressed: #062F54;
+  --cc-primary1: #F9F0E8;
+  --cc-primary10: #320812;
+  --cc-primary2: #E4CBC7;
+  --cc-primary3: #CEA8A7;
+  --cc-primary4: #B88587;
+  --cc-primary5: #A16369;
+  --cc-primary6: #89414D;
+  --cc-primary7: #711D32;
+  --cc-primary8: #5B1627;
+  --cc-primary9: #460F1C;
+  --cc-recommend: #003A6D;
+  --cc-recommendBg: #E5F6FF;
+  --cc-ribbon1: #4D1831;
+  --cc-ribbon2: #922947;
+  --cc-ribbon3: #D49173;
+  --cc-ribbon4: #EFD3A8;
+  --cc-selected: #EDE6E0;
+  --cc-selection: #00539A;
+  --cc-seq1: #FFFBF2;
+  --cc-seq2: #DFD7D4;
+  --cc-seq3: #BFB2B6;
+  --cc-seq4: #9F8E97;
+  --cc-seq5: #7F6A79;
+  --cc-series: #7F6A79;
+  --cc-sub: #665254;
+  --cc-surface: #FFFFFF;
+  --cc-track: #EDE7E0;
+  --cc-trend: #7F6A79;
+  --cc-trendStrong: #74556C;
+  --cc-visited: #354965;
+  --cc-wait: #453400;
+  --cc-waitBg: #FFEBB3;
+  --cc-waitText: #684E00;
+  --cc-wash: #E5F6FF;
+}
+.cc{--cc-mono:ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace;color-scheme:light;background:var(--cc-page);color:var(--cc-ink);font:16px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums;container-type:inline-size}
+.cc,.cc *{box-sizing:border-box}
+.cc :where(h1,h2,h3,p,figure,blockquote){margin:0}
+.cc :where(button,select){font:inherit;color:inherit}
+.cc :where(button,summary,a){cursor:pointer}
+.cc :where(a,summary,.cc-link){color:var(--cc-link);text-underline-offset:4px;text-decoration:underline}
+.cc a:visited{color:var(--cc-visited)}
+.cc :where(a,summary,.cc-link):hover{color:var(--cc-hover)}
+.cc :focus-visible{outline:3px solid var(--cc-focus);outline-offset:3px}
+.cc .cc-head{background:var(--cc-mast);color:var(--cc-headline);display:flex;align-items:center;justify-content:space-between;gap:19px;padding:21px 3.7% 22px}
+.cc .cc-head :is(h1,h2){font-size:29px;line-height:1.35;letter-spacing:.02em;font-weight:660}
+.cc .cc-byline,.cc .cc-meta{font-size:14px;line-height:1.55;color:var(--cc-deck)}
+.cc .cc-byline{display:flex;align-items:center;gap:12px;margin-bottom:6px;letter-spacing:.04em}
+.cc .cc-byline::before{content:"";background:var(--cc-key);width:32px;height:4px}
+.cc .cc-meta{text-align:right}
+.cc .cc-meta strong{display:block;color:var(--cc-headline);font:600 22px/1.6 var(--cc-mono)}
+.cc .cc-body{padding:19px 3.7% 24px}
+.cc .cc-decision{padding-left:14px;border-left:3px solid var(--cc-ink);line-height:1.75}
+.cc .cc-sec{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:7px;margin:20px 0 9px}
+.cc .cc-sec :is(h2,h3){display:flex;align-items:baseline;gap:11px;font-size:19px;line-height:1.45;font-weight:620}
+.cc .cc-sec i{font:600 15px var(--cc-mono);color:var(--cc-sub)}
+.cc .cc-caption,.cc small{font-size:14px;color:var(--cc-sub)}
+.cc .cc-link{font-size:15px;font-weight:570;padding:2px 4px;border:none;background:transparent}
+.cc .cc-btn{border:1px solid var(--cc-control);border-radius:5px;font-size:14px;font-weight:560;line-height:1.45;padding:7px 14px;color:var(--cc-ink);background:var(--cc-page)}
+.cc .cc-btn:hover{background:var(--cc-hoverRow)}.cc .cc-btn:active{background:var(--cc-selected)}
+.cc .cc-btn.primary{color:var(--cc-onAction);background:var(--cc-action);border-color:transparent;box-shadow:inset 0 1px 0 #ffffff2b,inset 0 -1px 0 #091b3126}
+.cc .cc-btn.primary:enabled:hover{background:var(--cc-hover)}.cc .cc-btn.primary:enabled:active{background:var(--cc-pressed);transform:translateY(1px)}
+.cc .cc-btn:disabled{color:var(--cc-onDisabled);background:var(--cc-disabled);cursor:default;border:1px solid transparent;box-shadow:none;opacity:1}
+.cc .cc-tag{display:inline-flex;gap:5px;align-items:center;justify-content:center;min-width:70px;min-height:26px;padding:2px 7px;line-height:1.45;vertical-align:middle;font-size:14px;font-weight:600;border-radius:4px;white-space:nowrap;color:var(--cc-info);background:var(--cc-infoBg)}
+.cc .cc-tag svg{width:14px;height:14px;color:inherit;flex:none}
+.cc .cc-tag.pass{color:var(--cc-pass);background:var(--cc-passBg);border:0;box-shadow:none}
+.cc .cc-tag.fail{color:var(--cc-fail);background:var(--cc-failBg);box-shadow:inset 0 0 0 2px currentColor}
+.cc .cc-tag.wait{color:var(--cc-wait);background:var(--cc-waitBg)}
+.cc .cc-tag.recommend{color:var(--cc-recommend);background:var(--cc-recommendBg)}
+.cc .cc-inline .cc-tag.wait{color:var(--cc-waitText);background:none}
+.cc .cc-inline .cc-tag.recommend{background:none}
+.cc .cc-scroll{overflow-x:auto}
+.cc .cc-table{border-collapse:collapse;table-layout:fixed;width:100%;text-align:left;font-size:14px;line-height:1.55;border-spacing:0;font-variant-numeric:tabular-nums}
+.cc .cc-table :is(th,td){border:0;border-bottom:1px solid var(--cc-line);padding:5px 7px;vertical-align:middle;background:transparent;white-space:nowrap}
+.cc .cc-table th{font-weight:520;color:var(--cc-sub)}
+.cc .cc-table tbody tr:hover{background:var(--cc-hoverRow)}
+.cc .cc-table tbody tr[aria-selected=true],.cc .cc-table tbody tr.is-selected{background:var(--cc-selected)}
+.cc .cc-table tr:is(.is-selected,[aria-selected=true]) td:first-child{box-shadow:inset 3px 0 var(--cc-selection)}
+.cc .cc-table .num{text-align:right;font-family:var(--cc-mono)}
+.cc .cc-table .cc-link{font:560 14px/1.45 var(--cc-mono);border-radius:3px;padding:4px 7px}
+.cc .cc-table .cc-link[aria-pressed=true]{background:var(--cc-selection);color:var(--cc-onAction);text-decoration:none}
+.cc .cc-table :focus-visible{outline-offset:1px}
+.cc .cc-bars{display:flex;align-items:center;gap:9px}
+.cc .cc-rail{display:block;flex:1;height:8px;background:var(--cc-track)}
+.cc .cc-rail i{display:block;height:100%;background:var(--cc-series)}
+.cc .cc-bars span{font:14px var(--cc-mono);min-width:2ch;text-align:right}
+.cc .cc-bars.is-key .cc-rail i{background:var(--cc-barStrong)}
+.cc .cc-bars.is-key span{font-weight:650}
+.cc .cc-table.dense :is(td,th){padding-block:3px}
+.cc .cc-read{max-width:38em;line-height:1.65;font-size:17px;margin:0 auto}
+.cc .cc-read p+p{margin-top:13px}
+.cc .cc-read .cc-sec{margin-top:24px}
+.cc .cc-read mark{color:var(--cc-mark);background:var(--cc-wash);font-weight:600;padding:0 4px}
+.cc details{border-top:1px solid var(--cc-line);margin-top:17px;padding-top:9px;font-size:14px}
+.cc summary{margin-bottom:8px}
+.cc .cc-grid{width:100%;table-layout:fixed;border-spacing:4px;border-collapse:separate;font-size:14px}
+.cc .cc-grid :is(td,th){padding:9px 3px;text-align:center;border:0;background:none}
+.cc .cc-grid th{color:var(--cc-sub);font-weight:540}
+.cc .cc-grid th:first-child{width:9%;text-align:left}
+.cc .cc-grid td{font:560 15px/1.6 var(--cc-mono);border-radius:2px}
+.cc [data-level="1"]{--cell:var(--cc-seq1);--cell-ink:var(--cc-onSeq1)}
+.cc [data-level="2"]{--cell:var(--cc-seq2);--cell-ink:var(--cc-onSeq2)}
+.cc [data-level="3"]{--cell:var(--cc-seq3);--cell-ink:var(--cc-onSeq3)}
+.cc [data-level="4"]{--cell:var(--cc-seq4);--cell-ink:var(--cc-onSeq4)}
+.cc [data-level="5"]{--cell:var(--cc-seq5);--cell-ink:var(--cc-onSeq5)}
+.cc .cc-grid td[data-level],.cc .cc-key [data-level]{color:var(--cell-ink);background:var(--cell)}
+.cc .cc-key{display:flex;gap:16px;justify-content:flex-end;font-size:13px;margin:9px 0;flex-wrap:wrap;color:var(--cc-sub)}
+.cc .cc-key i{display:inline-block;width:18px;height:11px;margin-right:6px;box-shadow:inset 0 0 0 1px #15212c23}
+.cc .cc-run{margin-top:13px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.cc .cc-focus{padding:12px 15px;background:var(--cc-wash);border-left:3px solid var(--cc-mark);font-size:15px}
+.cc .cc-plot{display:block;width:100%;min-width:630px;color:var(--cc-sub)}
+@container(max-width:860px){.cc .cc-body,.cc .cc-head{padding-inline:20px}.cc .cc-table :is(th,td){padding-inline:4px}.cc .cc-head :is(h1,h2){font-size:25px}.cc .cc-grid th{font-size:13px}.cc .cc-tag{min-width:65px;padding-inline:5px}}
+@container(max-width:710px){.cc .cc-meta{display:none}.cc .cc-grid{min-width:630px}.cc .cc-table.dense{min-width:680px}.cc .cc-body,.cc .cc-head{padding-inline:15px}}
+@media print{.cc *{print-color-adjust:exact}.cc tr{break-inside:avoid}.cc .cc-scroll{overflow:visible}}
+.cc .cc-table.dense thead th:nth-child(5),.cc .cc-table.dense thead th:nth-child(6),.cc .cc-table.dense thead th:nth-child(8),.cc .cc-table.compare th:nth-child(3){text-align:right}
+.cc .cc-table.dense tbody td:nth-child(5){text-align:right;font-family:var(--cc-mono)}
+.cc .cc-table.compare :is(th,td){padding-block:12px}
+.cc .cc-table.compare .cc-bars span{min-width:5ch}
+</style><style>body{margin:16px auto 50px;width:min(96%,1050px);background:#f2f4f5;color:#243245;font:15px/1.5 system-ui}.cc{border:1px solid #27374528}nav{display:flex;gap:10px;align-items:center;margin:15px 0}nav a{margin-right:auto;color:#00539a}select{padding:6px;font:inherit}@media print{nav{display:none}body{width:100%}}</style></head><body><nav><b style="margin-right:auto">配色示例</b><label for="theme">切换主题</label><select id="theme"><option value="C07" >C07　暖白 × 墨蓝 × 赭红</option><option value="C12" >C12　深蓝 × 朱红</option><option value="C15" selected>C15　酒红 × 象牙白</option></select></nav><article class="cc" data-color="C15"><div class="cc-head"><div><div class="cc-byline">交付手记　 /　发布复核　 /　模拟数据</div><h2>归档验收日报</h2></div><div class="cc-meta">12 月 13 日<strong>18 批 · 2 项错误</strong></div></div><div class="cc-body"><p class="cc-decision"><b>先处理两项错误</b>　<button type="button" class="cc-link" data-jump="T92">T92 重传文档索引</button>　<button type="button" class="cc-link" data-jump="T69">T69 补齐归档材料</button></p><div class="cc-sec"><h3><i>01</i>批次明细</h3><small>点击批号选中一行。数据条上限 30 分钟。</small></div><div class="cc-scroll"><table class="cc-table dense" aria-label="今日 18 个批次"><colgroup><col style="width:10%"><col style="width:13%"><col style="width:14%"><col style="width:9%"><col style="width:10%"><col style="width:11%"><col style="width:22%"><col style="width:11%"></colgroup><thead><tr><th scope="col">批号</th><th scope="col">处理标记</th><th scope="col">任务</th><th scope="col">分区</th><th scope="col">开始</th><th scope="col">文件数</th><th scope="col">用时 / 分</th><th scope="col">较昨日</th></tr></thead><tbody><tr><td><button class="cc-link" data-batch="T47" type="button" aria-pressed="false">T47</button></td><td><span class="cc-tag pass"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 8 3 3 7-7"/></svg>通过</span></td><td>图像归档</td><td>华东</td><td>08:00</td><td class="num">921</td><td><div class="cc-bars"><div aria-hidden="true" class="cc-rail"><i style="width:56.667%"></i></div><span>17</span></div></td><td class="num">-4%</td></tr><tr><td><button class="cc-link" data-batch="T16" type="button" aria-pressed="false">T16</button></td><td><span class="cc-tag info"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="6.5"/><path d="M8 7.3v4M8 4.6v.25"/></svg>说明</span></td><td>文档索引</td><td>华南</td><td>08:10</td><td class="num">518</td><td><div class="cc-bars"><div aria-hidden="true" class="cc-rail"><i style="width:26.667%"></i></div><span>8</span></div></td><td class="num">+11%</td></tr><tr><td><button class="cc-link" data-batch="T23" type="button" aria-pressed="false">T23</button></td><td><span class="cc-tag wait"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 1.6 15 14H1Z"/><path d="M8 6v3M8 11.4v.15"/></svg>待核</span></td><td>附件校验</td><td>华北</td><td>08:20</td><td class="num">609</td><td><div class="cc-bars"><div aria-hidden="true" class="cc-rail"><i style="width:60.000%"></i></div><span>18</span></div></td><td class="num">-7%</td></tr><tr><td><button class="cc-link" data-batch="T82" type="button" aria-pressed="false">T82</button></td><td><span class="cc-tag pass"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 8 3 3 7-7"/></svg>通过</span></td><td>样张预览</td><td>华东</td><td>08:30</td><td class="num">1,376</td><td><div class="cc-bars"><div aria-hidden="true" class="cc-rail"><i style="width:76.667%"></i></div><span>23</span></div></td><td class="num">-6%</td></tr><tr><td><button class="cc-link" data-batch="T37" type="button" aria-pressed="false">T37</button></td><td><span class="cc-tag recommend"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" stroke="none" d="M8 .75 15.25 8 8 15.25.75 8Z"/></svg>推荐</span></td><td>导出清单</td><td>华南</td><td>08:40</td><td class="num">791</td><td><div class="cc-bars is-key"><div aria-hidden="true" class="cc-rail"><i style="width:63.333%"></i></div><span>19</span></div></td><td class="num">+3%</td></tr><tr><td><button class="cc-link" data-batch="T65" type="button" aria-pressed="false">T65</button></td><td><span class="cc-tag pass"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 8 3 3 7-7"/></svg>通过</span></td><td>副本同步</td><td>华北</td><td>08:50</td><td class="num">1,155</td><td><div class="cc-bars"><div aria-hidden="true" class="cc-rail"><i style="width:40.000%"></i></div><span>12</span></div></td><td class="num">-6%</td></tr><tr><td><button class="cc-link" data-batch="T14" type="button" aria-pressed="false">T14</button></td><td><span class="cc-tag pass"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 8 3 3 7-7"/></svg>通过</span></td><td>图像归档</td><td>华南</td><td>09:00</td><td class="num">492</td><td><div class="cc-bars"><div aria-hidden="true" class="cc-rail"><i style="width:70.000%"></i></div><span>21</span></div></td><td class="num">+7%</td></tr><tr><td><button class="cc-link" data-batch="T92" type="button" aria-pressed="false">T92</button></td><td><span class="cc-tag fail"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l8 8M12 4l-8 8"/></svg>重传</span></td><td>文档索引</td><td>华北</td><td>09:10</td><td class="num">1,506</td><td><div class="cc-bars"><div aria-hidden="true" class="cc-rail"><i style="width:86.667%"></i></div><span>26</span></div></td><td class="num">+3%</td></tr><tr><td><button class="cc-link" data-batch="T41" type="button" aria-pressed="false">T41</button></td><td><span class="cc-tag wait"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 1.6 15 14H1Z"/><path d="M8 6v3M8 11.4v.15"/></svg>待核</span></td><td>附件校验</td><td>华东</td><td>09:20</td><td class="num">843</td><td><div class="cc-bars"><div aria-hidden="true" class="cc-rail"><i style="width:53.333%"></i></div><span>16</span></div></td><td class="num">-7%</td></tr><tr><td><button class="cc-link" data-batch="T73" type="button" aria-pressed="false">T73</button></td><td><span class="cc-tag pass"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 8 3 3 7-7"/></svg>通过</span></td><td>样张预览</td><td>华南</td><td>09:30</td><td class="num">1,259</td><td><div class="cc-bars"><div aria-hidden="true" class="cc-rail"><i style="width:43.333%"></i></div><span>13</span></div></td><td class="num">-11%</td></tr><tr><td><button class="cc-link" data-batch="T38" type="button" aria-pressed="false">T38</button></td><td><span class="cc-tag pass"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 8 3 3 7-7"/></svg>通过</span></td><td>导出清单</td><td>华北</td><td>09:40</td><td class="num">804</td><td><div class="cc-bars"><div aria-hidden="true" class="cc-rail"><i style="width:63.333%"></i></div><span>19</span></div></td><td class="num">-1%</td></tr><tr><td><button class="cc-link" data-batch="T54" type="button" aria-pressed="false">T54</button></td><td><span class="cc-tag pass"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 8 3 3 7-7"/></svg>通过</span></td><td>副本同步</td><td>华东</td><td>09:50</td><td class="num">1,012</td><td><div class="cc-bars"><div aria-hidden="true" class="cc-rail"><i style="width:63.333%"></i></div><span>19</span></div></td><td class="num">-2%</td></tr><tr><td><button class="cc-link" data-batch="T69" type="button" aria-pressed="false">T69</button></td><td><span class="cc-tag fail"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l8 8M12 4l-8 8"/></svg>补件</span></td><td>图像归档</td><td>华北</td><td>10:00</td><td class="num">1,207</td><td><div class="cc-bars"><div aria-hidden="true" class="cc-rail"><i style="width:60.000%"></i></div><span>18</span></div></td><td class="num">-10%</td></tr><tr><td><button class="cc-link" data-batch="T18" type="button" aria-pressed="false">T18</button></td><td><span class="cc-tag pass"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 8 3 3 7-7"/></svg>通过</span></td><td>文档索引</td><td>华东</td><td>10:10</td><td class="num">544</td><td><div class="cc-bars"><div aria-hidden="true" class="cc-rail"><i style="width:26.667%"></i></div><span>8</span></div></td><td class="num">+3%</td></tr><tr><td><button class="cc-link" data-batch="T51" type="button" aria-pressed="false">T51</button></td><td><span class="cc-tag wait"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 1.6 15 14H1Z"/><path d="M8 6v3M8 11.4v.15"/></svg>待核</span></td><td>附件校验</td><td>华南</td><td>10:20</td><td class="num">973</td><td><div class="cc-bars"><div aria-hidden="true" class="cc-rail"><i style="width:83.333%"></i></div><span>25</span></div></td><td class="num">+6%</td></tr><tr><td><button class="cc-link" data-batch="T26" type="button" aria-pressed="false">T26</button></td><td><span class="cc-tag pass"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 8 3 3 7-7"/></svg>通过</span></td><td>样张预览</td><td>华北</td><td>10:30</td><td class="num">648</td><td><div class="cc-bars"><div aria-hidden="true" class="cc-rail"><i style="width:73.333%"></i></div><span>22</span></div></td><td class="num">-6%</td></tr><tr><td><button class="cc-link" data-batch="T35" type="button" aria-pressed="false">T35</button></td><td><span class="cc-tag pass"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 8 3 3 7-7"/></svg>通过</span></td><td>导出清单</td><td>华东</td><td>10:40</td><td class="num">765</td><td><div class="cc-bars"><div aria-hidden="true" class="cc-rail"><i style="width:50.000%"></i></div><span>15</span></div></td><td class="num">-10%</td></tr><tr><td><button class="cc-link" data-batch="T86" type="button" aria-pressed="false">T86</button></td><td><span class="cc-tag pass"><svg aria-hidden="true" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m3 8 3 3 7-7"/></svg>通过</span></td><td>副本同步</td><td>华南</td><td>10:50</td><td class="num">1,428</td><td><div class="cc-bars"><div aria-hidden="true" class="cc-rail"><i style="width:40.000%"></i></div><span>12</span></div></td><td class="num">+4%</td></tr></tbody></table></div><p class="cc-caption" style="margin-top:9px">正负号表示用时变化。推荐项仅作对照，待核项需人工确认。点击批号不会执行重传或修改记录。</p><div class="cc-sec"><h3><i>02</i>同一任务，三个分区</h3><small>用时 / 分钟</small></div><div class="cc-scroll"><table class="cc-grid" aria-label="各分区每项用时，单位为分钟"><thead><tr><th>分区</th><th>图像归档</th><th>文档索引</th><th>附件校验</th><th>样张预览</th><th>导出清单</th><th>副本同步</th></tr></thead><tbody><tr><th scope="row">华东</th><td data-level="3" data-ref="T47">17</td><td data-level="1" data-ref="T18">8</td><td data-level="3" data-ref="T41">16</td><td data-level="5" data-ref="T82">23</td><td data-level="3" data-ref="T35">15</td><td data-level="4" data-ref="T54">19</td></tr><tr><th scope="row">华南</th><td data-level="4" data-ref="T14">21</td><td data-level="1" data-ref="T16">8</td><td data-level="5" data-ref="T51">25</td><td data-level="2" data-ref="T73">13</td><td data-level="4" data-ref="T37">19</td><td data-level="2" data-ref="T86">12</td></tr><tr><th scope="row">华北</th><td data-level="4" data-ref="T69">18</td><td data-level="5" data-ref="T92">26</td><td data-level="4" data-ref="T23">18</td><td data-level="5" data-ref="T26">22</td><td data-level="4" data-ref="T38">19</td><td data-level="2" data-ref="T65">12</td></tr></tbody></table></div><div class="cc-key"><span><i data-level="1"></i>0–9</span><span><i data-level="2"></i>10–13</span><span><i data-level="3"></i>14–17</span><span><i data-level="4"></i>18–21</span><span><i data-level="5"></i>22 及以上</span></div><p>华北的文档索引用时最长，共 26 分钟。颜色表示用时，处理动作请看上表。</p><div class="cc-sec"><h3><i>03</i>十二天的处理时长</h3><small>12 月 1 日至 12 日</small></div><p class="cc-caption">实线圆点为 P90，虚线方点为中位数。图中单位为分钟。</p><div class="cc-scroll"><svg class="cc-plot" viewBox="0 0 820 208" role="img" aria-label="十二天用时分布，第七天 P90 最高，为 24 分钟。下方有逐日数据。"><path d="M48 169.0H774" stroke="var(--cc-line)"/><text x="33" y="174.0" text-anchor="end" font-size="15" fill="currentColor">0</text><path d="M48 117.0H774" stroke="var(--cc-line)"/><text x="33" y="122.0" text-anchor="end" font-size="15" fill="currentColor">10</text><path d="M48 65.0H774" stroke="var(--cc-line)"/><text x="33" y="70.0" text-anchor="end" font-size="15" fill="currentColor">20</text><path d="M48 13.0H774" stroke="var(--cc-line)"/><text x="33" y="18.0" text-anchor="end" font-size="15" fill="currentColor">30</text><text x="48" y="194" fill="currentColor" text-anchor="middle" font-size="15">1日</text><text x="114" y="194" fill="currentColor" text-anchor="middle" font-size="15">2日</text><text x="180" y="194" fill="currentColor" text-anchor="middle" font-size="15">3日</text><text x="246" y="194" fill="currentColor" text-anchor="middle" font-size="15">4日</text><text x="312" y="194" fill="currentColor" text-anchor="middle" font-size="15">5日</text><text x="378" y="194" fill="currentColor" text-anchor="middle" font-size="15">6日</text><text x="444" y="194" fill="currentColor" text-anchor="middle" font-size="15">7日</text><text x="510" y="194" fill="currentColor" text-anchor="middle" font-size="15">8日</text><text x="576" y="194" fill="currentColor" text-anchor="middle" font-size="15">9日</text><text x="642" y="194" fill="currentColor" text-anchor="middle" font-size="15">10日</text><text x="708" y="194" fill="currentColor" text-anchor="middle" font-size="15">11日</text><text x="774" y="194" fill="currentColor" text-anchor="middle" font-size="15">12日</text><polyline fill="none" stroke="var(--cc-trend)" stroke-width="3" stroke-dasharray="7 5" points="48,122.19999999999999 114,106.6 180,111.8 246,117.0 312,96.2 378,106.6 444,101.39999999999999 510,111.8 576,127.4 642,117.0 708,106.6 774,111.8"/><rect x="45" y="119.19999999999999" width="6" height="6" fill="var(--cc-page)" stroke="var(--cc-trend)" stroke-width="2"/><rect x="111" y="103.6" width="6" height="6" fill="var(--cc-page)" stroke="var(--cc-trend)" stroke-width="2"/><rect x="177" y="108.8" width="6" height="6" fill="var(--cc-page)" stroke="var(--cc-trend)" stroke-width="2"/><rect x="243" y="114.0" width="6" height="6" fill="var(--cc-page)" stroke="var(--cc-trend)" stroke-width="2"/><rect x="309" y="93.2" width="6" height="6" fill="var(--cc-page)" stroke="var(--cc-trend)" stroke-width="2"/><rect x="375" y="103.6" width="6" height="6" fill="var(--cc-page)" stroke="var(--cc-trend)" stroke-width="2"/><rect x="441" y="98.39999999999999" width="6" height="6" fill="var(--cc-page)" stroke="var(--cc-trend)" stroke-width="2"/><rect x="507" y="108.8" width="6" height="6" fill="var(--cc-page)" stroke="var(--cc-trend)" stroke-width="2"/><rect x="573" y="124.4" width="6" height="6" fill="var(--cc-page)" stroke="var(--cc-trend)" stroke-width="2"/><rect x="639" y="114.0" width="6" height="6" fill="var(--cc-page)" stroke="var(--cc-trend)" stroke-width="2"/><rect x="705" y="103.6" width="6" height="6" fill="var(--cc-page)" stroke="var(--cc-trend)" stroke-width="2"/><rect x="771" y="108.8" width="6" height="6" fill="var(--cc-page)" stroke="var(--cc-trend)" stroke-width="2"/><polyline fill="none" stroke="var(--cc-trendStrong)" stroke-width="3" stroke-dasharray="none" points="48,91.0 114,65.0 180,75.39999999999999 246,80.6 312,54.599999999999994 378,70.2 444,44.19999999999999 510,75.39999999999999 576,96.2 642,80.6 708,70.2 774,75.39999999999999"/><circle cx="48" cy="91.0" r="4" fill="var(--cc-trendStrong)"/><circle cx="114" cy="65.0" r="4" fill="var(--cc-trendStrong)"/><circle cx="180" cy="75.39999999999999" r="4" fill="var(--cc-trendStrong)"/><circle cx="246" cy="80.6" r="4" fill="var(--cc-trendStrong)"/><circle cx="312" cy="54.599999999999994" r="4" fill="var(--cc-trendStrong)"/><circle cx="378" cy="70.2" r="4" fill="var(--cc-trendStrong)"/><circle cx="444" cy="44.19999999999999" r="4" fill="var(--cc-trendStrong)"/><circle cx="510" cy="75.39999999999999" r="4" fill="var(--cc-trendStrong)"/><circle cx="576" cy="96.2" r="4" fill="var(--cc-trendStrong)"/><circle cx="642" cy="80.6" r="4" fill="var(--cc-trendStrong)"/><circle cx="708" cy="70.2" r="4" fill="var(--cc-trendStrong)"/><circle cx="774" cy="75.39999999999999" r="4" fill="var(--cc-trendStrong)"/><text x="444" y="33.19999999999999" text-anchor="middle" font-weight="600" fill="var(--cc-ink)">24 分</text></svg></div><details><summary>查看逐日数值</summary><div class="cc-scroll"><table class="cc-table" style="min-width:650px"><thead><tr><th>12 月</th><th>1日</th><th>2日</th><th>3日</th><th>4日</th><th>5日</th><th>6日</th><th>7日</th><th>8日</th><th>9日</th><th>10日</th><th>11日</th><th>12日</th></tr></thead><tbody><tr><th scope="row">中位数</th><td>9</td><td>12</td><td>11</td><td>10</td><td>14</td><td>12</td><td>13</td><td>11</td><td>8</td><td>10</td><td>12</td><td>11</td></tr><tr><th scope="row">P90</th><td>15</td><td>20</td><td>18</td><td>17</td><td>22</td><td>19</td><td>24</td><td>18</td><td>14</td><td>17</td><td>19</td><td>18</td></tr></tbody></table></div><p>P90 表示第 90 百分位。本图是前十二天的模拟汇总，不含今日批次。</p></details></div></article><script>document.addEventListener('click',function(event){
+ const source=event.target.closest('button')
+ if(!source)return
+ const box=source.closest('.cc')
+ if(!box)return
+ if(source.hasAttribute('data-more')){
+  const note=box.querySelector('[data-explain]')
+  note.hidden=!note.hidden
+  source.textContent=note.hidden?'看计算过程':'收起计算'
+  source.setAttribute('aria-expanded',String(!note.hidden))
+ }
+ const jump=source.dataset.jump
+ if(!jump&&!source.dataset.batch)return
+ const list=Array.from(box.querySelectorAll('[data-batch]'))
+ const item=jump?list.find(b=>b.dataset.batch===jump):source
+ if(!item)return
+ const selected=jump||item.getAttribute('aria-pressed')!=='true'
+ list.forEach(b=>{
+  const hit=b===item&&!!selected
+  b.closest('tr').classList.toggle('is-selected',hit)
+  b.setAttribute('aria-pressed',String(hit))
+ })
+ if(jump){item.focus({preventScroll:true});item.scrollIntoView({block:'center'})}
+})
+</script><script>document.querySelector('#theme').onchange=e=>document.querySelector('.cc').dataset.color=e.target.value</script></body></html>

@@ -1,0 +1,1934 @@
+{
+  "C07": [
+    {
+      "fg": "ink",
+      "bg": "page",
+      "ratio": 13.8688,
+      "target": 4.5
+    },
+    {
+      "fg": "sub",
+      "bg": "page",
+      "ratio": 6.709226,
+      "target": 4.5
+    },
+    {
+      "fg": "link",
+      "bg": "page",
+      "ratio": 7.579612,
+      "target": 4.5
+    },
+    {
+      "fg": "visited",
+      "bg": "page",
+      "ratio": 8.940616,
+      "target": 4.5
+    },
+    {
+      "fg": "pass",
+      "bg": "page",
+      "ratio": 7.531713,
+      "target": 4.5
+    },
+    {
+      "fg": "fail",
+      "bg": "page",
+      "ratio": 7.60438,
+      "target": 4.5
+    },
+    {
+      "fg": "info",
+      "bg": "page",
+      "ratio": 7.608162,
+      "target": 4.5
+    },
+    {
+      "fg": "waitText",
+      "bg": "page",
+      "ratio": 7.65193,
+      "target": 4.5
+    },
+    {
+      "fg": "recommend",
+      "bg": "page",
+      "ratio": 11.223516,
+      "target": 4.5
+    },
+    {
+      "fg": "mark",
+      "bg": "page",
+      "ratio": 7.579612,
+      "target": 4.5
+    },
+    {
+      "fg": "guide",
+      "bg": "page",
+      "ratio": 7.608162,
+      "target": 4.5
+    },
+    {
+      "fg": "selection",
+      "bg": "page",
+      "ratio": 7.579612,
+      "target": 4.5
+    },
+    {
+      "fg": "control",
+      "bg": "page",
+      "ratio": 4.476704,
+      "target": 3
+    },
+    {
+      "fg": "action",
+      "bg": "page",
+      "ratio": 7.579612,
+      "target": 3
+    },
+    {
+      "fg": "focus",
+      "bg": "page",
+      "ratio": 7.579612,
+      "target": 3
+    },
+    {
+      "fg": "ink",
+      "bg": "surface",
+      "ratio": 14.210754,
+      "target": 4.5
+    },
+    {
+      "fg": "sub",
+      "bg": "surface",
+      "ratio": 6.874651,
+      "target": 4.5
+    },
+    {
+      "fg": "link",
+      "bg": "surface",
+      "ratio": 7.766498,
+      "target": 4.5
+    },
+    {
+      "fg": "visited",
+      "bg": "surface",
+      "ratio": 9.161059,
+      "target": 4.5
+    },
+    {
+      "fg": "pass",
+      "bg": "surface",
+      "ratio": 7.717417,
+      "target": 4.5
+    },
+    {
+      "fg": "fail",
+      "bg": "surface",
+      "ratio": 7.791877,
+      "target": 4.5
+    },
+    {
+      "fg": "info",
+      "bg": "surface",
+      "ratio": 7.795752,
+      "target": 4.5
+    },
+    {
+      "fg": "waitText",
+      "bg": "surface",
+      "ratio": 7.840599,
+      "target": 4.5
+    },
+    {
+      "fg": "recommend",
+      "bg": "surface",
+      "ratio": 11.500247,
+      "target": 4.5
+    },
+    {
+      "fg": "mark",
+      "bg": "surface",
+      "ratio": 7.766498,
+      "target": 4.5
+    },
+    {
+      "fg": "guide",
+      "bg": "surface",
+      "ratio": 7.795752,
+      "target": 4.5
+    },
+    {
+      "fg": "selection",
+      "bg": "surface",
+      "ratio": 7.766498,
+      "target": 4.5
+    },
+    {
+      "fg": "control",
+      "bg": "surface",
+      "ratio": 4.587083,
+      "target": 3
+    },
+    {
+      "fg": "action",
+      "bg": "surface",
+      "ratio": 7.766498,
+      "target": 3
+    },
+    {
+      "fg": "focus",
+      "bg": "surface",
+      "ratio": 7.766498,
+      "target": 3
+    },
+    {
+      "fg": "ink",
+      "bg": "selected",
+      "ratio": 11.859009,
+      "target": 4.5
+    },
+    {
+      "fg": "sub",
+      "bg": "selected",
+      "ratio": 5.736962,
+      "target": 4.5
+    },
+    {
+      "fg": "link",
+      "bg": "selected",
+      "ratio": 6.481216,
+      "target": 4.5
+    },
+    {
+      "fg": "visited",
+      "bg": "selected",
+      "ratio": 7.644991,
+      "target": 4.5
+    },
+    {
+      "fg": "pass",
+      "bg": "selected",
+      "ratio": 6.440258,
+      "target": 4.5
+    },
+    {
+      "fg": "fail",
+      "bg": "selected",
+      "ratio": 6.502395,
+      "target": 4.5
+    },
+    {
+      "fg": "info",
+      "bg": "selected",
+      "ratio": 6.505629,
+      "target": 4.5
+    },
+    {
+      "fg": "waitText",
+      "bg": "selected",
+      "ratio": 6.543054,
+      "target": 4.5
+    },
+    {
+      "fg": "recommend",
+      "bg": "selected",
+      "ratio": 9.597065,
+      "target": 4.5
+    },
+    {
+      "fg": "mark",
+      "bg": "selected",
+      "ratio": 6.481216,
+      "target": 4.5
+    },
+    {
+      "fg": "guide",
+      "bg": "selected",
+      "ratio": 6.505629,
+      "target": 4.5
+    },
+    {
+      "fg": "selection",
+      "bg": "selected",
+      "ratio": 6.481216,
+      "target": 4.5
+    },
+    {
+      "fg": "control",
+      "bg": "selected",
+      "ratio": 3.827964,
+      "target": 3
+    },
+    {
+      "fg": "action",
+      "bg": "selected",
+      "ratio": 6.481216,
+      "target": 3
+    },
+    {
+      "fg": "focus",
+      "bg": "selected",
+      "ratio": 6.481216,
+      "target": 3
+    },
+    {
+      "fg": "ink",
+      "bg": "hoverRow",
+      "ratio": 12.904155,
+      "target": 4.5
+    },
+    {
+      "fg": "sub",
+      "bg": "hoverRow",
+      "ratio": 6.242566,
+      "target": 4.5
+    },
+    {
+      "fg": "link",
+      "bg": "hoverRow",
+      "ratio": 7.052412,
+      "target": 4.5
+    },
+    {
+      "fg": "visited",
+      "bg": "hoverRow",
+      "ratio": 8.318751,
+      "target": 4.5
+    },
+    {
+      "fg": "pass",
+      "bg": "hoverRow",
+      "ratio": 7.007844,
+      "target": 4.5
+    },
+    {
+      "fg": "fail",
+      "bg": "hoverRow",
+      "ratio": 7.075457,
+      "target": 4.5
+    },
+    {
+      "fg": "info",
+      "bg": "hoverRow",
+      "ratio": 7.078976,
+      "target": 4.5
+    },
+    {
+      "fg": "waitText",
+      "bg": "hoverRow",
+      "ratio": 7.1197,
+      "target": 4.5
+    },
+    {
+      "fg": "recommend",
+      "bg": "hoverRow",
+      "ratio": 10.442864,
+      "target": 4.5
+    },
+    {
+      "fg": "mark",
+      "bg": "hoverRow",
+      "ratio": 7.052412,
+      "target": 4.5
+    },
+    {
+      "fg": "guide",
+      "bg": "hoverRow",
+      "ratio": 7.078976,
+      "target": 4.5
+    },
+    {
+      "fg": "selection",
+      "bg": "hoverRow",
+      "ratio": 7.052412,
+      "target": 4.5
+    },
+    {
+      "fg": "control",
+      "bg": "hoverRow",
+      "ratio": 4.165326,
+      "target": 3
+    },
+    {
+      "fg": "action",
+      "bg": "hoverRow",
+      "ratio": 7.052412,
+      "target": 3
+    },
+    {
+      "fg": "focus",
+      "bg": "hoverRow",
+      "ratio": 7.052412,
+      "target": 3
+    },
+    {
+      "fg": "ink",
+      "bg": "wash",
+      "ratio": 12.828867,
+      "target": 4.5
+    },
+    {
+      "fg": "sub",
+      "bg": "wash",
+      "ratio": 6.206144,
+      "target": 4.5
+    },
+    {
+      "fg": "ink",
+      "bg": "recommendBg",
+      "ratio": 12.828867,
+      "target": 4.5
+    },
+    {
+      "fg": "sub",
+      "bg": "recommendBg",
+      "ratio": 6.206144,
+      "target": 4.5
+    },
+    {
+      "fg": "ink",
+      "bg": "waitBg",
+      "ratio": 12.036013,
+      "target": 4.5
+    },
+    {
+      "fg": "sub",
+      "bg": "waitBg",
+      "ratio": 5.82259,
+      "target": 4.5
+    },
+    {
+      "fg": "headline",
+      "bg": "mast",
+      "ratio": 12.139802,
+      "target": 4.5
+    },
+    {
+      "fg": "deck",
+      "bg": "mast",
+      "ratio": 9.226219,
+      "target": 4.5
+    },
+    {
+      "fg": "key",
+      "bg": "mast",
+      "ratio": 6.011764,
+      "target": 4.5
+    },
+    {
+      "fg": "recommend",
+      "bg": "recommendBg",
+      "ratio": 10.381935,
+      "target": 4.5
+    },
+    {
+      "fg": "wait",
+      "bg": "waitBg",
+      "ratio": 10.197154,
+      "target": 4.5
+    },
+    {
+      "fg": "onDisabled",
+      "bg": "disabled",
+      "ratio": 5.610633,
+      "target": 4.5
+    },
+    {
+      "fg": "onMastAction",
+      "bg": "mastAction",
+      "ratio": 12.139802,
+      "target": 4.5
+    },
+    {
+      "fg": "onAction",
+      "bg": "action",
+      "ratio": 7.766498,
+      "target": 4.5
+    },
+    {
+      "fg": "onAction",
+      "bg": "hover",
+      "ratio": 11.500247,
+      "target": 4.5
+    },
+    {
+      "fg": "onAction",
+      "bg": "pressed",
+      "ratio": 13.615425,
+      "target": 4.5
+    },
+    {
+      "fg": "mastAction",
+      "bg": "mast",
+      "ratio": 12.139802,
+      "target": 3
+    },
+    {
+      "fg": "series",
+      "bg": "page",
+      "ratio": 4.710684,
+      "target": 3
+    },
+    {
+      "fg": "series",
+      "bg": "track",
+      "ratio": 3.973053,
+      "target": 3
+    },
+    {
+      "fg": "barStrong",
+      "bg": "page",
+      "ratio": 6.064553,
+      "target": 3
+    },
+    {
+      "fg": "barStrong",
+      "bg": "track",
+      "ratio": 5.114924,
+      "target": 3
+    },
+    {
+      "fg": "trend",
+      "bg": "page",
+      "ratio": 4.710684,
+      "target": 3
+    },
+    {
+      "fg": "trend",
+      "bg": "track",
+      "ratio": 3.973053,
+      "target": 3
+    },
+    {
+      "fg": "trendStrong",
+      "bg": "page",
+      "ratio": 6.064553,
+      "target": 3
+    },
+    {
+      "fg": "trendStrong",
+      "bg": "track",
+      "ratio": 5.114924,
+      "target": 3
+    },
+    {
+      "fg": "originalSeries",
+      "bg": "page",
+      "ratio": 7.820072,
+      "target": 3
+    },
+    {
+      "fg": "originalSeries",
+      "bg": "track",
+      "ratio": 6.595552,
+      "target": 3
+    },
+    {
+      "fg": "extra",
+      "bg": "page",
+      "ratio": 6.709226,
+      "target": 3
+    },
+    {
+      "fg": "extra",
+      "bg": "track",
+      "ratio": 5.65865,
+      "target": 3
+    },
+    {
+      "fg": "cat1",
+      "bg": "page",
+      "ratio": 6.064553,
+      "target": 3
+    },
+    {
+      "fg": "cat1",
+      "bg": "track",
+      "ratio": 5.114924,
+      "target": 3
+    },
+    {
+      "fg": "cat2",
+      "bg": "page",
+      "ratio": 6.338423,
+      "target": 3
+    },
+    {
+      "fg": "cat2",
+      "bg": "track",
+      "ratio": 5.345909,
+      "target": 3
+    },
+    {
+      "fg": "cat3",
+      "bg": "page",
+      "ratio": 6.203714,
+      "target": 3
+    },
+    {
+      "fg": "cat3",
+      "bg": "track",
+      "ratio": 5.232294,
+      "target": 3
+    },
+    {
+      "fg": "cat4",
+      "bg": "page",
+      "ratio": 5.725062,
+      "target": 3
+    },
+    {
+      "fg": "cat4",
+      "bg": "track",
+      "ratio": 4.828592,
+      "target": 3
+    },
+    {
+      "fg": "onSeq1",
+      "bg": "seq1",
+      "ratio": 13.8688,
+      "target": 4.5
+    },
+    {
+      "fg": "onDiv1",
+      "bg": "div1",
+      "ratio": 6.494706,
+      "target": 4.5
+    },
+    {
+      "fg": "onSeq2",
+      "bg": "seq2",
+      "ratio": 10.116906,
+      "target": 4.5
+    },
+    {
+      "fg": "onDiv2",
+      "bg": "div2",
+      "ratio": 8.386329,
+      "target": 4.5
+    },
+    {
+      "fg": "onSeq3",
+      "bg": "seq3",
+      "ratio": 7.056915,
+      "target": 4.5
+    },
+    {
+      "fg": "onDiv3",
+      "bg": "div3",
+      "ratio": 13.8688,
+      "target": 4.5
+    },
+    {
+      "fg": "onSeq4",
+      "bg": "seq4",
+      "ratio": 4.692137,
+      "target": 4.5
+    },
+    {
+      "fg": "onDiv4",
+      "bg": "div4",
+      "ratio": 7.004114,
+      "target": 4.5
+    },
+    {
+      "fg": "onSeq5",
+      "bg": "seq5",
+      "ratio": 4.826833,
+      "target": 4.5
+    },
+    {
+      "fg": "onDiv5",
+      "bg": "div5",
+      "ratio": 8.599655,
+      "target": 4.5
+    }
+  ],
+  "C12": [
+    {
+      "fg": "ink",
+      "bg": "page",
+      "ratio": 13.484755,
+      "target": 4.5
+    },
+    {
+      "fg": "sub",
+      "bg": "page",
+      "ratio": 6.62664,
+      "target": 4.5
+    },
+    {
+      "fg": "link",
+      "bg": "page",
+      "ratio": 7.277344,
+      "target": 4.5
+    },
+    {
+      "fg": "visited",
+      "bg": "page",
+      "ratio": 8.584073,
+      "target": 4.5
+    },
+    {
+      "fg": "pass",
+      "bg": "page",
+      "ratio": 7.231355,
+      "target": 4.5
+    },
+    {
+      "fg": "fail",
+      "bg": "page",
+      "ratio": 7.301125,
+      "target": 4.5
+    },
+    {
+      "fg": "info",
+      "bg": "page",
+      "ratio": 7.304756,
+      "target": 4.5
+    },
+    {
+      "fg": "waitText",
+      "bg": "page",
+      "ratio": 7.346778,
+      "target": 4.5
+    },
+    {
+      "fg": "recommend",
+      "bg": "page",
+      "ratio": 10.775932,
+      "target": 4.5
+    },
+    {
+      "fg": "mark",
+      "bg": "page",
+      "ratio": 7.277344,
+      "target": 4.5
+    },
+    {
+      "fg": "guide",
+      "bg": "page",
+      "ratio": 7.304756,
+      "target": 4.5
+    },
+    {
+      "fg": "selection",
+      "bg": "page",
+      "ratio": 7.277344,
+      "target": 4.5
+    },
+    {
+      "fg": "control",
+      "bg": "page",
+      "ratio": 4.446402,
+      "target": 3
+    },
+    {
+      "fg": "action",
+      "bg": "page",
+      "ratio": 7.277344,
+      "target": 3
+    },
+    {
+      "fg": "focus",
+      "bg": "page",
+      "ratio": 7.277344,
+      "target": 3
+    },
+    {
+      "fg": "ink",
+      "bg": "surface",
+      "ratio": 14.391146,
+      "target": 4.5
+    },
+    {
+      "fg": "sub",
+      "bg": "surface",
+      "ratio": 7.072056,
+      "target": 4.5
+    },
+    {
+      "fg": "link",
+      "bg": "surface",
+      "ratio": 7.766498,
+      "target": 4.5
+    },
+    {
+      "fg": "visited",
+      "bg": "surface",
+      "ratio": 9.161059,
+      "target": 4.5
+    },
+    {
+      "fg": "pass",
+      "bg": "surface",
+      "ratio": 7.717417,
+      "target": 4.5
+    },
+    {
+      "fg": "fail",
+      "bg": "surface",
+      "ratio": 7.791877,
+      "target": 4.5
+    },
+    {
+      "fg": "info",
+      "bg": "surface",
+      "ratio": 7.795752,
+      "target": 4.5
+    },
+    {
+      "fg": "waitText",
+      "bg": "surface",
+      "ratio": 7.840599,
+      "target": 4.5
+    },
+    {
+      "fg": "recommend",
+      "bg": "surface",
+      "ratio": 11.500247,
+      "target": 4.5
+    },
+    {
+      "fg": "mark",
+      "bg": "surface",
+      "ratio": 7.766498,
+      "target": 4.5
+    },
+    {
+      "fg": "guide",
+      "bg": "surface",
+      "ratio": 7.795752,
+      "target": 4.5
+    },
+    {
+      "fg": "selection",
+      "bg": "surface",
+      "ratio": 7.766498,
+      "target": 4.5
+    },
+    {
+      "fg": "control",
+      "bg": "surface",
+      "ratio": 4.745271,
+      "target": 3
+    },
+    {
+      "fg": "action",
+      "bg": "surface",
+      "ratio": 7.766498,
+      "target": 3
+    },
+    {
+      "fg": "focus",
+      "bg": "surface",
+      "ratio": 7.766498,
+      "target": 3
+    },
+    {
+      "fg": "ink",
+      "bg": "selected",
+      "ratio": 11.163739,
+      "target": 4.5
+    },
+    {
+      "fg": "sub",
+      "bg": "selected",
+      "ratio": 5.486052,
+      "target": 4.5
+    },
+    {
+      "fg": "link",
+      "bg": "selected",
+      "ratio": 6.024757,
+      "target": 4.5
+    },
+    {
+      "fg": "visited",
+      "bg": "selected",
+      "ratio": 7.106569,
+      "target": 4.5
+    },
+    {
+      "fg": "pass",
+      "bg": "selected",
+      "ratio": 5.986683,
+      "target": 4.5
+    },
+    {
+      "fg": "fail",
+      "bg": "selected",
+      "ratio": 6.044444,
+      "target": 4.5
+    },
+    {
+      "fg": "info",
+      "bg": "selected",
+      "ratio": 6.04745,
+      "target": 4.5
+    },
+    {
+      "fg": "waitText",
+      "bg": "selected",
+      "ratio": 6.082239,
+      "target": 4.5
+    },
+    {
+      "fg": "recommend",
+      "bg": "selected",
+      "ratio": 8.921162,
+      "target": 4.5
+    },
+    {
+      "fg": "mark",
+      "bg": "selected",
+      "ratio": 6.024757,
+      "target": 4.5
+    },
+    {
+      "fg": "guide",
+      "bg": "selected",
+      "ratio": 6.04745,
+      "target": 4.5
+    },
+    {
+      "fg": "selection",
+      "bg": "selected",
+      "ratio": 6.024757,
+      "target": 4.5
+    },
+    {
+      "fg": "control",
+      "bg": "selected",
+      "ratio": 3.68108,
+      "target": 3
+    },
+    {
+      "fg": "action",
+      "bg": "selected",
+      "ratio": 6.024757,
+      "target": 3
+    },
+    {
+      "fg": "focus",
+      "bg": "selected",
+      "ratio": 6.024757,
+      "target": 3
+    },
+    {
+      "fg": "ink",
+      "bg": "hoverRow",
+      "ratio": 12.334222,
+      "target": 4.5
+    },
+    {
+      "fg": "sub",
+      "bg": "hoverRow",
+      "ratio": 6.061248,
+      "target": 4.5
+    },
+    {
+      "fg": "link",
+      "bg": "hoverRow",
+      "ratio": 6.656434,
+      "target": 4.5
+    },
+    {
+      "fg": "visited",
+      "bg": "hoverRow",
+      "ratio": 7.851671,
+      "target": 4.5
+    },
+    {
+      "fg": "pass",
+      "bg": "hoverRow",
+      "ratio": 6.614368,
+      "target": 4.5
+    },
+    {
+      "fg": "fail",
+      "bg": "hoverRow",
+      "ratio": 6.678185,
+      "target": 4.5
+    },
+    {
+      "fg": "info",
+      "bg": "hoverRow",
+      "ratio": 6.681506,
+      "target": 4.5
+    },
+    {
+      "fg": "waitText",
+      "bg": "hoverRow",
+      "ratio": 6.719943,
+      "target": 4.5
+    },
+    {
+      "fg": "recommend",
+      "bg": "hoverRow",
+      "ratio": 9.856519,
+      "target": 4.5
+    },
+    {
+      "fg": "mark",
+      "bg": "hoverRow",
+      "ratio": 6.656434,
+      "target": 4.5
+    },
+    {
+      "fg": "guide",
+      "bg": "hoverRow",
+      "ratio": 6.681506,
+      "target": 4.5
+    },
+    {
+      "fg": "selection",
+      "bg": "hoverRow",
+      "ratio": 6.656434,
+      "target": 4.5
+    },
+    {
+      "fg": "control",
+      "bg": "hoverRow",
+      "ratio": 4.06703,
+      "target": 3
+    },
+    {
+      "fg": "action",
+      "bg": "hoverRow",
+      "ratio": 6.656434,
+      "target": 3
+    },
+    {
+      "fg": "focus",
+      "bg": "hoverRow",
+      "ratio": 6.656434,
+      "target": 3
+    },
+    {
+      "fg": "ink",
+      "bg": "wash",
+      "ratio": 12.991717,
+      "target": 4.5
+    },
+    {
+      "fg": "sub",
+      "bg": "wash",
+      "ratio": 6.384352,
+      "target": 4.5
+    },
+    {
+      "fg": "ink",
+      "bg": "recommendBg",
+      "ratio": 12.991717,
+      "target": 4.5
+    },
+    {
+      "fg": "sub",
+      "bg": "recommendBg",
+      "ratio": 6.384352,
+      "target": 4.5
+    },
+    {
+      "fg": "ink",
+      "bg": "waitBg",
+      "ratio": 12.188799,
+      "target": 4.5
+    },
+    {
+      "fg": "sub",
+      "bg": "waitBg",
+      "ratio": 5.989784,
+      "target": 4.5
+    },
+    {
+      "fg": "headline",
+      "bg": "mast",
+      "ratio": 12.754241,
+      "target": 4.5
+    },
+    {
+      "fg": "deck",
+      "bg": "mast",
+      "ratio": 10.622763,
+      "target": 4.5
+    },
+    {
+      "fg": "key",
+      "bg": "mast",
+      "ratio": 4.982348,
+      "target": 4.5
+    },
+    {
+      "fg": "recommend",
+      "bg": "recommendBg",
+      "ratio": 10.381935,
+      "target": 4.5
+    },
+    {
+      "fg": "wait",
+      "bg": "waitBg",
+      "ratio": 10.197154,
+      "target": 4.5
+    },
+    {
+      "fg": "onDisabled",
+      "bg": "disabled",
+      "ratio": 5.570902,
+      "target": 4.5
+    },
+    {
+      "fg": "onMastAction",
+      "bg": "mastAction",
+      "ratio": 12.754241,
+      "target": 4.5
+    },
+    {
+      "fg": "onAction",
+      "bg": "action",
+      "ratio": 7.766498,
+      "target": 4.5
+    },
+    {
+      "fg": "onAction",
+      "bg": "hover",
+      "ratio": 11.500247,
+      "target": 4.5
+    },
+    {
+      "fg": "onAction",
+      "bg": "pressed",
+      "ratio": 13.615425,
+      "target": 4.5
+    },
+    {
+      "fg": "mastAction",
+      "bg": "mast",
+      "ratio": 12.754241,
+      "target": 3
+    },
+    {
+      "fg": "series",
+      "bg": "page",
+      "ratio": 4.574649,
+      "target": 3
+    },
+    {
+      "fg": "series",
+      "bg": "track",
+      "ratio": 3.85593,
+      "target": 3
+    },
+    {
+      "fg": "barStrong",
+      "bg": "page",
+      "ratio": 5.878386,
+      "target": 3
+    },
+    {
+      "fg": "barStrong",
+      "bg": "track",
+      "ratio": 4.954838,
+      "target": 3
+    },
+    {
+      "fg": "trend",
+      "bg": "page",
+      "ratio": 4.574649,
+      "target": 3
+    },
+    {
+      "fg": "trend",
+      "bg": "track",
+      "ratio": 3.85593,
+      "target": 3
+    },
+    {
+      "fg": "trendStrong",
+      "bg": "page",
+      "ratio": 5.878386,
+      "target": 3
+    },
+    {
+      "fg": "trendStrong",
+      "bg": "track",
+      "ratio": 4.954838,
+      "target": 3
+    },
+    {
+      "fg": "originalSeries",
+      "bg": "page",
+      "ratio": 11.833003,
+      "target": 3
+    },
+    {
+      "fg": "originalSeries",
+      "bg": "track",
+      "ratio": 9.973931,
+      "target": 3
+    },
+    {
+      "fg": "extra",
+      "bg": "page",
+      "ratio": 6.62664,
+      "target": 3
+    },
+    {
+      "fg": "extra",
+      "bg": "track",
+      "ratio": 5.585534,
+      "target": 3
+    },
+    {
+      "fg": "cat1",
+      "bg": "page",
+      "ratio": 5.878386,
+      "target": 3
+    },
+    {
+      "fg": "cat1",
+      "bg": "track",
+      "ratio": 4.954838,
+      "target": 3
+    },
+    {
+      "fg": "cat2",
+      "bg": "page",
+      "ratio": 6.085653,
+      "target": 3
+    },
+    {
+      "fg": "cat2",
+      "bg": "track",
+      "ratio": 5.129541,
+      "target": 3
+    },
+    {
+      "fg": "cat3",
+      "bg": "page",
+      "ratio": 5.956316,
+      "target": 3
+    },
+    {
+      "fg": "cat3",
+      "bg": "track",
+      "ratio": 5.020524,
+      "target": 3
+    },
+    {
+      "fg": "cat4",
+      "bg": "page",
+      "ratio": 5.496751,
+      "target": 3
+    },
+    {
+      "fg": "cat4",
+      "bg": "track",
+      "ratio": 4.633162,
+      "target": 3
+    },
+    {
+      "fg": "onSeq1",
+      "bg": "seq1",
+      "ratio": 13.484755,
+      "target": 4.5
+    },
+    {
+      "fg": "onDiv1",
+      "bg": "div1",
+      "ratio": 6.494706,
+      "target": 4.5
+    },
+    {
+      "fg": "onSeq2",
+      "bg": "seq2",
+      "ratio": 9.863017,
+      "target": 4.5
+    },
+    {
+      "fg": "onDiv2",
+      "bg": "div2",
+      "ratio": 8.492785,
+      "target": 4.5
+    },
+    {
+      "fg": "onSeq3",
+      "bg": "seq3",
+      "ratio": 6.923932,
+      "target": 4.5
+    },
+    {
+      "fg": "onDiv3",
+      "bg": "div3",
+      "ratio": 13.484755,
+      "target": 4.5
+    },
+    {
+      "fg": "onSeq4",
+      "bg": "seq4",
+      "ratio": 5.754012,
+      "target": 4.5
+    },
+    {
+      "fg": "onDiv4",
+      "bg": "div4",
+      "ratio": 7.093024,
+      "target": 4.5
+    },
+    {
+      "fg": "onSeq5",
+      "bg": "seq5",
+      "ratio": 7.622112,
+      "target": 4.5
+    },
+    {
+      "fg": "onDiv5",
+      "bg": "div5",
+      "ratio": 8.599655,
+      "target": 4.5
+    }
+  ],
+  "C15": [
+    {
+      "fg": "ink",
+      "bg": "page",
+      "ratio": 14.508365,
+      "target": 4.5
+    },
+    {
+      "fg": "sub",
+      "bg": "page",
+      "ratio": 7.011652,
+      "target": 4.5
+    },
+    {
+      "fg": "link",
+      "bg": "page",
+      "ratio": 7.519831,
+      "target": 4.5
+    },
+    {
+      "fg": "visited",
+      "bg": "page",
+      "ratio": 8.870101,
+      "target": 4.5
+    },
+    {
+      "fg": "pass",
+      "bg": "page",
+      "ratio": 7.47231,
+      "target": 4.5
+    },
+    {
+      "fg": "fail",
+      "bg": "page",
+      "ratio": 7.544404,
+      "target": 4.5
+    },
+    {
+      "fg": "info",
+      "bg": "page",
+      "ratio": 7.548156,
+      "target": 4.5
+    },
+    {
+      "fg": "waitText",
+      "bg": "page",
+      "ratio": 7.591579,
+      "target": 4.5
+    },
+    {
+      "fg": "recommend",
+      "bg": "page",
+      "ratio": 11.134995,
+      "target": 4.5
+    },
+    {
+      "fg": "mark",
+      "bg": "page",
+      "ratio": 7.519831,
+      "target": 4.5
+    },
+    {
+      "fg": "guide",
+      "bg": "page",
+      "ratio": 7.548156,
+      "target": 4.5
+    },
+    {
+      "fg": "selection",
+      "bg": "page",
+      "ratio": 7.519831,
+      "target": 4.5
+    },
+    {
+      "fg": "control",
+      "bg": "page",
+      "ratio": 4.683189,
+      "target": 3
+    },
+    {
+      "fg": "action",
+      "bg": "page",
+      "ratio": 7.519831,
+      "target": 3
+    },
+    {
+      "fg": "focus",
+      "bg": "page",
+      "ratio": 7.519831,
+      "target": 3
+    },
+    {
+      "fg": "ink",
+      "bg": "surface",
+      "ratio": 14.98427,
+      "target": 4.5
+    },
+    {
+      "fg": "sub",
+      "bg": "surface",
+      "ratio": 7.241649,
+      "target": 4.5
+    },
+    {
+      "fg": "link",
+      "bg": "surface",
+      "ratio": 7.766498,
+      "target": 4.5
+    },
+    {
+      "fg": "visited",
+      "bg": "surface",
+      "ratio": 9.161059,
+      "target": 4.5
+    },
+    {
+      "fg": "pass",
+      "bg": "surface",
+      "ratio": 7.717417,
+      "target": 4.5
+    },
+    {
+      "fg": "fail",
+      "bg": "surface",
+      "ratio": 7.791877,
+      "target": 4.5
+    },
+    {
+      "fg": "info",
+      "bg": "surface",
+      "ratio": 7.795752,
+      "target": 4.5
+    },
+    {
+      "fg": "waitText",
+      "bg": "surface",
+      "ratio": 7.840599,
+      "target": 4.5
+    },
+    {
+      "fg": "recommend",
+      "bg": "surface",
+      "ratio": 11.500247,
+      "target": 4.5
+    },
+    {
+      "fg": "mark",
+      "bg": "surface",
+      "ratio": 7.766498,
+      "target": 4.5
+    },
+    {
+      "fg": "guide",
+      "bg": "surface",
+      "ratio": 7.795752,
+      "target": 4.5
+    },
+    {
+      "fg": "selection",
+      "bg": "surface",
+      "ratio": 7.766498,
+      "target": 4.5
+    },
+    {
+      "fg": "control",
+      "bg": "surface",
+      "ratio": 4.836808,
+      "target": 3
+    },
+    {
+      "fg": "action",
+      "bg": "surface",
+      "ratio": 7.766498,
+      "target": 3
+    },
+    {
+      "fg": "focus",
+      "bg": "surface",
+      "ratio": 7.766498,
+      "target": 3
+    },
+    {
+      "fg": "ink",
+      "bg": "selected",
+      "ratio": 12.127265,
+      "target": 4.5
+    },
+    {
+      "fg": "sub",
+      "bg": "selected",
+      "ratio": 5.860906,
+      "target": 4.5
+    },
+    {
+      "fg": "link",
+      "bg": "selected",
+      "ratio": 6.285684,
+      "target": 4.5
+    },
+    {
+      "fg": "visited",
+      "bg": "selected",
+      "ratio": 7.414348,
+      "target": 4.5
+    },
+    {
+      "fg": "pass",
+      "bg": "selected",
+      "ratio": 6.245961,
+      "target": 4.5
+    },
+    {
+      "fg": "fail",
+      "bg": "selected",
+      "ratio": 6.306223,
+      "target": 4.5
+    },
+    {
+      "fg": "info",
+      "bg": "selected",
+      "ratio": 6.30936,
+      "target": 4.5
+    },
+    {
+      "fg": "waitText",
+      "bg": "selected",
+      "ratio": 6.345656,
+      "target": 4.5
+    },
+    {
+      "fg": "recommend",
+      "bg": "selected",
+      "ratio": 9.30753,
+      "target": 4.5
+    },
+    {
+      "fg": "mark",
+      "bg": "selected",
+      "ratio": 6.285684,
+      "target": 4.5
+    },
+    {
+      "fg": "guide",
+      "bg": "selected",
+      "ratio": 6.30936,
+      "target": 4.5
+    },
+    {
+      "fg": "selection",
+      "bg": "selected",
+      "ratio": 6.285684,
+      "target": 4.5
+    },
+    {
+      "fg": "control",
+      "bg": "selected",
+      "ratio": 3.914589,
+      "target": 3
+    },
+    {
+      "fg": "action",
+      "bg": "selected",
+      "ratio": 6.285684,
+      "target": 3
+    },
+    {
+      "fg": "focus",
+      "bg": "selected",
+      "ratio": 6.285684,
+      "target": 3
+    },
+    {
+      "fg": "ink",
+      "bg": "hoverRow",
+      "ratio": 13.335135,
+      "target": 4.5
+    },
+    {
+      "fg": "sub",
+      "bg": "hoverRow",
+      "ratio": 6.444649,
+      "target": 4.5
+    },
+    {
+      "fg": "link",
+      "bg": "hoverRow",
+      "ratio": 6.911735,
+      "target": 4.5
+    },
+    {
+      "fg": "visited",
+      "bg": "hoverRow",
+      "ratio": 8.152814,
+      "target": 4.5
+    },
+    {
+      "fg": "pass",
+      "bg": "hoverRow",
+      "ratio": 6.868056,
+      "target": 4.5
+    },
+    {
+      "fg": "fail",
+      "bg": "hoverRow",
+      "ratio": 6.93432,
+      "target": 4.5
+    },
+    {
+      "fg": "info",
+      "bg": "hoverRow",
+      "ratio": 6.937769,
+      "target": 4.5
+    },
+    {
+      "fg": "waitText",
+      "bg": "hoverRow",
+      "ratio": 6.97768,
+      "target": 4.5
+    },
+    {
+      "fg": "recommend",
+      "bg": "hoverRow",
+      "ratio": 10.234556,
+      "target": 4.5
+    },
+    {
+      "fg": "mark",
+      "bg": "hoverRow",
+      "ratio": 6.911735,
+      "target": 4.5
+    },
+    {
+      "fg": "guide",
+      "bg": "hoverRow",
+      "ratio": 6.937769,
+      "target": 4.5
+    },
+    {
+      "fg": "selection",
+      "bg": "hoverRow",
+      "ratio": 6.911735,
+      "target": 4.5
+    },
+    {
+      "fg": "control",
+      "bg": "hoverRow",
+      "ratio": 4.30448,
+      "target": 3
+    },
+    {
+      "fg": "action",
+      "bg": "hoverRow",
+      "ratio": 6.911735,
+      "target": 3
+    },
+    {
+      "fg": "focus",
+      "bg": "hoverRow",
+      "ratio": 6.911735,
+      "target": 3
+    },
+    {
+      "fg": "ink",
+      "bg": "wash",
+      "ratio": 13.527164,
+      "target": 4.5
+    },
+    {
+      "fg": "sub",
+      "bg": "wash",
+      "ratio": 6.537453,
+      "target": 4.5
+    },
+    {
+      "fg": "ink",
+      "bg": "recommendBg",
+      "ratio": 13.527164,
+      "target": 4.5
+    },
+    {
+      "fg": "sub",
+      "bg": "recommendBg",
+      "ratio": 6.537453,
+      "target": 4.5
+    },
+    {
+      "fg": "ink",
+      "bg": "waitBg",
+      "ratio": 12.691154,
+      "target": 4.5
+    },
+    {
+      "fg": "sub",
+      "bg": "waitBg",
+      "ratio": 6.133424,
+      "target": 4.5
+    },
+    {
+      "fg": "headline",
+      "bg": "mast",
+      "ratio": 10.175411,
+      "target": 4.5
+    },
+    {
+      "fg": "deck",
+      "bg": "mast",
+      "ratio": 8.499776,
+      "target": 4.5
+    },
+    {
+      "fg": "key",
+      "bg": "mast",
+      "ratio": 7.585518,
+      "target": 4.5
+    },
+    {
+      "fg": "recommend",
+      "bg": "recommendBg",
+      "ratio": 10.381935,
+      "target": 4.5
+    },
+    {
+      "fg": "wait",
+      "bg": "waitBg",
+      "ratio": 10.197154,
+      "target": 4.5
+    },
+    {
+      "fg": "onDisabled",
+      "bg": "disabled",
+      "ratio": 5.853465,
+      "target": 4.5
+    },
+    {
+      "fg": "onMastAction",
+      "bg": "mastAction",
+      "ratio": 10.175411,
+      "target": 4.5
+    },
+    {
+      "fg": "onAction",
+      "bg": "action",
+      "ratio": 7.766498,
+      "target": 4.5
+    },
+    {
+      "fg": "onAction",
+      "bg": "hover",
+      "ratio": 11.500247,
+      "target": 4.5
+    },
+    {
+      "fg": "onAction",
+      "bg": "pressed",
+      "ratio": 13.615425,
+      "target": 4.5
+    },
+    {
+      "fg": "mastAction",
+      "bg": "mast",
+      "ratio": 10.175411,
+      "target": 3
+    },
+    {
+      "fg": "series",
+      "bg": "page",
+      "ratio": 4.795398,
+      "target": 3
+    },
+    {
+      "fg": "series",
+      "bg": "track",
+      "ratio": 4.034711,
+      "target": 3
+    },
+    {
+      "fg": "barStrong",
+      "bg": "page",
+      "ratio": 6.239916,
+      "target": 3
+    },
+    {
+      "fg": "barStrong",
+      "bg": "track",
+      "ratio": 5.250088,
+      "target": 3
+    },
+    {
+      "fg": "trend",
+      "bg": "page",
+      "ratio": 4.795398,
+      "target": 3
+    },
+    {
+      "fg": "trend",
+      "bg": "track",
+      "ratio": 4.034711,
+      "target": 3
+    },
+    {
+      "fg": "trendStrong",
+      "bg": "page",
+      "ratio": 6.239916,
+      "target": 3
+    },
+    {
+      "fg": "trendStrong",
+      "bg": "track",
+      "ratio": 5.250088,
+      "target": 3
+    },
+    {
+      "fg": "originalSeries",
+      "bg": "page",
+      "ratio": 10.733534,
+      "target": 3
+    },
+    {
+      "fg": "originalSeries",
+      "bg": "track",
+      "ratio": 9.030889,
+      "target": 3
+    },
+    {
+      "fg": "extra",
+      "bg": "page",
+      "ratio": 7.011652,
+      "target": 3
+    },
+    {
+      "fg": "extra",
+      "bg": "track",
+      "ratio": 5.899404,
+      "target": 3
+    },
+    {
+      "fg": "cat1",
+      "bg": "page",
+      "ratio": 6.239916,
+      "target": 3
+    },
+    {
+      "fg": "cat1",
+      "bg": "track",
+      "ratio": 5.250088,
+      "target": 3
+    },
+    {
+      "fg": "cat2",
+      "bg": "page",
+      "ratio": 6.288432,
+      "target": 3
+    },
+    {
+      "fg": "cat2",
+      "bg": "track",
+      "ratio": 5.290907,
+      "target": 3
+    },
+    {
+      "fg": "cat3",
+      "bg": "page",
+      "ratio": 6.154785,
+      "target": 3
+    },
+    {
+      "fg": "cat3",
+      "bg": "track",
+      "ratio": 5.178461,
+      "target": 3
+    },
+    {
+      "fg": "cat4",
+      "bg": "page",
+      "ratio": 5.679908,
+      "target": 3
+    },
+    {
+      "fg": "cat4",
+      "bg": "track",
+      "ratio": 4.778912,
+      "target": 3
+    },
+    {
+      "fg": "onSeq1",
+      "bg": "seq1",
+      "ratio": 14.508365,
+      "target": 4.5
+    },
+    {
+      "fg": "onDiv1",
+      "bg": "div1",
+      "ratio": 6.494706,
+      "target": 4.5
+    },
+    {
+      "fg": "onSeq2",
+      "bg": "seq2",
+      "ratio": 10.566382,
+      "target": 4.5
+    },
+    {
+      "fg": "onDiv2",
+      "bg": "div2",
+      "ratio": 8.842811,
+      "target": 4.5
+    },
+    {
+      "fg": "onSeq3",
+      "bg": "seq3",
+      "ratio": 7.320109,
+      "target": 4.5
+    },
+    {
+      "fg": "onDiv3",
+      "bg": "div3",
+      "ratio": 14.508365,
+      "target": 4.5
+    },
+    {
+      "fg": "onSeq4",
+      "bg": "seq4",
+      "ratio": 4.845099,
+      "target": 4.5
+    },
+    {
+      "fg": "onDiv4",
+      "bg": "div4",
+      "ratio": 7.38536,
+      "target": 4.5
+    },
+    {
+      "fg": "onSeq5",
+      "bg": "seq5",
+      "ratio": 4.952697,
+      "target": 4.5
+    },
+    {
+      "fg": "onDiv5",
+      "bg": "div5",
+      "ratio": 8.599655,
+      "target": 4.5
+    }
+  ]
+}
